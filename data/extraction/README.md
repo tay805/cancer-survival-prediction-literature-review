@@ -50,3 +50,12 @@ Changes to extracted information are recorded through the repository history.
 Each extracted study is linked to its corresponding study identifier in the literature and screening datasets.
 
 This structure maintains traceability from the original literature record through screening and eligibility assessment to the final evidence synthesis.
+
+## Files
+
+| File | Content |
+|---|---|
+| `extraction_form.csv` | One row per included study (64 studies), with the extraction variables in Section 12.2 of the protocol. `NR` means not reported. The last column codes eligibility for the comparative analysis as `Yes` or `No` with a reason code R1 to R4 (protocol Section 15.2) |
+| `comparison.csv` | Comparative analysis data, Component A: one row per model result (793 results, 156 comparison instances, 27 studies), with cohort, feature set, validation protocol, metric variant, model, role, values, tuning information, and location of the value in the publication |
+| `quality_appraisal.csv` | Risk of bias and applicability judgements for the 27 comparative-analysis studies |
+| `component_b.csv` | Component B: the comparative dataset of O'Donnell et al. (2025) with each model result labelled as proposed or comparator (215 results, 66 instances, 38 studies). See protocol Section 15.5 |

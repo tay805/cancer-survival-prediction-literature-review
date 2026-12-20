@@ -16,6 +16,8 @@ authors:
 
 repository-code: "https://github.com/tay805/cancer-survival-prediction-literature-review"
 
+doi: "10.5281/zenodo.23470253"
+
 abstract: >
   This repository contains the research materials associated with a
   literature review on cancer survival prediction using machine learning

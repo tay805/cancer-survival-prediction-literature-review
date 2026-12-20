@@ -1,0 +1,55 @@
+Date,Database,Query id,String as Searched,Filter & Limits applied,Recordes Retreived,Notes
+2026-09-26,lens.org,L1,"(title:(""survival prediction"" OR ""prognostic prediction"" OR ""predicting survival"" OR ""survival prognosis"")
+OR abstract:(""survival prediction"" OR ""prognostic prediction"" OR ""predicting survival"" OR ""survival prognosis""))
+AND
+(title:(cancer OR neoplasm OR carcinoma OR tumor OR tumour)
+OR abstract:(cancer OR neoplasm OR carcinoma OR tumor OR tumour))
+AND
+(title:(""machine learning"" OR ""deep learning"" OR ""neural network"" OR ""random forest"" OR ""support vector machine"" OR ""gradient boosting"" OR XGBoost OR transformer)
+OR abstract:(""machine learning"" OR ""deep learning"" OR ""neural network"" OR ""random forest"" OR ""support vector machine"" OR ""gradient boosting"" OR XGBoost OR transformer))
+NOT publication_supplementary_type:review","Year Published = ( 2023 - 2026 )
+Publication Type = ( journal article, conference proceedings article, journal, excl. review)",2367,
+2026-09-29,IEEE,I2,"(""cancer survival"" OR ""survival prediction"" OR ""survival prognosis"" OR ""cancer prognosis"")
+AND
+(""machine learning"" OR ""deep learning"" OR ""neural network"" OR ""random forest"" OR ""support vector machine"" OR ""deep neural network"")","Year published = ( 2023 - 2026 )
+Open Access Only",38,
+2026-09-29,ACM digital library,A3,"(""survival prediction"" OR ""overall survival"" OR ""survival prognosis"")
+AND
+(cancer OR carcinoma OR tumor OR tumour OR neoplasm)
+AND
+(""machine learning"" OR ""deep learning"" OR ""neural network"")",,348,
+2026-09-29,Springer Nature,S4,"(""survival prediction"" OR ""cancer survival"" OR ""overall survival"" OR ""survival prognosis"")
+AND
+(cancer OR carcinoma OR tumor OR tumour)
+AND
+(""machine learning"" OR ""deep learning"" OR ""neural network"")","Research article,
+Conference paper,
+2023 - 2026,
+English,
+Open Access",5180,
+2026-09-30,Frontiers,F5,"(""survival prediction"" OR ""overall survival"")
+AND
+cancer
+AND
+(""machine learning"" OR ""deep learning"")",Articles ( Original Research; Past year),3442,
+2026-09-30,PubMed,P6,"(
+survival prediction[Title/Abstract]
+OR ""overall survival""[Title/Abstract]
+OR ""survival prognosis""[Title/Abstract]
+)
+AND
+(
+Neoplasms[Mesh]
+OR cancer*[Title/Abstract]
+OR carcinoma*[Title/Abstract]
+OR tumor*[Title/Abstract]
+OR tumour*[Title/Abstract]
+)
+AND
+(
+Machine Learning[Mesh]
+OR ""Artificial Intelligence""[Mesh]
+OR ""machine learning""[Title/Abstract]
+OR ""deep learning""[Title/Abstract]
+OR ""neural network*""[Title/Abstract]
+)","Filters applied: from 2023 - 2026, Published journal article",2101,

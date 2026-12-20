@@ -1,0 +1,216 @@
+Instance,Study (reference),Cancer,Sample size,Framework,Method family,C-index,Role (R1),Evidence for role judgement
+I001,"Ning, Zhenyuan (2023)",Bladder,318,CV,CPH,0.566,Comparator,Abstract
+I001,"Ning, Zhenyuan (2023)",Bladder,318,CV,RSF,0.585,Comparator,Abstract
+I001,"Ning, Zhenyuan (2023)",Bladder,318,CV,Regularisation,0.586,Comparator,Abstract
+I001,"Ning, Zhenyuan (2023)",Bladder,318,CV,SVM,0.598,Comparator,Abstract
+I001,"Ning, Zhenyuan (2023)",Bladder,318,CV,Other,0.721,Proposed,Abstract
+I002,"Zhao, Zhangxin (2023)",Bladder,396,CV,CPH,0.549,Comparator,Abstract/ Table 2
+I002,"Zhao, Zhangxin (2023)",Bladder,396,CV,Deep Learning,0.625,Comparator,Abstract/ Table 2
+I002,"Zhao, Zhangxin (2023)",Bladder,396,CV,Regularisation,0.605,Comparator,Abstract/ Table 2
+I002,"Zhao, Zhangxin (2023)",Bladder,396,CV,Other,0.679,Proposed,Abstract/ Table 2
+I003,"Gu, Wangrong (2021)",Blood,116,CV,CPH,0.6436,Comparator,Abstract
+I003,"Gu, Wangrong (2021)",Blood,116,CV,Regularisation,0.5257,Comparator,Abstract
+I003,"Gu, Wangrong (2021)",Blood,116,CV,Other,0.6438,Proposed,Abstract
+I004,"Gu, Wangrong (2021)",Blood,92,CV,CPH,0.4878,Comparator,Abstract
+I004,"Gu, Wangrong (2021)",Blood,92,CV,Regularisation,0.6838,Comparator,Abstract
+I004,"Gu, Wangrong (2021)",Blood,92,CV,Other,0.7533,Proposed,Abstract
+I005,"Van Belle, Vanya (2011)",Blood,129,train/test split,CPH,0.69,Comparator,Abstract
+I005,"Van Belle, Vanya (2011)",Blood,129,train/test split,SVM,0.69,Proposed,Abstract
+I006,"Li, Chunyang (2021)",Blood,523,CV,CPH,0.64,Comparator,Table 2
+I006,"Li, Chunyang (2021)",Blood,523,CV,RSF,0.73,Comparator,Table 2
+I007,"Yan, Lizhao (2022)",Bone,3145,Train/Test split,CPH,0.773,Comparator,Table 3
+I007,"Yan, Lizhao (2022)",Bone,3145,Train/Test split,RSF,0.803,Comparator,Table 3
+I007,"Yan, Lizhao (2022)",Bone,3145,Train/Test split,Deep Learning,0.832,Comparator,Table 3
+I007,"Yan, Lizhao (2022)",Bone,3145,Train/Test split,Shallow Neural Network,0.821,Comparator,Table 3
+I008,"Ning, Zhenyuan (2023)",Brain,502,CV,CPH,0.676,Comparator,Abstract
+I008,"Ning, Zhenyuan (2023)",Brain,502,CV,RSF,0.728,Comparator,Abstract
+I008,"Ning, Zhenyuan (2023)",Brain,502,CV,Regularisation,0.712,Comparator,Abstract
+I008,"Ning, Zhenyuan (2023)",Brain,502,CV,SVM,0.759,Comparator,Abstract
+I008,"Ning, Zhenyuan (2023)",Brain,502,CV,Other,0.784,Proposed,Abstract
+I009,"Zhao, Zhangxin (2023)",Brain,502,CV,CPH,0.596,Comparator,Abstract/ Table 2
+I009,"Zhao, Zhangxin (2023)",Brain,502,CV,Deep Learning,0.685,Comparator,Abstract/ Table 2
+I009,"Zhao, Zhangxin (2023)",Brain,502,CV,Regularisation,0.696,Comparator,Abstract/ Table 2
+I009,"Zhao, Zhangxin (2023)",Brain,502,CV,Other,0.708,Proposed,Abstract/ Table 2
+I010,"Tang, Bo (2019)",Brain,209,train/test split,CPH,0.506,Comparator,Table 3
+I010,"Tang, Bo (2019)",Brain,209,train/test split,Deep Learning,0.67,Proposed,Abstract
+I010,"Tang, Bo (2019)",Brain,209,train/test split,Regularisation,0.6,Comparator,Table 3
+I010,"Tang, Bo (2019)",Brain,209,train/test split,Boosting,0.598,Comparator,Table 3
+I011,"Lu, Yiping (2020)",Brain,181,Train/Test split,CPH,0.6298,Comparator,Abstract
+I011,"Lu, Yiping (2020)",Brain,181,Train/Test split,RSF,0.9079,Comparator,Abstract
+I012,"Chen, Haiyan (2021)",Brain,95,Train/Test split,CPH,0.811,Comparator,Table 4
+I012,"Chen, Haiyan (2021)",Brain,95,Train/Test split,RSF,0.847,Proposed,Abstract/ Table 4
+I012,"Chen, Haiyan (2021)",Brain,95,Train/Test split,SVM,0.823,Proposed,Abstract/ Table 4
+I013,"Audureau, Etienne (2018)",Brain,407,CV,CPH,0.698,Comparator,Abstract
+I013,"Audureau, Etienne (2018)",Brain,407,CV,RSF,0.7014,Comparator,Abstract
+I013,"Audureau, Etienne (2018)",Brain,407,CV,Deep Learning,0.7,Comparator,Abstract
+I013,"Audureau, Etienne (2018)",Brain,407,CV,Other,0.7037,Comparator,Abstract
+I014,"Moradmand, Hajar (2021)",Brain,260,Train/Test split,CPH,0.674,Comparator,Table 3
+I014,"Moradmand, Hajar (2021)",Brain,260,Train/Test split,RSF,0.668,Comparator,Table 3
+I015,"Jiang, Shuai (2021)",Brain,286,Train/Test split,CPH,0.774,Comparator,Abstract
+I015,"Jiang, Shuai (2021)",Brain,286,Train/Test split,Deep Learning,0.715,Comparator,Abstract
+I016,"Gu, Wangrong (2021)",Breast,115,CV,CPH,0.3963,Comparator,Abstract
+I016,"Gu, Wangrong (2021)",Breast,115,CV,Regularisation,0.5567,Comparator,Abstract
+I016,"Gu, Wangrong (2021)",Breast,115,CV,Other,0.6973,Proposed,Abstract
+I017,"Gu, Wangrong (2021)",Breast,78,CV,CPH,0.6025,Comparator,Abstract
+I017,"Gu, Wangrong (2021)",Breast,78,CV,Regularisation,0.6058,Comparator,Abstract
+I017,"Gu, Wangrong (2021)",Breast,78,CV,Other,0.7215,Proposed,Abstract
+I018,"Gu, Wangrong (2021)",Breast,295,CV,CPH,0.5363,Comparator,Abstract
+I018,"Gu, Wangrong (2021)",Breast,295,CV,Regularisation,0.7705,Comparator,Abstract
+I018,"Gu, Wangrong (2021)",Breast,295,CV,Other,0.7557,Proposed,Abstract
+I019,"Van Belle, Vanya (2011)",Breast,686,train/test split,CPH,0.67,Comparator,Abstract
+I019,"Van Belle, Vanya (2011)",Breast,686,train/test split,SVM,0.67,Proposed,Abstract
+I020,"Chi, Shengqiang (2021)",Breast,154401,train/test split,CPH,0.7912,Comparator,Abstract
+I020,"Chi, Shengqiang (2021)",Breast,154401,train/test split,RSF,0.8006,Comparator,Abstract
+I020,"Chi, Shengqiang (2021)",Breast,154401,train/test split,Deep Learning,0.8088,Proposed,Abstract
+I020,"Chi, Shengqiang (2021)",Breast,154401,train/test split,Boosting,0.7641,Comparator,Abstract
+I020,"Chi, Shengqiang (2021)",Breast,154401,train/test split,Shallow Neural Network,0.8073,Comparator,Abstract
+I021,"Sundrani, Sameer (2021)",Breast,686,CV,CPH,0.737,Comparator,Abstract
+I021,"Sundrani, Sameer (2021)",Breast,686,CV,Boosting,0.747,Comparator,Abstract
+I022,"Katzman, Jared L. (2018)",Breast,1980,Train/Test split,CPH,0.631674,Comparator,Table 1
+I022,"Katzman, Jared L. (2018)",Breast,1980,Train/Test split,RSF,0.619517,Comparator,Table 1
+I022,"Katzman, Jared L. (2018)",Breast,1980,Train/Test split,Deep Learning,0.654452,Proposed,Abstract
+I023,"Katzman, Jared L. (2018)",Breast,2232,Train/Test split,CPH,0.658773,Comparator,Table 1
+I023,"Katzman, Jared L. (2018)",Breast,2232,Train/Test split,RSF,0.647924,Comparator,Table 1
+I023,"Katzman, Jared L. (2018)",Breast,2232,Train/Test split,Deep Learning,0.676349,Proposed,Abstract
+I024,"Huang, Zhi (2019)",Breast,1083,Train/Test split,Deep Learning,0.676,Proposed,Abstract
+I024,"Huang, Zhi (2019)",Breast,1083,Train/Test split,Shallow Neural Network,0.709,Comparator,Background
+I024,"Huang, Zhi (2019)",Breast,1083,Train/Test split,Deep Learning,0.721,Comparator,Background
+I025,"Bice, Noah (2020)",Breast,1673,Monte Carlo CV,CPH,0.6251,Comparator,Abstract
+I025,"Bice, Noah (2020)",Breast,1673,Monte Carlo CV,RSF,0.7368,Comparator,Abstract
+I025,"Bice, Noah (2020)",Breast,1673,Monte Carlo CV,Deep Learning,0.7488,Comparator,Abstract
+I026,"Fu, Xiaohang (2023)",Breast,456,CV,CPH,0.632,Comparator,Table 4
+I026,"Fu, Xiaohang (2023)",Breast,456,CV,RSF,0.62,Comparator,Table 4
+I026,"Fu, Xiaohang (2023)",Breast,456,CV,Deep Learning,0.748,Proposed,Abstract
+I026,"Fu, Xiaohang (2023)",Breast,456,CV,Shallow Neural Network,0.643,Comparator,Table 4
+I027,"Park, Jung In (2023)",Breast,322348,Train/Test split,CPH,0.828,Comparator,Abstract/ Table 3
+I027,"Park, Jung In (2023)",Breast,322348,Train/Test split,Boosting,0.813,Comparator,Abstract/ Table 3
+I027,"Park, Jung In (2023)",Breast,322348,Train/Test split,SVM,0.834,Comparator,Abstract/ Table 3
+I027,"Park, Jung In (2023)",Breast,322348,Train/Test split,Other,0.804,Comparator,Abstract/ Table 3
+I028,"Goli, Shahrbanoo (2016)",Breast,573,CV,CPH,0.61,Comparator,Abstract/ Table 2
+I028,"Goli, Shahrbanoo (2016)",Breast,573,CV,SVM,0.62,Proposed,Abstract/ Table 2
+I029,"Jing, Bingzhong (2018)",Breast,1980,Train/Test split,CPH,0.631,Comparator,Abstract
+I029,"Jing, Bingzhong (2018)",Breast,1980,Train/Test split,RSF,0.619,Comparator,Abstract
+I029,"Jing, Bingzhong (2018)",Breast,1980,Train/Test split,Deep Learning,0.661,Proposed,Abstract
+I030,"Jing, Bingzhong (2018)",Breast,2232,Train/Test split,CPH,0.658,Comparator,Abstract
+I030,"Jing, Bingzhong (2018)",Breast,2232,Train/Test split,RSF,0.648,Comparator,Abstract
+I030,"Jing, Bingzhong (2018)",Breast,2232,Train/Test split,Deep Learning,0.688,Proposed,Abstract
+I031,"Carlini, Gianluca (2022)",Cervical,85,Train/Test split,CPH,0.776,Comparator,Abstract/ Table 7
+I031,"Carlini, Gianluca (2022)",Cervical,85,Train/Test split,RSF,0.517,Comparator,Abstract/ Table 7
+I032,"Matsuo, Koji (2018)",Cervical,768,CV,CPH,0.607,Comparator,Abstract
+I032,"Matsuo, Koji (2018)",Cervical,768,CV,RSF,0.6,Comparator,Abstract
+I032,"Matsuo, Koji (2018)",Cervical,768,CV,Deep Learning,0.616,Comparator,Abstract
+I032,"Matsuo, Koji (2018)",Cervical,768,CV,Regularisation,0.606,Comparator,Abstract
+I032,"Matsuo, Koji (2018)",Cervical,768,CV,Boosting,0.606,Comparator,Abstract
+I033,"Chi, Shengqiang (2021)",Colorectal,11098,train/test split,CPH,0.7714,Comparator,Abstract
+I033,"Chi, Shengqiang (2021)",Colorectal,11098,train/test split,RSF,0.7739,Comparator,Abstract
+I033,"Chi, Shengqiang (2021)",Colorectal,11098,train/test split,Deep Learning,0.7819,Proposed,Abstract
+I033,"Chi, Shengqiang (2021)",Colorectal,11098,train/test split,Boosting,0.7534,Comparator,Abstract
+I033,"Chi, Shengqiang (2021)",Colorectal,11098,train/test split,Shallow Neural Network,0.7802,Comparator,Abstract
+I034,"Sundrani, Sameer (2021)",Colorectal,888,CV,CPH,0.647,Comparator,Abstract
+I034,"Sundrani, Sameer (2021)",Colorectal,888,CV,Boosting,0.663,Comparator,Abstract
+I035,"Tian, Yu (2018)",Colorectal,128061,Train/Test split,CPH,0.731,Comparator,Table 4
+I035,"Tian, Yu (2018)",Colorectal,128061,Train/Test split,RSF,0.898,Comparator,Table 4
+I036,"Karatza, Eleni (2022)",Colorectal,46,Bootstrapping,CPH,0.606,Comparator,discussion
+I036,"Karatza, Eleni (2022)",Colorectal,46,Bootstrapping,RSF,0.473,Comparator,discussion
+I036,"Karatza, Eleni (2022)",Colorectal,46,Bootstrapping,Regularisation,0.699,Comparator,discussion
+I037,"Yu, Haohui (2022)",Colorectal,49275,Train/Test split,CPH,0.788,Comparator,Abstract
+I037,"Yu, Haohui (2022)",Colorectal,49275,Train/Test split,Deep Learning,0.824,Proposed,Abstract
+I038,"Donghia, Rossella (2023)",Gastric,3505,Train/Test split,CPH,0.764206,Comparator,Abstract/ Fig 9
+I038,"Donghia, Rossella (2023)",Gastric,3505,Train/Test split,RSF,0.7725246,Comparator,Abstract/ Fig 9
+I038,"Donghia, Rossella (2023)",Gastric,3505,Train/Test split,SVM,0.545222,Comparator,Abstract/ Fig 9
+I039,"Huang, Tao (2022)",Gastric,2935,Train/Test split,CPH,0.693,Comparator,Abstract
+I039,"Huang, Tao (2022)",Gastric,2935,Train/Test split,RSF,0.716,Comparator,Abstract
+I039,"Huang, Tao (2022)",Gastric,2935,Train/Test split,Deep Learning,0.731,Comparator,Abstract
+I039,"Huang, Tao (2022)",Gastric,2935,Train/Test split,Boosting,0.709,Comparator,Abstract
+I040,"Hao, Degan (2022)",Gastric,1061,CV,CPH,0.696,Comparator,Abstract
+I040,"Hao, Degan (2022)",Gastric,1061,CV,Deep Learning,0.849,Proposed,Abstract
+I041,"Ning, Zhenyuan (2023)",Kidney,405,CV,CPH,0.594,Comparator,Abstract
+I041,"Ning, Zhenyuan (2023)",Kidney,405,CV,RSF,0.63,Comparator,Abstract
+I041,"Ning, Zhenyuan (2023)",Kidney,405,CV,Regularisation,0.608,Comparator,Abstract
+I041,"Ning, Zhenyuan (2023)",Kidney,405,CV,SVM,0.632,Comparator,Abstract
+I041,"Ning, Zhenyuan (2023)",Kidney,405,CV,Other,0.699,Proposed,Abstract
+I042,"Schulz, Stefan (2021)",Kidney,230,CV,CPH,0.747,Comparator,Result
+I042,"Schulz, Stefan (2021)",Kidney,230,CV,Deep Learning,0.7791,Proposed,Abstract/ Result
+I043,"Ning, Zhenyuan (2023)",Liver,333,CV,CPH,0.543,Comparator,Abstract
+I043,"Ning, Zhenyuan (2023)",Liver,333,CV,RSF,0.595,Comparator,Abstract
+I043,"Ning, Zhenyuan (2023)",Liver,333,CV,Regularisation,0.545,Comparator,Abstract
+I043,"Ning, Zhenyuan (2023)",Liver,333,CV,SVM,0.601,Comparator,Abstract
+I043,"Ning, Zhenyuan (2023)",Liver,333,CV,Other,0.719,Proposed,Abstract
+I044,"Ning, Zhenyuan (2023)",Lung,403,CV,CPH,0.536,Comparator,Abstract
+I044,"Ning, Zhenyuan (2023)",Lung,403,CV,RSF,0.557,Comparator,Abstract
+I044,"Ning, Zhenyuan (2023)",Lung,403,CV,Regularisation,0.54,Comparator,Abstract
+I044,"Ning, Zhenyuan (2023)",Lung,403,CV,SVM,0.568,Comparator,Abstract
+I044,"Ning, Zhenyuan (2023)",Lung,403,CV,Other,0.708,Proposed,Abstract
+I045,"Ning, Zhenyuan (2023)",Lung,438,CV,CPH,0.57,Comparator,Abstract
+I045,"Ning, Zhenyuan (2023)",Lung,438,CV,RSF,0.579,Comparator,Abstract
+I045,"Ning, Zhenyuan (2023)",Lung,438,CV,Regularisation,0.588,Comparator,Abstract
+I045,"Ning, Zhenyuan (2023)",Lung,438,CV,SVM,0.577,Comparator,Abstract
+I045,"Ning, Zhenyuan (2023)",Lung,438,CV,Other,0.695,Proposed,Abstract
+I046,"Gu, Wangrong (2021)",Lung,86,CV,CPH,0.4318,Comparator,Abstract
+I046,"Gu, Wangrong (2021)",Lung,86,CV,Regularisation,0.7078,Comparator,Abstract
+I046,"Gu, Wangrong (2021)",Lung,86,CV,Other,0.7108,Proposed,Abstract
+I047,"Van Belle, Vanya (2011)",Lung,139,train/test split,CPH,0.68,Comparator,Abstract
+I047,"Van Belle, Vanya (2011)",Lung,139,train/test split,SVM,0.69,Proposed,Abstract
+I048,"Van Belle, Vanya (2011)",Lung,167,train/test split,CPH,0.61,Comparator,Abstract
+I048,"Van Belle, Vanya (2011)",Lung,167,train/test split,SVM,0.62,Proposed,Abstract
+I049,"Tang, Bo (2019)",Lung,98,train/test split,CPH,0.517,Comparator,Table 3
+I049,"Tang, Bo (2019)",Lung,98,train/test split,Deep Learning,0.673,Proposed,Abstract
+I049,"Tang, Bo (2019)",Lung,98,train/test split,Regularisation,0.449,Comparator,Table 3
+I049,"Tang, Bo (2019)",Lung,98,train/test split,Boosting,0.524,Comparator,Table 3
+I050,"Chi, Shengqiang (2021)",Lung,28927,train/test split,CPH,0.7069,Comparator,Abstract
+I050,"Chi, Shengqiang (2021)",Lung,28927,train/test split,RSF,0.6937,Comparator,Abstract
+I050,"Chi, Shengqiang (2021)",Lung,28927,train/test split,Deep Learning,0.7276,Proposed,Abstract
+I050,"Chi, Shengqiang (2021)",Lung,28927,train/test split,Boosting,0.6904,Comparator,Abstract
+I050,"Chi, Shengqiang (2021)",Lung,28927,train/test split,Shallow Neural Network,0.7137,Comparator,Abstract
+I051,"Wang, Jianyong (2021)",Lung,1137,Train/Test split,CPH,0.5612,Comparator,Experiment
+I051,"Wang, Jianyong (2021)",Lung,1137,Train/Test split,Deep Learning,0.6367,Proposed,Abstract/ Experiment
+I051,"Wang, Jianyong (2021)",Lung,1137,Train/Test split,Shallow Neural Network,0.5627,Comparator,Experiment
+I052,"Yang, Bin (2020)",Lung,109,Train/Test split,CPH,0.729,Comparator,Table 2
+I052,"Yang, Bin (2020)",Lung,109,Train/Test split,Regularisation,0.737,Comparator,Table 2
+I053,"Oh, Seungwon (2023)",Lung,2687,Train/Test split,CPH,0.747,Comparator,Abstract
+I053,"Oh, Seungwon (2023)",Lung,2687,Train/Test split,Shallow Neural Network,0.749,Comparator,Abstract
+I054,"Yang, Linlin (2022)",Lung,16613,Train/Test split,CPH,0.683,Comparator,Abstract
+I054,"Yang, Linlin (2022)",Lung,16613,Train/Test split,RSF,0.688,Comparator,Abstract
+I054,"Yang, Linlin (2022)",Lung,16613,Train/Test split,Deep Learning,0.725,Proposed,Abstract
+I055,"Hong, Duo (2021)",Lung,165,Train/Test split,CPH,0.698,Comparator,Result
+I055,"Hong, Duo (2021)",Lung,165,Train/Test split,Regularisation,0.677,Comparator,Result
+I056,"Ning, Zhenyuan (2023)",Melanoma,367,CV,CPH,0.493,Comparator,Abstract
+I056,"Ning, Zhenyuan (2023)",Melanoma,367,CV,RSF,0.515,Comparator,Abstract
+I056,"Ning, Zhenyuan (2023)",Melanoma,367,CV,Regularisation,0.505,Comparator,Abstract
+I056,"Ning, Zhenyuan (2023)",Melanoma,367,CV,SVM,0.538,Comparator,Abstract
+I056,"Ning, Zhenyuan (2023)",Melanoma,367,CV,Other,0.653,Proposed,Abstract
+I057,"Ning, Zhenyuan (2023)",Ovarian,295,CV,CPH,0.549,Comparator,Abstract
+I057,"Ning, Zhenyuan (2023)",Ovarian,295,CV,RSF,0.571,Comparator,Abstract
+I057,"Ning, Zhenyuan (2023)",Ovarian,295,CV,Regularisation,0.555,Comparator,Abstract
+I057,"Ning, Zhenyuan (2023)",Ovarian,295,CV,SVM,0.556,Comparator,Abstract
+I057,"Ning, Zhenyuan (2023)",Ovarian,295,CV,Other,0.682,Proposed,Abstract
+I058,"Kim, Hyunsuk (2022)",Pancreatic,12905,CV,CPH,0.64361,Comparator,Abstract/ Table 4
+I058,"Kim, Hyunsuk (2022)",Pancreatic,12905,CV,RSF,0.63363,Comparator,Abstract/ Table 4
+I058,"Kim, Hyunsuk (2022)",Pancreatic,12905,CV,SVM,0.62333,Comparator,Abstract/ Table 4
+I059,"Van Belle, Vanya (2011)",Prostate,482,train/test split,CPH,0.77,Comparator,Abstract
+I059,"Van Belle, Vanya (2011)",Prostate,482,train/test split,SVM,0.76,Proposed,Abstract
+I060,"Chi, Shengqiang (2021)",Prostate,181249,train/test split,CPH,0.8007,Comparator,Abstract
+I060,"Chi, Shengqiang (2021)",Prostate,181249,train/test split,RSF,0.8023,Comparator,Abstract
+I060,"Chi, Shengqiang (2021)",Prostate,181249,train/test split,Deep Learning,0.8049,Proposed,Abstract
+I060,"Chi, Shengqiang (2021)",Prostate,181249,train/test split,Boosting,0.7829,Comparator,Abstract
+I060,"Chi, Shengqiang (2021)",Prostate,181249,train/test split,Shallow Neural Network,0.8059,Comparator,Abstract
+I061,"Ning, Zhenyuan (2023)",Uterine,539,CV,CPH,0.566,Comparator,Abstract
+I061,"Ning, Zhenyuan (2023)",Uterine,539,CV,RSF,0.614,Comparator,Abstract
+I061,"Ning, Zhenyuan (2023)",Uterine,539,CV,Regularisation,0.603,Comparator,Abstract
+I061,"Ning, Zhenyuan (2023)",Uterine,539,CV,SVM,0.626,Comparator,Abstract
+I061,"Ning, Zhenyuan (2023)",Uterine,539,CV,Other,0.711,Proposed,Abstract
+I062,"Zhao, Zhangxin (2023)",Uterine,539,CV,CPH,0.544,Comparator,Abstract/ Table 2
+I062,"Zhao, Zhangxin (2023)",Uterine,539,CV,Deep Learning,0.659,Comparator,Abstract/ Table 2
+I062,"Zhao, Zhangxin (2023)",Uterine,539,CV,Regularisation,0.597,Comparator,Abstract/ Table 2
+I062,"Zhao, Zhangxin (2023)",Uterine,539,CV,Other,0.711,Proposed,Abstract/ Table 2
+I063,"Mysona, D. P. (2020)",Uterine,165,Train/Test split,CPH,0.73,Comparator,Abstract
+I063,"Mysona, D. P. (2020)",Uterine,165,Train/Test split,RSF,0.73,Comparator,Abstract
+I064,"Yang, Bin (2020)",Uterine,1751,Train/Test split,CPH,0.729,Comparator,Table 2
+I064,"Yang, Bin (2020)",Uterine,1751,Train/Test split,Regularisation,0.737,Comparator,Table 2
+I065,"Qu, Wenjie (2021)",Uterine,797,Train/Test split,CPH,0.726,Comparator,Abstract
+I065,"Qu, Wenjie (2021)",Uterine,797,Train/Test split,Shallow Neural Network,0.774,Proposed,Abstract
+I066,"Ning, Zhenyuan (2023)",Thyroid,499,CV,CPH,0.577,Comparator,Abstract
+I066,"Ning, Zhenyuan (2023)",Thyroid,499,CV,RSF,0.655,Comparator,Abstract
+I066,"Ning, Zhenyuan (2023)",Thyroid,499,CV,Regularisation,0.664,Comparator,Abstract
+I066,"Ning, Zhenyuan (2023)",Thyroid,499,CV,SVM,0.705,Comparator,Abstract
+I066,"Ning, Zhenyuan (2023)",Thyroid,499,CV,Other,0.862,Proposed,Abstract

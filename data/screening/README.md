@@ -31,3 +31,11 @@ The screening records provide an auditable link between the initially identified
 Screening records are maintained under Git version control.
 
 Changes to screening decisions are recorded through the repository history to preserve transparency in the review process.
+
+## Files
+
+| File | Content |
+|---|---|
+| `screening.csv` | One row per record screened (159 records): source, duplicate link, bibliographic details, title and abstract decisions of reviewer 1 and reviewer 2, the agreed title and abstract decision, the full-text decision, and the exclusion criterion and reason |
+
+Exclusion criteria are coded `Ex1` to `Ex7`, corresponding to E1 to E7 in Section 5.2 of the protocol. Counts for the study selection flow are in `supplementary/prisma_flow.md`.

@@ -4,12 +4,12 @@
 
 | Protocol item | Details |
 |---|---|
-| **Protocol version** | 1.1 |
-| **Protocol date** | 14 October 2026 |
-| **Review type** | Systematic literature review (SLR), including a comparative analysis of baseline survival models |
+| **Protocol version** | 1.2 |
+| **Protocol date** | 20 December 2026 |
+| **Review type** | Systematic literature review (SLR), including a comparative analysis of baseline survival models (Component A) and a separately reported re-analysis of a published comparative dataset (Component B) |
 | **Publication window** | January 2023–September 2026, inclusive |
 | **Registration** | Zenodo: https://doi.org/10.5281/zenodo.23470253 |
-| **Status** | Protocol prepared; search and review stages should be documented as they are completed |
+| **Status** | Searching, screening, data extraction, and quality appraisal completed; synthesis in progress. See Section 21 and `protocol/amendments.md` |
 
 ## 1. Background and rationale
 
@@ -61,9 +61,15 @@ The workbook permits ML, DL, and computational/statistical survival-analysis mod
 
 Traditional statistical models will not automatically be treated as ML/DL models. Their role in each paper (primary predictive method, feature-processing component, or comparator) will be recorded separately.
 
-### 4.2 Interpretation of the survival-classification/ordinary-regression exclusion
+### 4.2 Interpretation of the survival-classification/ordinary-regression exclusion (E5)
 
-The workbook lists “cancer survival classification or ordinary regression” as an exclusion criterion. For consistent screening, this protocol interprets that criterion as excluding studies that use only generic classification or ordinary regression without a defined cancer survival/prognostic endpoint or an appropriate survival-analysis formulation. A study that predicts a clearly defined survival endpoint at a fixed time horizon should be assessed against the full eligibility criteria and the protocol interpretation should be applied consistently. This rule should be confirmed by the review team before screening begins and any decision documented as a protocol clarification.
+The review team agreed the following operational rule before screening began, and it was applied at both screening stages.
+
+A study is **excluded under E5** when survival is reduced to a classification or ordinary regression task: the prediction target is a binary or categorical survival status (for example, alive or dead, or survival beyond a fixed number of years) or a discrete risk group, the model is evaluated only with classification measures such as accuracy, recall, F1 score, confusion matrices, or ROC-AUC on that status, and neither survival time nor censoring is modelled.
+
+A study is **not excluded under E5** when it fits a time-to-event model that accounts for censoring, even if it additionally reports discrimination at fixed time horizons (for example, 1-, 3-, or 5-year AUC). Such fixed-horizon results are reported separately from time-to-event results in the synthesis (Section 14). Discrete-time survival models that handle censoring are likewise not excluded.
+
+The wording of this section was revised in protocol version 1.2 to state the rule as applied; see `protocol/amendments.md`, entry A1.
 
 ## 5. Eligibility criteria
 
@@ -92,7 +98,7 @@ Apply the exclusion criteria in the order shown. At full-text screening, record 
 | 2 | **E2** | Ineligible publication type | Review, systematic review, survey, editorial, letter, book chapter, or other non-primary research publication. |
 | 3 | **E3** | Not focused on cancer | The study does not concern cancer or a defined cancer population. |
 | 4 | **E4** | No survival outcome evaluated | Focuses only on diagnosis, detection, classification, segmentation, staging, or treatment response without evaluating survival outcomes. |
-| 5 | **E5** | Survival classification or ordinary regression only | Applies the protocol interpretation in Section 4.2: generic classification or ordinary regression without a defined cancer survival/prognostic endpoint or appropriate survival-analysis formulation. |
+| 5 | **E5** | Survival classification or ordinary regression only | Applies the operational rule in Section 4.2: survival is reduced to a binary or categorical status or risk group and evaluated with classification measures, without modelling survival time or censoring. |
 | 6 | **E6** | Insufficient methodological information | The population/data, modelling approach, or relevant outcome cannot be established sufficiently for extraction. |
 | 7 | **E7** | Duplicate record | The record duplicates another identified publication; retain the preferred record and link duplicates where useful. |
 
@@ -259,11 +265,41 @@ A comparison may be included when:
 
 Record comparisons that do not meet these conditions in the descriptive synthesis, but do not treat them as like-for-like evidence in the primary baseline comparison.
 
+Each included study is coded in the extraction form (column *Eligible for comparative analysis*) as `Yes` or as `No` with one reason code:
+
+| Code | Reason the study is not eligible for the comparative analysis | Condition not met |
+|---|---|---|
+| **R1** | Fewer than two comparator models are evaluated. | 1 |
+| **R2** | The models are evaluated on different data or different splits. | 2, 3 |
+| **R3** | No metric is shared by the models being compared. | 4 |
+| **R4** | Numeric values are available only in figures, or are not reported. | 4 |
+
 ### 15.3 Comparison extraction and synthesis
 
 For every eligible comparison, extract model names, cohort, feature set, validation protocol, metric and variant, numeric values, tuning information, and whether the values were generated by the study authors or taken from previous work.
 
 Summarize which baseline performs better within each eligible comparison and report the difference in the metric when it can be calculated from the reported values. Treat comparisons from the same study as potentially dependent. Avoid claiming that one model is universally superior based on a small or heterogeneous set of comparisons. If evidence is too sparse or inconsistent, provide a descriptive table rather than a pooled estimate.
+
+Each model in a comparison is recorded with its role in the source study: `Proposed` (the study's own model) or `Comparator`. The primary comparison is made among comparator models; proposed models are recorded so that their effect on the comparison can be examined separately.
+
+### 15.4 Handling of discrimination metric variants
+
+The concordance index is the primary discrimination measure for the comparative analysis. Metric variants are recorded using the source study's own definition and are not treated as interchangeable (Section 12.3).
+
+An AUC value is used in the comparison only when the source study states that it is time-dependent or gives the time horizon at which it was computed. Fixed-horizon AUC values are grouped by horizon and reported separately from integrated time-dependent AUC values. An AUC computed on binary survival status without a time horizon, or reported without a definition, is retained in the comparison data with the label `AUC (binary status)` or `AUC (not defined)` and is not used in the comparison. See `protocol/amendments.md`, entry A9.
+
+### 15.5 Component B: re-analysis of a published comparative dataset
+
+Component B is a secondary analysis of the comparative dataset published with the systematic review by O'Donnell et al. (2025), *A systematic review on machine learning techniques for survival analysis in cancer*, Cancer Medicine 14(22):e71375, https://doi.org/10.1002/cam4.71375. The dataset is available at https://doi.org/10.5281/zenodo.17191829. It reports, for each comparison instance in the studies that review included, the concordance index of each method family evaluated.
+
+The published dataset does not identify which model in each instance was the source study's own proposed model. Because a study's proposed model is usually reported as its best performer, comparisons that include it may favour newer methods for reasons unrelated to the method family. Component B addresses this as follows.
+
+1. Each model row in the dataset is labelled `Proposed` or `Comparator` by one reviewer after consulting the source publication. The part of the publication that supports the judgement is recorded (column *Evidence for role judgement*).
+2. The primary analysis compares method families within each instance using comparator rows only.
+3. A secondary analysis repeats the comparison with proposed models included, and the change in results between the two analyses is reported.
+4. Results are counted at study level as the primary unit; instance-level counts are reported as secondary and are not independent.
+
+Component B is reported separately from the comparative analysis of the studies identified by this review's own search (Component A). The two components cover different publication periods and were assembled by different procedures, so their results are not pooled. The labelled dataset is provided in `data/extraction/component_b.csv`. Role labels were assigned by a single reviewer; this is stated as a limitation. See `protocol/amendments.md`, entry A10.
 
 ## 16. Analysis and visualization
 
@@ -306,13 +342,25 @@ Use version control to track changes to the protocol, search strings, screening 
 
 Do not silently change eligibility criteria or search limits after observing the results.
 
+Amendments, clarifications, and deviations from this protocol are recorded in `protocol/amendments.md`.
+
 ## 20. Protocol registration
 
-Register the protocol on OSF Registries if that remains the selected registration route. Add the registration identifier and link to this document once registration is complete. Do not describe the protocol as registered before the registration has been completed.
+The protocol and the accompanying research materials are deposited on Zenodo: https://doi.org/10.5281/zenodo.23470253. The deposit provides a public, timestamped, and versioned record. It is not a registration in a systematic review registry such as PROSPERO or OSF Registries, and the review should not be described as prospectively registered. See `protocol/amendments.md`, entry A8.
 
 ## 21. Review status
 
-At the time this protocol is prepared, the accompanying workbook specifies the search sources, draft queries, five research questions, and eligibility criteria. Final executed searches, screening, extraction, appraisal, and synthesis should be marked complete only after each activity has actually been performed. Update this section as the review progresses.
+Status at protocol version 1.2 (20 December 2026):
+
+| Stage | Status | Record |
+|---|---|---|
+| Database searching | Completed 26-30 September 2026; six sources; 13,476 records returned | `search/search_log.csv`, `search/search_strategy.md` |
+| Record selection and screening | Completed; 159 records screened, 106 reports assessed in full text, 64 studies included | `data/screening/screening.csv`, `supplementary/prisma_flow.md` |
+| Data extraction | Completed for 64 included studies | `data/extraction/extraction_form.csv` |
+| Comparative analysis data (Component A) | Completed; 27 studies, 156 comparison instances, 793 model results | `data/extraction/comparison.csv` |
+| Quality appraisal | Completed for the 27 comparative-analysis studies by one assessor | `data/extraction/quality_appraisal.csv` |
+| Component B role labelling | Completed; 38 studies, 66 instances, 215 model results | `data/extraction/component_b.csv` |
+| Synthesis and manuscript | In progress | |
 
 ## 22. Authors
 

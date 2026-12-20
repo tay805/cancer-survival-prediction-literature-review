@@ -1,39 +1,61 @@
 # Search Strategy
 
-This directory contains the search strategies and search-result records used to identify literature for the cancer survival prediction review.
+This directory records the searches as they were run. The planned sources and queries are in Sections 7 and 8 of `protocol/protocol.md`. Differences between the plan and what was done are recorded in `protocol/amendments.md`.
 
-## Information Sources
+## Files
 
-The literature search covers relevant scholarly databases and information sources, including:
+| File | Content |
+|---|---|
+| `search_log.csv` | One row per search: date, source, query identifier, query exactly as run, filters and limits applied, and number of records returned |
+| `search_strategy.md` | This description |
 
-* Scopus
-* Web of Science
-* PubMed
-* IEEE Xplore
-* ScienceDirect
-* Other relevant scholarly databases where applicable
+## Sources searched
 
-## Search Documentation
+Six sources were searched between 26 and 30 September 2026.
 
-The search documentation records:
+| Query | Source | Date searched | Filters and limits as applied | Records returned |
+|---|---|---|---|---:|
+| L1 | Lens.org | 26 September 2026 | Year published 2023-2026; publication type journal article, conference proceedings article, or journal; reviews excluded | 2,367 |
+| I2 | IEEE Xplore | 29 September 2026 | Year published 2023-2026; open access only | 38 |
+| A3 | ACM Digital Library | 29 September 2026 | None recorded | 348 |
+| S4 | Springer Nature Link | 29 September 2026 | Research article or conference paper; 2023-2026; English; open access | 5,180 |
+| F5 | Frontiers | 30 September 2026 | Articles: original research; past year | 3,442 |
+| P6 | PubMed | 30 September 2026 | 2023-2026; published journal article | 2,101 |
+| | **Total** | | | **13,476** |
 
-* Database name
-* Search string
-* Search fields
-* Search date
-* Publication date range
-* Language restrictions, where applicable
-* Filters applied
-* Number of records retrieved
+The query for each source, exactly as run, is in `search_log.csv` and in Section 8.2 of the protocol. The Lens.org and PubMed queries are restricted to title and abstract fields (PubMed also uses MeSH headings). The recorded queries for the other four sources contain no field restrictions.
 
-## Search Results
+No registers were searched. No reference-list checking, citation searching, or other supplementary searching was carried out.
 
-The search-result files contain the bibliographic records retrieved from the respective information sources.
+## Selection of records for screening
 
-Duplicate records are identified and documented during the screening and data-management process.
+The searches returned more records than could be screened in full. In each source, results were ordered by the platform's relevance ranking and titles were examined in that order. Records whose titles indicated a possible eligible study were downloaded. Examination stopped in each source at the point where a page of results contained no relevant titles.
+
+| Source | Records returned | Records downloaded for screening |
+|---|---:|---:|
+| Lens.org | 2,367 | 39 |
+| IEEE Xplore | 38 | 17 |
+| ACM Digital Library | 348 | 31 |
+| Springer Nature Link | 5,180 | 37 |
+| Frontiers | 3,442 | 10 |
+| PubMed | 2,101 | 25 |
+| **Total** | **13,476** | **159** |
+
+The number of titles examined and the results page reached in each source were not recorded. The 159 downloaded records entered title and abstract screening (`data/screening/screening.csv`).
+
+## Deviations from the planned search
+
+| Deviation | Sources affected | Amendment entry |
+|---|---|---|
+| Search limited to open-access content | IEEE Xplore, Springer Nature Link | A2 |
+| Search limited to the past year instead of the full publication window | Frontiers | A3 |
+| No publication-year limit applied at the interface | ACM Digital Library | A4 |
+| Records selected by title from relevance-ranked results instead of full export | All six | A5 |
+
+## Duplicates
+
+Duplicates were identified during title and abstract screening. Five records were duplicates of retained records and were excluded under criterion E7 (amendment entry A6).
 
 ## Reproducibility
 
-The exact search strings used for each database are maintained in this directory.
-
-The search documentation provides a reproducible record of the literature-identification process and supports future updates of the review.
+The queries, dates, filters, and result counts are recorded so that each search can be re-run. Two limits on reproducibility apply. Result counts change as the sources are updated. The selection of records from relevance-ranked results depends on each platform's ranking at the time of searching and cannot be reproduced exactly.

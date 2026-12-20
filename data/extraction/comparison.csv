@@ -1,0 +1,794 @@
+Study ID,Instance ID,Cohort,Feature set,Validation protocol,Metric variant,Model name,Model group,Role,Discrimination value,Calibration measure,Calibration value,Comparator tuned,Tuning described how,Source of result,Value location
+CP7,CP7-1,TCIA-HCC (Training Set),radiomics + clinical data,5-fold CV,AUC (binary status),CoxPH,Statistical/ML/neural,Comparator,0.834,NA,NA,Not stated,,Produced by authors,Table 3
+CP7,CP7-1,TCIA-HCC (Training Set),radiomics + clinical data,5-fold CV,AUC (binary status),GBM,Statistical/ML/neural,Comparator,0.805,NA,NA,Yes,Grid Search,Produced by authors,Table 3
+CP7,CP7-1,TCIA-HCC (Training Set),radiomics + clinical data,5-fold CV,AUC (binary status),RSF,Statistical/ML/neural,Comparator,0.862,NA,NA,Yes,Grid Search,Produced by authors,Table 3
+CP7,CP7-1,TCIA-HCC (Training Set),radiomics + clinical data,5-fold CV,AUC (binary status),XGBoost,Statistical/ML/neural,Comparator,0.979,NA,NA,Yes,Grid Search,Produced by authors,Table 3
+CP7,CP7-2,TCIA-HCC (Training Set),radiomics + clinical data,5-fold CV,C-index,CoxPH,Statistical/ML/neural,Comparator,0.692,NA,NA,Not stated,,Produced by authors,Table 3
+CP7,CP7-2,TCIA-HCC (Training Set),radiomics + clinical data,5-fold CV,C-index,GBM,Statistical/ML/neural,Comparator,0.656,NA,NA,Yes,Grid Search,Produced by authors,Table 3
+CP7,CP7-2,TCIA-HCC (Training Set),radiomics + clinical data,5-fold CV,C-index,RSF,Statistical/ML/neural,Comparator,0.696,NA,NA,Yes,Grid Search,Produced by authors,Table 3
+CP7,CP7-2,TCIA-HCC (Training Set),radiomics + clinical data,5-fold CV,C-index,XGBoost,Statistical/ML/neural,Comparator,0.985,NA,NA,Yes,Grid Search,Produced by authors,Table 3
+CP7,CP7-3,TCIA-HCC (Training Set),radiomics,5-fold CV,AUC (binary status),CoxPH,Statistical/ML/neural,Comparator,0.781,NA,NA,Not stated,,Produced by authors,Table 3
+CP7,CP7-3,TCIA-HCC (Training Set),radiomics,5-fold CV,AUC (binary status),GBM,Statistical/ML/neural,Comparator,0.8,NA,NA,Yes,Grid Search,Produced by authors,Table 3
+CP7,CP7-3,TCIA-HCC (Training Set),radiomics,5-fold CV,AUC (binary status),RSF,Statistical/ML/neural,Comparator,0.822,NA,NA,Yes,Grid Search,Produced by authors,Table 3
+CP7,CP7-3,TCIA-HCC (Training Set),radiomics,5-fold CV,AUC (binary status),XGBoost,Statistical/ML/neural,Comparator,0.822,NA,NA,Yes,Grid Search,Produced by authors,Table 3
+CP7,CP7-4,TCIA-HCC (Training Set),radiomics,5-fold CV,C-index,CoxPH,Statistical/ML/neural,Comparator,0.663,NA,NA,Not stated,,Produced by authors,Table 3
+CP7,CP7-4,TCIA-HCC (Training Set),radiomics,5-fold CV,C-index,GBM,Statistical/ML/neural,Comparator,0.652,NA,NA,Yes,Grid Search,Produced by authors,Table 3
+CP7,CP7-4,TCIA-HCC (Training Set),radiomics,5-fold CV,C-index,RSF,Statistical/ML/neural,Comparator,0.674,NA,NA,Yes,Grid Search,Produced by authors,Table 3
+CP7,CP7-4,TCIA-HCC (Training Set),radiomics,5-fold CV,C-index,XGBoost,Statistical/ML/neural,Comparator,0.979,NA,NA,Yes,Grid Search,Produced by authors,Table 3
+CP7,CP7-5,TCIA-HCC (Training Set),Clinical,5-fold CV,AUC (binary status),CoxPH,Statistical/ML/neural,Comparator,0.726,NA,NA,Not stated,,Produced by authors,Table 3
+CP7,CP7-5,TCIA-HCC (Training Set),Clinical,5-fold CV,AUC (binary status),GBM,Statistical/ML/neural,Comparator,0.718,NA,NA,Yes,Grid Search,Produced by authors,Table 3
+CP7,CP7-5,TCIA-HCC (Training Set),Clinical,5-fold CV,AUC (binary status),RSF,Statistical/ML/neural,Comparator,0.728,NA,NA,Yes,Grid Search,Produced by authors,Table 3
+CP7,CP7-5,TCIA-HCC (Training Set),Clinical,5-fold CV,AUC (binary status),XGBoost,Statistical/ML/neural,Comparator,0.706,NA,NA,Yes,Grid Search,Produced by authors,Table 3
+CP7,CP7-6,TCIA-HCC (Training Set),Clinical,5-fold CV,C-index,CoxPH,Statistical/ML/neural,Comparator,0.604,NA,NA,Not stated,,Produced by authors,Table 3
+CP7,CP7-6,TCIA-HCC (Training Set),Clinical,5-fold CV,C-index,GBM,Statistical/ML/neural,Comparator,0.57,NA,NA,Yes,Grid Search,Produced by authors,Table 3
+CP7,CP7-6,TCIA-HCC (Training Set),Clinical,5-fold CV,C-index,RSF,Statistical/ML/neural,Comparator,0.579,NA,NA,Yes,Grid Search,Produced by authors,Table 3
+CP7,CP7-6,TCIA-HCC (Training Set),Clinical,5-fold CV,C-index,XGBoost,Statistical/ML/neural,Comparator,0.556,NA,NA,Yes,Grid Search,Produced by authors,Table 3
+CP7,CP7-7,TCIA-HCC (Test Set),radiomics + clinical data,5-fold CV,AUC (binary status),CoxPH,Statistical/ML/neural,Comparator,0.655,NA,NA,Not stated,,Produced by authors,Table 4
+CP7,CP7-7,TCIA-HCC (Test Set),radiomics + clinical data,5-fold CV,AUC (binary status),GBM,Statistical/ML/neural,Comparator,0.631,NA,NA,Yes,Grid Search,Produced by authors,Table 4
+CP7,CP7-7,TCIA-HCC (Test Set),radiomics + clinical data,5-fold CV,AUC (binary status),RSF,Statistical/ML/neural,Comparator,0.607,NA,NA,Yes,Grid Search,Produced by authors,Table 4
+CP7,CP7-7,TCIA-HCC (Test Set),radiomics + clinical data,5-fold CV,AUC (binary status),XGBoost,Statistical/ML/neural,Comparator,0.75,NA,NA,Yes,Grid Search,Produced by authors,Table 4
+CP7,CP7-8,TCIA-HCC (Test Set),radiomics + clinical data,5-fold CV,C-index,CoxPH,Statistical/ML/neural,Comparator,0.615,NA,NA,Not stated,,Produced by authors,Table 4
+CP7,CP7-8,TCIA-HCC (Test Set),radiomics + clinical data,5-fold CV,C-index,GBM,Statistical/ML/neural,Comparator,0.56,NA,NA,Yes,Grid Search,Produced by authors,Table 4
+CP7,CP7-8,TCIA-HCC (Test Set),radiomics + clinical data,5-fold CV,C-index,RSF,Statistical/ML/neural,Comparator,0.578,NA,NA,Yes,Grid Search,Produced by authors,Table 4
+CP7,CP7-8,TCIA-HCC (Test Set),radiomics + clinical data,5-fold CV,C-index,XGBoost,Statistical/ML/neural,Comparator,0.512,NA,NA,Yes,Grid Search,Produced by authors,Table 4
+CP7,CP7-9,TCIA-HCC (Test Set),radiomics,5-fold CV,AUC (binary status),CoxPH,Statistical/ML/neural,Comparator,0.69,NA,NA,Not stated,,Produced by authors,Table 4
+CP7,CP7-9,TCIA-HCC (Test Set),radiomics,5-fold CV,AUC (binary status),GBM,Statistical/ML/neural,Comparator,0.607,NA,NA,Yes,Grid Search,Produced by authors,Table 4
+CP7,CP7-9,TCIA-HCC (Test Set),radiomics,5-fold CV,AUC (binary status),RSF,Statistical/ML/neural,Comparator,0.583,NA,NA,Yes,Grid Search,Produced by authors,Table 4
+CP7,CP7-9,TCIA-HCC (Test Set),radiomics,5-fold CV,AUC (binary status),XGBoost,Statistical/ML/neural,Comparator,0.702,NA,NA,Yes,Grid Search,Produced by authors,Table 4
+CP7,CP7-10,TCIA-HCC (Test Set),radiomics,5-fold CV,C-index,CoxPH,Statistical/ML/neural,Comparator,0.615,NA,NA,Not stated,,Produced by authors,Table 4
+CP7,CP7-10,TCIA-HCC (Test Set),radiomics,5-fold CV,C-index,GBM,Statistical/ML/neural,Comparator,0.558,NA,NA,Yes,Grid Search,Produced by authors,Table 4
+CP7,CP7-10,TCIA-HCC (Test Set),radiomics,5-fold CV,C-index,RSF,Statistical/ML/neural,Comparator,0.554,NA,NA,Yes,Grid Search,Produced by authors,Table 4
+CP7,CP7-10,TCIA-HCC (Test Set),radiomics,5-fold CV,C-index,XGBoost,Statistical/ML/neural,Comparator,0.534,NA,NA,Yes,Grid Search,Produced by authors,Table 4
+CP7,CP7-11,TCIA-HCC (Test Set),Clinical,5-fold CV,AUC (binary status),CoxPH,Statistical/ML/neural,Comparator,0.524,NA,NA,Not stated,,Produced by authors,Table 4
+CP7,CP7-11,TCIA-HCC (Test Set),Clinical,5-fold CV,AUC (binary status),GBM,Statistical/ML/neural,Comparator,0.613,NA,NA,Yes,Grid Search,Produced by authors,Table 4
+CP7,CP7-11,TCIA-HCC (Test Set),Clinical,5-fold CV,AUC (binary status),RSF,Statistical/ML/neural,Comparator,0.571,NA,NA,Yes,Grid Search,Produced by authors,Table 4
+CP7,CP7-11,TCIA-HCC (Test Set),Clinical,5-fold CV,AUC (binary status),XGBoost,Statistical/ML/neural,Comparator,0.649,NA,NA,Yes,Grid Search,Produced by authors,Table 4
+CP7,CP7-12,TCIA-HCC (Test Set),Clinical,5-fold CV,C-index,CoxPH,Statistical/ML/neural,Comparator,0.575,NA,NA,Not stated,,Produced by authors,Table 4
+CP7,CP7-12,TCIA-HCC (Test Set),Clinical,5-fold CV,C-index,GBM,Statistical/ML/neural,Comparator,0.579,NA,NA,Yes,Grid Search,Produced by authors,Table 4
+CP7,CP7-12,TCIA-HCC (Test Set),Clinical,5-fold CV,C-index,RSF,Statistical/ML/neural,Comparator,0.59,NA,NA,Yes,Grid Search,Produced by authors,Table 4
+CP7,CP7-12,TCIA-HCC (Test Set),Clinical,5-fold CV,C-index,XGBoost,Statistical/ML/neural,Comparator,0.585,NA,NA,Yes,Grid Search,Produced by authors,Table 4
+CP15,CP15-1,In-house NPC cohort (Training Set),Clinical + Tumor burden,Holdout 813/408,AUC (5-year),XGBoost,Statistical/ML/neural,Comparator,0.881,NA,NA,Yes,5-fold cross-validation calibration,Produced by authors,Table 2
+CP15,CP15-1,In-house NPC cohort (Training Set),Clinical + Tumor burden,Holdout 813/409,AUC (5-year),DeepHit,Statistical/ML/neural,Comparator,0.845,NA,NA,Yes,Early stopping & hyperparameter grid search,Produced by authors,Table 2
+CP15,CP15-1,In-house NPC cohort (Training Set),Clinical + Tumor burden,Holdout 813/410,AUC (5-year),Nomogram,Statistical/ML/neural,Comparator,0.764,NA,NA,Not stated,,Produced by authors,Table 2
+CP15,CP15-2,In-house NPC cohort (Training Set),Clinical + Tumor burden,Holdout 813/411,C-index,XGBoost,Statistical/ML/neural,Comparator,0.849,NA,NA,Yes,5-fold cross-validation calibration,Produced by authors,Table 2
+CP15,CP15-2,In-house NPC cohort (Training Set),Clinical + Tumor burden,Holdout 813/412,C-index,DeepHit,Statistical/ML/neural,Comparator,0.811,NA,NA,Yes,Early stopping & hyperparameter grid search,Produced by authors,Table 2
+CP15,CP15-2,In-house NPC cohort (Training Set),Clinical + Tumor burden,Holdout 813/413,C-index,Nomogram,Statistical/ML/neural,Comparator,0.73,NA,NA,Not stated,,Produced by authors,Table 2
+CP15,CP15-3,In-house NPC cohort (Validation Set),Clinical + Tumor burden,Holdout 813/408,AUC (5-year),XGBoost,Statistical/ML/neural,Comparator,0.76,NA,NA,Yes,5-fold cross-validation calibration,Produced by authors,Table 2
+CP15,CP15-3,In-house NPC cohort (Validation Set),Clinical + Tumor burden,Holdout 813/409,AUC (5-year),DeepHit,Statistical/ML/neural,Comparator,0.776,NA,NA,Yes,Early stopping & hyperparameter grid search,Produced by authors,Table 2
+CP15,CP15-3,In-house NPC cohort (Validation Set),Clinical + Tumor burden,Holdout 813/410,AUC (5-year),Nomogram,Statistical/ML/neural,Comparator,0.729,NA,NA,Not stated,,Produced by authors,Table 2
+CP15,CP15-4,In-house NPC cohort (Validation Set),Clinical + Tumor burden,Holdout 813/411,C-index,XGBoost,Statistical/ML/neural,Comparator,0.768,NA,NA,Yes,5-fold cross-validation calibration,Produced by authors,Table 2
+CP15,CP15-4,In-house NPC cohort (Validation Set),Clinical + Tumor burden,Holdout 813/412,C-index,DeepHit,Statistical/ML/neural,Comparator,0.767,NA,NA,Yes,Early stopping & hyperparameter grid search,Produced by authors,Table 2
+CP15,CP15-4,In-house NPC cohort (Validation Set),Clinical + Tumor burden,Holdout 813/413,C-index,Nomogram,Statistical/ML/neural,Comparator,0.705,NA,NA,Not stated,,Produced by authors,Table 2
+CP18,CP18-1,Sichuan Cancer Hospital ESCC cohort,Clinical + Laboratory,Repeated k-fold CV,C-index,CoxPH,Statistical/ML/neural,Comparator,0.731,NA,NA,Yes,grid search with 5-fold cross-validation,Produced by authors,Table 2
+CP18,CP18-1,Sichuan Cancer Hospital ESCC cohort,Clinical + Laboratory,Repeated k-fold CV,C-index,Elastic Net,Statistical/ML/neural,Comparator,0.731,NA,NA,Yes,grid search with 5-fold cross-validation,Produced by authors,Table 2
+CP18,CP18-1,Sichuan Cancer Hospital ESCC cohort,Clinical + Laboratory,Repeated k-fold CV,C-index,GBM,Statistical/ML/neural,Comparator,0.728,NA,NA,Yes,grid search with 5-fold cross-validation,Produced by authors,Table 2
+CP18,CP18-1,Sichuan Cancer Hospital ESCC cohort,Clinical + Laboratory,Repeated k-fold CV,C-index,GLMboost,Statistical/ML/neural,Comparator,0.719,NA,NA,Yes,grid search with 5-fold cross-validation,Produced by authors,Table 2
+CP18,CP18-1,Sichuan Cancer Hospital ESCC cohort,Clinical + Laboratory,Repeated k-fold CV,C-index,Random Forest,Statistical/ML/neural,Comparator,0.731,NA,NA,Yes,grid search with 5-fold cross-validation,Produced by authors,Table 2
+CP18,CP18-1,Sichuan Cancer Hospital ESCC cohort,Clinical + Laboratory,Repeated k-fold CV,C-index,Rpart,Statistical/ML/neural,Comparator,0.692,NA,NA,Yes,grid search with 5-fold cross-validation,Produced by authors,Table 2
+CP21,CP21-1,SEER NPC cohort (Training Set),Clinical,Holdout 70/30,C-index,CoxPH,Statistical/ML/neural,Comparator,0.74,NA,NA,Not stated,,Produced by authors,Abstract
+CP21,CP21-1,SEER NPC cohort,Clinical,Holdout 70/30,C-index,RSF,Statistical/ML/neural,Comparator,0.729,NA,NA,Not stated,,Produced by authors,Abstract
+CP21,CP21-1,SEER NPC cohort,Clinical,Holdout 70/30,C-index,SurvivalSVM,Statistical/ML/neural,Comparator,0.785,NA,NA,Not stated,,Produced by authors,Abstract
+CP21,CP21-2,SEER NPC cohort (Test Set),Clinical,Holdout 70/30,C-index,CoxPH,Statistical/ML/neural,Comparator,0.721,NA,NA,Not stated,,Produced by authors,Abstract
+CP22,CP22-1,Soochow Pancreatic Cohort (Training set),Radiomics (CT),Holdout 70/30,AUC (1-year),RSF,Statistical/ML/neural,Comparator,0.831,NA,NA,Yes,"tune.nodesize() on OOB error; ntree=345, nsplit=11",Produced by authors,Table 2
+CP22,CP22-2,Soochow Pancreatic Cohort (Training set),3D CT ROI,Holdout 70/30,AUC (1-year),3D-DenseNet Model,Statistical/ML/neural,Comparator,0.821,NA,NA,Yes,"Monitored test accuracy across 100 epochs, Adam lr=1e-4",Produced by authors,Table 2
+CP22,CP22-3,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (1-year),Logistic Regression,Statistical/ML/neural,Comparator,0.916,NA,NA,Yes,Decision-level integration of tuned models,Produced by authors,Table 2
+CP22,CP22-3,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (1-year),Random Forest,Statistical/ML/neural,Comparator,0.965,NA,NA,Not stated,,Produced by authors,Table 2
+CP22,CP22-3,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (1-year),SVM,Statistical/ML/neural,Comparator,0.922,NA,NA,Not stated,,Produced by authors,Table 2
+CP22,CP22-3,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (1-year),Decision Tree,Statistical/ML/neural,Comparator,0.901,NA,NA,Not stated,,Produced by authors,Table 2
+CP22,CP22-4,Soochow Pancreatic Cohort (Training set),Radiomics (CT),Holdout 70/30,AUC (2-year),RSF,Statistical/ML/neural,Comparator,0.855,NA,NA,Yes,"tune.nodesize() on OOB error; ntree=345, nsplit=11",Produced by authors,Table 2
+CP22,CP22-5,Soochow Pancreatic Cohort (Training set),3D CT ROI,Holdout 70/30,AUC (2-year),3D-DenseNet Model,Statistical/ML/neural,Comparator,0.837,NA,NA,Yes,"Monitored test accuracy across 100 epochs, Adam lr=1e-4",Produced by authors,Table 2
+CP22,CP22-6,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (2-year),Logistic Regression,Statistical/ML/neural,Comparator,0.941,NA,NA,Yes,Decision-level integration of tuned models,Produced by authors,Table 2
+CP22,CP22-6,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (2-year),Random Forest,Statistical/ML/neural,Comparator,0.973,NA,NA,Not stated,,Produced by authors,Table 2
+CP22,CP22-6,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (2-year),SVM,Statistical/ML/neural,Comparator,0.949,NA,NA,Not stated,,Produced by authors,Table 2
+CP22,CP22-6,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (2-year),Decision Tree,Statistical/ML/neural,Comparator,0.888,NA,NA,Not stated,,Produced by authors,Table 2
+CP22,CP22-7,Soochow Pancreatic Cohort (Training set),Radiomics (CT),Holdout 70/30,AUC (3-year),RSF,Statistical/ML/neural,Comparator,0.862,NA,NA,Yes,"tune.nodesize() on OOB error; ntree=345, nsplit=11",Produced by authors,Table 2
+CP22,CP22-8,Soochow Pancreatic Cohort (Training set),3D CT ROI,Holdout 70/30,AUC (3-year),3D-DenseNet Model,Statistical/ML/neural,Comparator,0.789,NA,NA,Yes,"Monitored test accuracy across 100 epochs, Adam lr=1e-4",Produced by authors,Table 2
+CP22,CP22-9,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (3-year),Logistic Regression,Statistical/ML/neural,Comparator,0.941,NA,NA,Yes,Decision-level integration of tuned models,Produced by authors,Table 2
+CP22,CP22-9,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (3-year),Random Forest,Statistical/ML/neural,Comparator,0.979,NA,NA,Not stated,,Produced by authors,Table 2
+CP22,CP22-9,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (3-year),SVM,Statistical/ML/neural,Comparator,0.953,NA,NA,Not stated,,Produced by authors,Table 2
+CP22,CP22-9,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (3-year),Decision Tree,Statistical/ML/neural,Comparator,0.92,NA,NA,Not stated,,Produced by authors,Table 2
+CP22,CP22-10,Soochow Pancreatic Cohort (Test set),Radiomics (CT),Holdout 70/30,AUC (1-year),RSF,Statistical/ML/neural,Comparator,0.782,NA,NA,Yes,"tune.nodesize() on OOB error; ntree=345, nsplit=11",Produced by authors,Table 2
+CP22,CP22-11,Soochow Pancreatic Cohort (Test set),3D CT ROI,Holdout 70/30,AUC (1-year),3D-DenseNet Model,Statistical/ML/neural,Comparator,0.808,NA,NA,Yes,"Monitored test accuracy across 100 epochs, Adam lr=1e-4",Produced by authors,Table 2
+CP22,CP22-12,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (1-year),Logistic Regression,Statistical/ML/neural,Comparator,0.874,NA,NA,Yes,Decision-level integration of tuned models,Produced by authors,Table 2
+CP22,CP22-12,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (1-year),Random Forest,Statistical/ML/neural,Comparator,0.843,NA,NA,Not stated,,Produced by authors,Table 2
+CP22,CP22-12,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (1-year),SVM,Statistical/ML/neural,Comparator,0.852,NA,NA,Not stated,,Produced by authors,Table 2
+CP22,CP22-12,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (1-year),Decision Tree,Statistical/ML/neural,Comparator,0.763,NA,NA,Not stated,,Produced by authors,Table 2
+CP22,CP22-13,Soochow Pancreatic Cohort (Test set),Radiomics (CT),Holdout 70/30,AUC (2-year),RSF,Statistical/ML/neural,Comparator,0.854,NA,NA,Yes,"tune.nodesize() on OOB error; ntree=345, nsplit=11",Produced by authors,Table 2
+CP22,CP22-14,Soochow Pancreatic Cohort (Test set),3D CT ROI,Holdout 70/30,AUC (2-year),3D-DenseNet Model,Statistical/ML/neural,Comparator,0.785,NA,NA,Yes,"Monitored test accuracy across 100 epochs, Adam lr=1e-4",Produced by authors,Table 2
+CP22,CP22-15,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (2-year),Logistic Regression,Statistical/ML/neural,Comparator,0.919,NA,NA,Yes,Decision-level integration of tuned models,Produced by authors,Table 2
+CP22,CP22-15,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (2-year),Random Forest,Statistical/ML/neural,Comparator,0.925,NA,NA,Not stated,,Produced by authors,Table 2
+CP22,CP22-15,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (2-year),SVM,Statistical/ML/neural,Comparator,0.927,NA,NA,Not stated,,Produced by authors,Table 2
+CP22,CP22-15,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (2-year),Decision Tree,Statistical/ML/neural,Comparator,0.791,NA,NA,Not stated,,Produced by authors,Table 2
+CP22,CP22-16,Soochow Pancreatic Cohort (Test set),Radiomics (CT),Holdout 70/30,AUC (3-year),RSF,Statistical/ML/neural,Comparator,0.909,NA,NA,Yes,"tune.nodesize() on OOB error; ntree=345, nsplit=11",Produced by authors,Table 2
+CP22,CP22-17,Soochow Pancreatic Cohort (Test set),3D CT ROI,Holdout 70/30,AUC (3-year),3D-DenseNet Model,Statistical/ML/neural,Comparator,0.749,NA,NA,Yes,"Monitored test accuracy across 100 epochs, Adam lr=1e-4",Produced by authors,Table 2
+CP22,CP22-18,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (3-year),Logistic Regression,Statistical/ML/neural,Comparator,0.944,NA,NA,Yes,Decision-level integration of tuned models,Produced by authors,Table 2
+CP22,CP22-18,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (3-year),Random Forest,Statistical/ML/neural,Comparator,0.938,NA,NA,Not stated,,Produced by authors,Table 2
+CP22,CP22-18,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (3-year),SVM,Statistical/ML/neural,Comparator,0.932,NA,NA,Not stated,,Produced by authors,Table 2
+CP22,CP22-18,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (3-year),Decision Tree,Statistical/ML/neural,Comparator,0.912,NA,NA,Not stated,,Produced by authors,Table 2
+CP23,CP23-1,SEER Stage-III NSCLC,Clinical,5-fold CV,C-index,Deep Learning,Statistical/ML/neural,Comparator,0.834,NA,NA,Yes,"Random search over layers, nodes; dropout [0.2-0.5], lr [1e-5, 0.1]]",Produced by authors,Table 2
+CP23,CP23-1,SEER Stage-III NSCLC,Clinical,5-fold CV,C-index,RSF,Statistical/ML/neural,Comparator,0.678,NA,NA,Yes,"Random search: trees, min split, min leaf",Produced by authors,Table 2
+CP23,CP23-1,SEER Stage-III NSCLC,Clinical,5-fold CV,C-index,CoxPH,Statistical/ML/neural,Comparator,0.64,NA,NA,Yes,"Random search: penalizer in [0.001, 1], lr in [0.001, 1]",Produced by authors,Table 2
+CP34,CP34-1,SEER Breast Cancer,Clinical,Holdout 80/20,C-index,RSF,Statistical/ML/neural,Comparator,0.72,IBS,0.08,Yes,5-fold CV on training set,Produced by authors,Table 3
+CP34,CP34-1,SEER Breast Cancer,Clinical,Holdout 80/21,C-index,CoxPH,Statistical/ML/neural,Comparator,0.71,IBS,0.08,Yes,5-fold CV across training set,Produced by authors,Table 3
+CP34,CP34-1,SEER Breast Cancer,Clinical,Holdout 80/22,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.71,IBS,0.09,Yes,"Optuna (layers, dropout, lr), 20% val split + 10-fold CV on training set, early stopping",Produced by authors,Table 3
+CP37,CP37-1,SEER (GCLM),Clinical,Holdout 70/30,C-index (OS),RSF,Statistical/ML/neural,Comparator,0.705,Brier at 5-yr,0.065,Not stated,,Produced by authors,Table 3
+CP37,CP37-1,SEER (GCLM),Clinical,Holdout 70/30,C-index (OS),GBM,Statistical/ML/neural,Comparator,0.716,Brier at 5-yr,0.065,Not stated,,Produced by authors,Table 3
+CP37,CP37-1,SEER (GCLM),Clinical,Holdout 70/30,C-index (OS),CPH,Statistical/ML/neural,Comparator,0.695,Brier at 5-yr,0.07,Not stated,,Produced by authors,Table 3
+CP37,CP37-1,SEER (GCLM),Clinical,Holdout 70/30,C-index (OS),SurvivalSVM,Statistical/ML/neural,Comparator,0.675,Brier at 5-yr,0.07,Not stated,,Produced by authors,Table 3
+CP37,CP37-1,SEER (GCLM),Clinical,Holdout 70/30,C-index (OS),XGBoost,Statistical/ML/neural,Comparator,0.752,Brier at 5-yr,0.061,Not stated,,Produced by authors,Table 3
+CP37,CP37-2,SEER (GCLM),Clinical,Holdout 70/31,"AUC (OS, 1-year)",RSF,Statistical/ML/neural,Comparator,0.786,Brier at 1-yr,0.177,Not stated,,Produced by authors,Table 3
+CP37,CP37-2,SEER (GCLM),Clinical,Holdout 70/32,"AUC (OS, 1-year)",GBM,Statistical/ML/neural,Comparator,0.791,Brier at 1-yr,0.175,Not stated,,Produced by authors,Table 3
+CP37,CP37-2,SEER (GCLM),Clinical,Holdout 70/33,"AUC (OS, 1-year)",CPH,Statistical/ML/neural,Comparator,0.759,Brier at 1-yr,0.187,Not stated,,Produced by authors,Table 3
+CP37,CP37-2,SEER (GCLM),Clinical,Holdout 70/34,"AUC (OS, 1-year)",SurvivalSVM,Statistical/ML/neural,Comparator,0.727,Brier at 1-yr,0.196,Not stated,,Produced by authors,Table 3
+CP37,CP37-2,SEER (GCLM),Clinical,Holdout 70/35,"AUC (OS, 1-year)",XGBoost,Statistical/ML/neural,Comparator,0.809,Brier at 1-yr,0.169,Not stated,,Produced by authors,Table 3
+CP37,CP37-3,SEER (GCLM),Clinical,Holdout 70/36,"AUC (OS, 3-year)",RSF,Statistical/ML/neural,Comparator,0.889,Brier at 3-yr,0.085,Not stated,,Produced by authors,Table 3
+CP37,CP37-3,SEER (GCLM),Clinical,Holdout 70/37,"AUC (OS, 3-year)",GBM,Statistical/ML/neural,Comparator,0.86,Brier at 3-yr,0.088,Not stated,,Produced by authors,Table 3
+CP37,CP37-3,SEER (GCLM),Clinical,Holdout 70/38,"AUC (OS, 3-year)",CPH,Statistical/ML/neural,Comparator,0.833,Brier at 3-yr,0.096,Not stated,,Produced by authors,Table 3
+CP37,CP37-3,SEER (GCLM),Clinical,Holdout 70/39,"AUC (OS, 3-year)",SurvivalSVM,Statistical/ML/neural,Comparator,0.818,Brier at 3-yr,0.1,Not stated,,Produced by authors,Table 3
+CP37,CP37-3,SEER (GCLM),Clinical,Holdout 70/40,"AUC (OS, 3-year)",XGBoost,Statistical/ML/neural,Comparator,0.887,Brier at 3-yr,0.08,Not stated,,Produced by authors,Table 3
+CP37,CP37-4,SEER (GCLM),Clinical,Holdout 70/41,"AUC (OS, 5-year)",RSF,Statistical/ML/neural,Comparator,0.887,Brier at 5-yr,0.065,Not stated,,Produced by authors,Table 3
+CP37,CP37-4,SEER (GCLM),Clinical,Holdout 70/42,"AUC (OS, 5-year)",GBM,Statistical/ML/neural,Comparator,0.851,Brier at 5-yr,0.065,Not stated,,Produced by authors,Table 3
+CP37,CP37-4,SEER (GCLM),Clinical,Holdout 70/43,"AUC (OS, 5-year)",CPH,Statistical/ML/neural,Comparator,0.838,Brier at 5-yr,0.07,Not stated,,Produced by authors,Table 3
+CP37,CP37-4,SEER (GCLM),Clinical,Holdout 70/44,"AUC (OS, 5-year)",SurvivalSVM,Statistical/ML/neural,Comparator,0.848,Brier at 5-yr,0.07,Not stated,,Produced by authors,Table 3
+CP37,CP37-4,SEER (GCLM),Clinical,Holdout 70/45,"AUC (OS, 5-year)",XGBoost,Statistical/ML/neural,Comparator,0.891,Brier at 5-yr,0.061,Not stated,,Produced by authors,Table 3
+CP37,CP37-5,SEER (GCLM),Clinical,Holdout 70/30,C-index (CSS),RSF,Statistical/ML/neural,Comparator,0.709,Brier at 5-yr,0.068,Not stated,,Produced by authors,Table 3
+CP37,CP37-5,SEER (GCLM),Clinical,Holdout 70/30,C-index (CSS),GBM,Statistical/ML/neural,Comparator,0.717,Brier at 5-yr,0.067,Not stated,,Produced by authors,Table 3
+CP37,CP37-5,SEER (GCLM),Clinical,Holdout 70/30,C-index (CSS),CPH,Statistical/ML/neural,Comparator,0.696,Brier at 5-yr,0.073,Not stated,,Produced by authors,Table 3
+CP37,CP37-5,SEER (GCLM),Clinical,Holdout 70/30,C-index (CSS),SurvivalSVM,Statistical/ML/neural,Comparator,0.667,Brier at 5-yr,0.075,Not stated,,Produced by authors,Table 3
+CP37,CP37-5,SEER (GCLM),Clinical,Holdout 70/30,C-index (CSS),XGBoost,Statistical/ML/neural,Comparator,0.764,Brier at 5-yr,0.064,Not stated,,Produced by authors,Table 3
+CP37,CP37-6,SEER (GCLM),Clinical,Holdout 70/31,"AUC (CSS, 1-year)",RSF,Statistical/ML/neural,Comparator,0.794,Brier at 1-yr,0.176,Not stated,,Produced by authors,Table 3
+CP37,CP37-6,SEER (GCLM),Clinical,Holdout 70/32,"AUC (CSS, 1-year)",GBM,Statistical/ML/neural,Comparator,0.79,Brier at 1-yr,0.176,Not stated,,Produced by authors,Table 3
+CP37,CP37-6,SEER (GCLM),Clinical,Holdout 70/33,"AUC (CSS, 1-year)",CPH,Statistical/ML/neural,Comparator,0.757,Brier at 1-yr,0.189,Not stated,,Produced by authors,Table 3
+CP37,CP37-6,SEER (GCLM),Clinical,Holdout 70/34,"AUC (CSS, 1-year)",SurvivalSVM,Statistical/ML/neural,Comparator,0.726,Brier at 1-yr,0.199,Not stated,,Produced by authors,Table 3
+CP37,CP37-6,SEER (GCLM),Clinical,Holdout 70/35,"AUC (CSS, 1-year)",XGBoost,Statistical/ML/neural,Comparator,0.814,Brier at 1-yr,0.169,Not stated,,Produced by authors,Table 3
+CP37,CP37-7,SEER (GCLM),Clinical,Holdout 70/36,"AUC (CSS, 3-year)",RSF,Statistical/ML/neural,Comparator,0.895,Brier at 3-yr,0.087,Not stated,,Produced by authors,Table 3
+CP37,CP37-7,SEER (GCLM),Clinical,Holdout 70/37,"AUC (CSS, 3-year)",GBM,Statistical/ML/neural,Comparator,0.861,Brier at 3-yr,0.09,Not stated,,Produced by authors,Table 3
+CP37,CP37-7,SEER (GCLM),Clinical,Holdout 70/38,"AUC (CSS, 3-year)",CPH,Statistical/ML/neural,Comparator,0.831,Brier at 3-yr,0.101,Not stated,,Produced by authors,Table 3
+CP37,CP37-7,SEER (GCLM),Clinical,Holdout 70/39,"AUC (CSS, 3-year)",SurvivalSVM,Statistical/ML/neural,Comparator,0.815,Brier at 3-yr,0.106,Not stated,,Produced by authors,Table 3
+CP37,CP37-7,SEER (GCLM),Clinical,Holdout 70/40,"AUC (CSS, 3-year)",XGBoost,Statistical/ML/neural,Comparator,0.898,Brier at 3-yr,0.084,Not stated,,Produced by authors,Table 3
+CP37,CP37-8,SEER (GCLM),Clinical,Holdout 70/41,"AUC (CSS, 5-year)",RSF,Statistical/ML/neural,Comparator,0.887,Brier at 5-yr,0.068,Not stated,,Produced by authors,Table 3
+CP37,CP37-8,SEER (GCLM),Clinical,Holdout 70/42,"AUC (CSS, 5-year)",GBM,Statistical/ML/neural,Comparator,0.854,Brier at 5-yr,0.067,Not stated,,Produced by authors,Table 3
+CP37,CP37-8,SEER (GCLM),Clinical,Holdout 70/43,"AUC (CSS, 5-year)",CPH,Statistical/ML/neural,Comparator,0.836,Brier at 5-yr,0.073,Not stated,,Produced by authors,Table 3
+CP37,CP37-8,SEER (GCLM),Clinical,Holdout 70/44,"AUC (CSS, 5-year)",SurvivalSVM,Statistical/ML/neural,Comparator,0.841,Brier at 5-yr,0.075,Not stated,,Produced by authors,Table 3
+CP37,CP37-8,SEER (GCLM),Clinical,Holdout 70/45,"AUC (CSS, 5-year)",XGBoost,Statistical/ML/neural,Comparator,0.895,Brier at 5-yr,0.064,Not stated,,Produced by authors,Table 3
+CP43,CP43-1,SEER Pan-Cancer,Clinical,Holdout 80/10/10,C-index,Stacking Model,Statistical/ML/neural,Proposed,0.8313,NA,NA,Yes,5-fold CV out-of-fold meta-learner,Produced by authors,Table 2
+CP43,CP43-1,SEER Pan-Cancer,Clinical,Holdout 80/10/11,C-index,GBM,Statistical/ML/neural,Comparator,0.8364,NA,NA,Yes,"Randomized search (trees=400, depth=3, lr=0.05)",Produced by authors,Table 2
+CP43,CP43-1,SEER Pan-Cancer,Clinical,Holdout 80/10/12,C-index,CoxPH,Statistical/ML/neural,Comparator,0.7958,NA,NA,Not stated,,Produced by authors,Table 2
+CP43,CP43-1,SEER Pan-Cancer,Clinical,Holdout 80/10/13,C-index,RSF,Statistical/ML/neural,Comparator,0.823,NA,NA,Yes,"Grid search (n_estimators=1000, min_samples_leaf=15)",Produced by authors,Table 2
+CP43,CP43-1,SEER Pan-Cancer,Clinical,Holdout 80/10/14,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.8209,NA,NA,Yes,"Adam (3 hidden layers, 128 nodes, lr=1e-3, dropout=0.2)",Produced by authors,Table 2
+CP43,CP43-1,SEER Pan-Cancer,Clinical,Holdout 80/10/15,C-index,DeepHit,Statistical/ML/neural,Comparator,0.7963,NA,NA,Yes,"Adam (2 layers, 256 nodes, alpha=0.6, sigma=0.1, lr=1e-4)",Produced by authors,Table 2
+CP43,CP43-2,Pleuropulmonary Blastoma,Clinical,Holdout 80/10/10,C-index,Stacking Model,Statistical/ML/neural,Proposed,0.7321,NA,NA,Yes,5-fold CV out-of-fold meta-learner,Produced by authors,Table 3
+CP43,CP43-2,Pleuropulmonary Blastoma,Clinical,Holdout 80/10/11,C-index,GBM,Statistical/ML/neural,Comparator,0.5804,NA,NA,Yes,"Randomized search (trees=400, depth=3, lr=0.05)",Produced by authors,Table 3
+CP43,CP43-2,Pleuropulmonary Blastoma,Clinical,Holdout 80/10/12,C-index,CoxPH,Statistical/ML/neural,Comparator,0.5563,NA,NA,Not stated,,Produced by authors,Table 3
+CP43,CP43-2,Pleuropulmonary Blastoma,Clinical,Holdout 80/10/13,C-index,RSF,Statistical/ML/neural,Comparator,0.525,NA,NA,Yes,"Grid search (n_estimators=1000, min_samples_leaf=15)",Produced by authors,Table 3
+CP43,CP43-2,Pleuropulmonary Blastoma,Clinical,Holdout 80/10/14,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.5634,NA,NA,Yes,"Adam (3 hidden layers, 128 nodes, lr=1e-3, dropout=0.2)",Produced by authors,Table 3
+CP43,CP43-2,Pleuropulmonary Blastoma,Clinical,Holdout 80/10/15,C-index,DeepHit,Statistical/ML/neural,Comparator,0.6268,NA,NA,Yes,"Adam (2 layers, 256 nodes, alpha=0.6, sigma=0.1, lr=1e-4)",Produced by authors,Table 3
+CP43,CP43-3,Rhabdomyosarcoma,Clinical,Holdout 80/10/10,C-index,Stacking Model,Statistical/ML/neural,Proposed,0.7498,NA,NA,Yes,5-fold CV out-of-fold meta-learner,Produced by authors,Table 3
+CP43,CP43-3,Rhabdomyosarcoma,Clinical,Holdout 80/10/11,C-index,GBM,Statistical/ML/neural,Comparator,0.6242,NA,NA,Yes,"Randomized search (trees=400, depth=3, lr=0.05)",Produced by authors,Table 3
+CP43,CP43-3,Rhabdomyosarcoma,Clinical,Holdout 80/10/12,C-index,CoxPH,Statistical/ML/neural,Comparator,0.7337,NA,NA,Not stated,,Produced by authors,Table 3
+CP43,CP43-3,Rhabdomyosarcoma,Clinical,Holdout 80/10/13,C-index,RSF,Statistical/ML/neural,Comparator,0.7449,NA,NA,Yes,"Grid search (n_estimators=1000, min_samples_leaf=15)",Produced by authors,Table 3
+CP43,CP43-3,Rhabdomyosarcoma,Clinical,Holdout 80/10/14,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.7314,NA,NA,Yes,"Adam (3 hidden layers, 128 nodes, lr=1e-3, dropout=0.2)",Produced by authors,Table 3
+CP43,CP43-3,Rhabdomyosarcoma,Clinical,Holdout 80/10/15,C-index,DeepHit,Statistical/ML/neural,Comparator,0.7546,NA,NA,Yes,"Adam (2 layers, 256 nodes, alpha=0.6, sigma=0.1, lr=1e-4)",Produced by authors,Table 3
+CP43,CP43-4,Stomach Cancer,Clinical,Holdout 80/10/10,C-index,Stacking Model,Statistical/ML/neural,Proposed,0.645,NA,NA,Yes,5-fold CV out-of-fold meta-learner,Produced by authors,Table 3
+CP43,CP43-4,Stomach Cancer,Clinical,Holdout 80/10/11,C-index,GBM,Statistical/ML/neural,Comparator,0.646,NA,NA,Yes,"Randomized search (trees=400, depth=3, lr=0.05)",Produced by authors,Table 3
+CP43,CP43-4,Stomach Cancer,Clinical,Holdout 80/10/12,C-index,CoxPH,Statistical/ML/neural,Comparator,0.6935,NA,NA,Not stated,,Produced by authors,Table 3
+CP43,CP43-4,Stomach Cancer,Clinical,Holdout 80/10/13,C-index,RSF,Statistical/ML/neural,Comparator,0.7343,NA,NA,Yes,"Grid search (n_estimators=1000, min_samples_leaf=15)",Produced by authors,Table 3
+CP43,CP43-4,Stomach Cancer,Clinical,Holdout 80/10/14,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.6957,NA,NA,Yes,"Adam (3 hidden layers, 128 nodes, lr=1e-3, dropout=0.2)",Produced by authors,Table 3
+CP43,CP43-4,Stomach Cancer,Clinical,Holdout 80/10/15,C-index,DeepHit,Statistical/ML/neural,Comparator,0.6449,NA,NA,Yes,"Adam (2 layers, 256 nodes, alpha=0.6, sigma=0.1, lr=1e-4)",Produced by authors,Table 3
+CP45,CP45-1,TCGA-LUAD (development),WSI,5-fold CV,C-index,Attention MIL,WSI/multimodal,Comparator,0.611,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-1,TCGA-LUAD,WSI,5-fold CV,C-index,Patch-GCN,WSI/multimodal,Comparator,0.649,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-1,TCGA-LUAD,WSI,5-fold CV,C-index,TransMIL,WSI/multimodal,Comparator,0.651,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-1,TCGA-LUAD,WSI,5-fold CV,C-index,GTP,WSI/multimodal,Comparator,0.656,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-1,TCGA-LUAD,WSI,5-fold CV,C-index,DeepAttnMISL,WSI/multimodal,Comparator,0.667,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-1,TCGA-LUAD,WSI,5-fold CV,C-index,ISM,WSI/multimodal,Proposed,0.687,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-2,TCGA-LUAD,WSI + Genomics,5-fold CV,C-index,Attention MIL,WSI/multimodal,Comparator,0.629,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-2,TCGA-LUAD,WSI + Genomics,5-fold CV,C-index,Patch-GCN,WSI/multimodal,Comparator,0.645,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-2,TCGA-LUAD,WSI + Genomics,5-fold CV,C-index,DeepAttnMISL,WSI/multimodal,Comparator,0.671,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-2,TCGA-LUAD,WSI + Genomics,5-fold CV,C-index,PathomicFusion,WSI/multimodal,Comparator,0.662,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-2,TCGA-LUAD,WSI + Genomics,5-fold CV,C-index,MCAT,WSI/multimodal,Comparator,0.682,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-2,TCGA-LUAD,WSI + Genomics,5-fold CV,C-index,PORPOISE,WSI/multimodal,Comparator,0.688,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-2,TCGA-LUAD,WSI + Genomics,5-fold CV,C-index,MOTCat,WSI/multimodal,Comparator,0.692,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-2,TCGA-LUAD,WSI + Genomics,5-fold CV,C-index,FSM,WSI/multimodal,Proposed,0.703,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-3,TCGA-LUSC (development),WSI,5-fold CV,C-index,Attention MIL,WSI/multimodal,Comparator,0.596,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-3,TCGA-LUSC,WSI,5-fold CV,C-index,Patch-GCN,WSI/multimodal,Comparator,0.641,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-3,TCGA-LUSC,WSI,5-fold CV,C-index,TransMIL,WSI/multimodal,Comparator,0.634,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-3,TCGA-LUSC,WSI,5-fold CV,C-index,GTP,WSI/multimodal,Comparator,0.623,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-3,TCGA-LUSC,WSI,5-fold CV,C-index,DeepAttnMISL,WSI/multimodal,Comparator,0.63,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-3,TCGA-LUSC,WSI,5-fold CV,C-index,ISM,WSI/multimodal,Proposed,0.652,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-4,TCGA-LUSC,WSI + Genomics,5-fold CV,C-index,Attention MIL,WSI/multimodal,Comparator,0.618,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-4,TCGA-LUSC,WSI + Genomics,5-fold CV,C-index,Patch-GCN,WSI/multimodal,Comparator,0.65,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-4,TCGA-LUSC,WSI + Genomics,5-fold CV,C-index,DeepAttnMISL,WSI/multimodal,Comparator,0.624,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-4,TCGA-LUSC,WSI + Genomics,5-fold CV,C-index,PathomicFusion,WSI/multimodal,Comparator,0.62,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-4,TCGA-LUSC,WSI + Genomics,5-fold CV,C-index,MCAT,WSI/multimodal,Comparator,0.64,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-4,TCGA-LUSC,WSI + Genomics,5-fold CV,C-index,PORPOISE,WSI/multimodal,Comparator,0.619,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-4,TCGA-LUSC,WSI + Genomics,5-fold CV,C-index,MOTCat,WSI/multimodal,Comparator,0.651,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-4,TCGA-LUSC,WSI + Genomics,5-fold CV,C-index,FSM,WSI/multimodal,Proposed,0.664,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-5,TCGA-LUAD,WSI,5-fold CV,"AUC (time-dependent, integrated)",Attention MIL,WSI/multimodal,Comparator,0.568,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-5,TCGA-LUAD,WSI,5-fold CV,"AUC (time-dependent, integrated)",Patch-GCN,WSI/multimodal,Comparator,0.607,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-5,TCGA-LUAD,WSI,5-fold CV,"AUC (time-dependent, integrated)",TransMIL,WSI/multimodal,Comparator,0.62,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-5,TCGA-LUAD,WSI,5-fold CV,"AUC (time-dependent, integrated)",GTP,WSI/multimodal,Comparator,0.581,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-5,TCGA-LUAD,WSI,5-fold CV,"AUC (time-dependent, integrated)",DeepAttnMISL,WSI/multimodal,Comparator,0.572,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-5,TCGA-LUAD,WSI,5-fold CV,"AUC (time-dependent, integrated)",ISM,WSI/multimodal,Proposed,0.645,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-6,TCGA-LUAD,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",Attention MIL,WSI/multimodal,Comparator,0.591,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-6,TCGA-LUAD,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",Patch-GCN,WSI/multimodal,Comparator,0.598,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-6,TCGA-LUAD,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",DeepAttnMISL,WSI/multimodal,Comparator,0.585,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-6,TCGA-LUAD,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",PathomicFusion,WSI/multimodal,Comparator,0.593,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-6,TCGA-LUAD,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",MCAT,WSI/multimodal,Comparator,0.605,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-6,TCGA-LUAD,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",PORPOISE,WSI/multimodal,Comparator,0.592,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-6,TCGA-LUAD,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",MOTCat,WSI/multimodal,Comparator,0.635,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-6,TCGA-LUAD,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",FSM,WSI/multimodal,Proposed,0.679,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-7,TCGA-LUSC,WSI,5-fold CV,"AUC (time-dependent, integrated)",Attention MIL,WSI/multimodal,Comparator,0.506,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-7,TCGA-LUSC,WSI,5-fold CV,"AUC (time-dependent, integrated)",Patch-GCN,WSI/multimodal,Comparator,0.563,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-7,TCGA-LUSC,WSI,5-fold CV,"AUC (time-dependent, integrated)",TransMIL,WSI/multimodal,Comparator,0.562,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-7,TCGA-LUSC,WSI,5-fold CV,"AUC (time-dependent, integrated)",GTP,WSI/multimodal,Comparator,0.533,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-7,TCGA-LUSC,WSI,5-fold CV,"AUC (time-dependent, integrated)",DeepAttnMISL,WSI/multimodal,Comparator,0.55,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-7,TCGA-LUSC,WSI,5-fold CV,"AUC (time-dependent, integrated)",ISM,WSI/multimodal,Proposed,0.647,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-8,TCGA-LUSC,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",Attention MIL,WSI/multimodal,Comparator,0.548,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-8,TCGA-LUSC,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",Patch-GCN,WSI/multimodal,Comparator,0.58,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-8,TCGA-LUSC,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",DeepAttnMISL,WSI/multimodal,Comparator,0.562,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-8,TCGA-LUSC,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",PathomicFusion,WSI/multimodal,Comparator,0.538,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-8,TCGA-LUSC,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",MCAT,WSI/multimodal,Comparator,0.711,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-8,TCGA-LUSC,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",PORPOISE,WSI/multimodal,Comparator,0.648,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-8,TCGA-LUSC,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",MOTCat,WSI/multimodal,Comparator,0.677,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-8,TCGA-LUSC,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",FSM,WSI/multimodal,Proposed,0.681,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-9,CPTAC-LUAD (external test),WSI,5-fold CV,C-index,Attention MIL,WSI/multimodal,Comparator,0.528,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-9,CPTAC-LUAD,WSI,5-fold CV,C-index,Patch-GCN,WSI/multimodal,Comparator,0.53,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-9,CPTAC-LUAD,WSI,5-fold CV,C-index,TransMIL,WSI/multimodal,Comparator,0.562,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-9,CPTAC-LUAD,WSI,5-fold CV,C-index,GTP,WSI/multimodal,Comparator,0.51,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-9,CPTAC-LUAD,WSI,5-fold CV,C-index,DeepAttnMISL,WSI/multimodal,Comparator,0.524,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-9,CPTAC-LUAD,WSI,5-fold CV,C-index,ISM,WSI/multimodal,Proposed,0.54,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-10,CPTAC-LUAD,WSI + Genomics,5-fold CV,C-index,Attention MIL,WSI/multimodal,Comparator,0.508,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-10,CPTAC-LUAD,WSI + Genomics,5-fold CV,C-index,Patch-GCN,WSI/multimodal,Comparator,0.558,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-10,CPTAC-LUAD,WSI + Genomics,5-fold CV,C-index,DeepAttnMISL,WSI/multimodal,Comparator,0.515,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-10,CPTAC-LUAD,WSI + Genomics,5-fold CV,C-index,PathomicFusion,WSI/multimodal,Comparator,0.515,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-10,CPTAC-LUAD,WSI + Genomics,5-fold CV,C-index,MCAT,WSI/multimodal,Comparator,0.581,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-10,CPTAC-LUAD,WSI + Genomics,5-fold CV,C-index,PORPOISE,WSI/multimodal,Comparator,0.506,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-10,CPTAC-LUAD,WSI + Genomics,5-fold CV,C-index,MOTCat,WSI/multimodal,Comparator,0.558,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-10,CPTAC-LUAD,WSI + Genomics,5-fold CV,C-index,FSM,WSI/multimodal,Proposed,0.579,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-11,CPTAC-LUSC (external test),WSI,5-fold CV,C-index,Attention MIL,WSI/multimodal,Comparator,0.531,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-11,CPTAC-LUSC,WSI,5-fold CV,C-index,Patch-GCN,WSI/multimodal,Comparator,0.528,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-11,CPTAC-LUSC,WSI,5-fold CV,C-index,TransMIL,WSI/multimodal,Comparator,0.558,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-11,CPTAC-LUSC,WSI,5-fold CV,C-index,GTP,WSI/multimodal,Comparator,0.546,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-11,CPTAC-LUSC,WSI,5-fold CV,C-index,DeepAttnMISL,WSI/multimodal,Comparator,0.526,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-11,CPTAC-LUSC,WSI,5-fold CV,C-index,ISM,WSI/multimodal,Proposed,0.567,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-12,CPTAC-LUSC,WSI + Genomics,5-fold CV,C-index,Attention MIL,WSI/multimodal,Comparator,0.55,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-12,CPTAC-LUSC,WSI + Genomics,5-fold CV,C-index,Patch-GCN,WSI/multimodal,Comparator,0.536,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-12,CPTAC-LUSC,WSI + Genomics,5-fold CV,C-index,DeepAttnMISL,WSI/multimodal,Comparator,0.557,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-12,CPTAC-LUSC,WSI + Genomics,5-fold CV,C-index,PathomicFusion,WSI/multimodal,Comparator,0.568,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-12,CPTAC-LUSC,WSI + Genomics,5-fold CV,C-index,MCAT,WSI/multimodal,Comparator,0.546,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-12,CPTAC-LUSC,WSI + Genomics,5-fold CV,C-index,PORPOISE,WSI/multimodal,Comparator,0.562,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-12,CPTAC-LUSC,WSI + Genomics,5-fold CV,C-index,MOTCat,WSI/multimodal,Comparator,0.593,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-12,CPTAC-LUSC,WSI + Genomics,5-fold CV,C-index,FSM,WSI/multimodal,Proposed,0.678,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-13,CPTAC-LUAD,WSI,5-fold CV,"AUC (time-dependent, integrated)",Attention MIL,WSI/multimodal,Comparator,0.527,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-13,CPTAC-LUAD,WSI,5-fold CV,"AUC (time-dependent, integrated)",Patch-GCN,WSI/multimodal,Comparator,0.587,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-13,CPTAC-LUAD,WSI,5-fold CV,"AUC (time-dependent, integrated)",TransMIL,WSI/multimodal,Comparator,0.577,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-13,CPTAC-LUAD,WSI,5-fold CV,"AUC (time-dependent, integrated)",GTP,WSI/multimodal,Comparator,0.537,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-13,CPTAC-LUAD,WSI,5-fold CV,"AUC (time-dependent, integrated)",DeepAttnMISL,WSI/multimodal,Comparator,0.53,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-13,CPTAC-LUAD,WSI,5-fold CV,"AUC (time-dependent, integrated)",ISM,WSI/multimodal,Proposed,0.587,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-14,CPTAC-LUAD,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",Attention MIL,WSI/multimodal,Comparator,0.545,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-14,CPTAC-LUAD,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",Patch-GCN,WSI/multimodal,Comparator,0.603,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-14,CPTAC-LUAD,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",DeepAttnMISL,WSI/multimodal,Comparator,0.528,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-14,CPTAC-LUAD,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",PathomicFusion,WSI/multimodal,Comparator,0.552,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-14,CPTAC-LUAD,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",MCAT,WSI/multimodal,Comparator,0.623,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-14,CPTAC-LUAD,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",PORPOISE,WSI/multimodal,Comparator,0.541,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-14,CPTAC-LUAD,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",MOTCat,WSI/multimodal,Comparator,0.61,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-14,CPTAC-LUAD,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",FSM,WSI/multimodal,Proposed,0.613,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-15,CPTAC-LUSC,WSI,5-fold CV,"AUC (time-dependent, integrated)",Attention MIL,WSI/multimodal,Comparator,0.592,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-15,CPTAC-LUSC,WSI,5-fold CV,"AUC (time-dependent, integrated)",Patch-GCN,WSI/multimodal,Comparator,0.637,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-15,CPTAC-LUSC,WSI,5-fold CV,"AUC (time-dependent, integrated)",TransMIL,WSI/multimodal,Comparator,0.661,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-15,CPTAC-LUSC,WSI,5-fold CV,"AUC (time-dependent, integrated)",GTP,WSI/multimodal,Comparator,0.605,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-15,CPTAC-LUSC,WSI,5-fold CV,"AUC (time-dependent, integrated)",DeepAttnMISL,WSI/multimodal,Comparator,0.606,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-15,CPTAC-LUSC,WSI,5-fold CV,"AUC (time-dependent, integrated)",ISM,WSI/multimodal,Proposed,0.649,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-16,CPTAC-LUSC,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",Attention MIL,WSI/multimodal,Comparator,0.614,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-16,CPTAC-LUSC,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",Patch-GCN,WSI/multimodal,Comparator,0.654,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-16,CPTAC-LUSC,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",DeepAttnMISL,WSI/multimodal,Comparator,0.646,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-16,CPTAC-LUSC,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",PathomicFusion,WSI/multimodal,Comparator,0.619,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-16,CPTAC-LUSC,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",MCAT,WSI/multimodal,Comparator,0.769,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-16,CPTAC-LUSC,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",PORPOISE,WSI/multimodal,Comparator,0.648,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-16,CPTAC-LUSC,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",MOTCat,WSI/multimodal,Comparator,0.683,NA,NA,Not stated,,Produced by authors,Table 2
+CP45,CP45-16,CPTAC-LUSC,WSI + Genomics,5-fold CV,"AUC (time-dependent, integrated)",FSM,WSI/multimodal,Proposed,0.792,NA,NA,Not stated,,Produced by authors,Table 2
+CP47,CP47-1,NSCLC Post-Neoadjuvant Cohort,Clinical,Holdout 60/20/20,C-index,CoxPH,WSI/multimodal,Comparator,0.624,NA,NA,Not stated,,Produced by authors,Table 2
+CP47,CP47-1,NSCLC Post-Neoadjuvant Cohort,WSI,Holdout 60/20/20,C-index,ABMIL,WSI/multimodal,Comparator,0.658,NA,NA,Not stated,,Produced by authors,Table 2
+CP47,CP47-1,NSCLC Post-Neoadjuvant Cohort,WSI,Holdout 60/20/21,C-index,CLAM-SB,WSI/multimodal,Comparator,0.681,NA,NA,Not stated,,Produced by authors,Table 2
+CP47,CP47-1,NSCLC Post-Neoadjuvant Cohort,WSI,Holdout 60/20/22,C-index,TransMIL,WSI/multimodal,Comparator,0.703,NA,NA,Not stated,,Produced by authors,Table 2
+CP47,CP47-1,NSCLC Post-Neoadjuvant Cohort,WSI,Holdout 60/20/23,C-index,RS-DA-MIL,WSI/multimodal,Proposed,0.735,NA,NA,Not stated,,Produced by authors,Table 2
+CP50,CP50-1,LC dataset,MRI + WSI,5-fold CV,C-index,HDMoE,WSI/multimodal,Proposed,0.683,NA,NA,Not stated,,Produced by authors,Table 1
+CP50,CP50-1,LC dataset,MRI + WSI,5-fold CV,C-index,MOTCat,WSI/multimodal,Comparator,0.621,NA,NA,Not stated,,Produced by authors,Table 1
+CP50,CP50-1,LC dataset,MRI + WSI,5-fold CV,C-index,MCAT,WSI/multimodal,Comparator,0.614,NA,NA,Not stated,,Produced by authors,Table 1
+CP50,CP50-1,LC dataset,MRI + WSI,5-fold CV,C-index,TransMIL,WSI/multimodal,Comparator,0.592,NA,NA,Not stated,,Produced by authors,Table 1
+CP50,CP50-1,LC dataset,MRI + WSI,5-fold CV,C-index,ABMIL,WSI/multimodal,Comparator,0.52,NA,NA,Not stated,,Produced by authors,Table 1
+CP50,CP50-2,TCGA-BLCA,Genomic + WSI,5-fold CV,C-index,HDMoE,WSI/multimodal,Proposed,0.694,NA,NA,Not stated,,Produced by authors,Table 2
+CP50,CP50-2,TCGA-BLCA,Genomic + WSI,5-fold CV,C-index,MOTCat,WSI/multimodal,Comparator,0.673,NA,NA,Not stated,,Produced by authors,Table 2
+CP50,CP50-2,TCGA-BLCA,Genomic + WSI,5-fold CV,C-index,MCAT,WSI/multimodal,Comparator,0.672,NA,NA,Not stated,,Produced by authors,Table 2
+CP50,CP50-2,TCGA-BLCA,Genomic + WSI,5-fold CV,C-index,ABMIL,WSI/multimodal,Comparator,0.599,NA,NA,Not stated,,Produced by authors,Table 2
+CP50,CP50-2,TCGA-BLCA,Genomic + WSI,5-fold CV,C-index,TransMIL,WSI/multimodal,Comparator,0.575,NA,NA,Not stated,,Produced by authors,Table 2
+CP50,CP50-3,TCGA-BRCA,Genomic + WSI,5-fold CV,C-index,HDMoE,WSI/multimodal,Proposed,0.686,NA,NA,Not stated,,Produced by authors,Table 2
+CP50,CP50-3,TCGA-BRCA,Genomic + WSI,5-fold CV,C-index,MOTCat,WSI/multimodal,Comparator,0.673,NA,NA,Not stated,,Produced by authors,Table 2
+CP52,CP52-1,TCGA-BRCA,Multi-omics,Holdout 80/20,C-index,Coxnet,Statistical/ML/neural,Comparator,0.812,NA,NA,Yes,"Optuna tuning, 50 trials on validation split",Produced by authors,Table 2
+CP52,CP52-1,TCGA-BRCA,Multi-omics,Holdout 80/21,C-index,CoxBoost,Statistical/ML/neural,Comparator,0.7549,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-1,TCGA-BRCA,Multi-omics,Holdout 80/22,C-index,RSF,Statistical/ML/neural,Comparator,0.7584,NA,NA,Yes,"Optuna tuning, 150 trials on validation split",Produced by authors,Table 2
+CP52,CP52-1,TCGA-BRCA,Multi-omics,Holdout 80/23,C-index,DeephHit,Statistical/ML/neural,Comparator,0.686,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-1,TCGA-BRCA,Multi-omics,Holdout 80/24,C-index,Transformer Survival,Statistical/ML/neural,Comparator,0.7542,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-1,TCGA-BRCA,Multi-omics,Holdout 80/25,C-index,Trans-STG,Statistical/ML/neural,Comparator,0.8002,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-1,TCGA-BRCA,Multi-omics,Holdout 80/26,C-index,SurvTRACE,Statistical/ML/neural,Comparator,0.8071,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-1,TCGA-BRCA,Multi-omics,Holdout 80/27,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.6762,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-1,TCGA-BRCA,Multi-omics,Holdout 80/28,C-index,Cox-nnet,Statistical/ML/neural,Comparator,0.7402,NA,NA,Yes,"Optuna tuning, 150 trials on validation split",Produced by authors,Table 2
+CP52,CP52-1,TCGA-BRCA,Multi-omics,Holdout 80/29,C-index,DCAP,Statistical/ML/neural,Comparator,0.8282,NA,NA,Yes,"Optuna tuning, 100 trials on validation split",Produced by authors,Table 2
+CP52,CP52-1,TCGA-BRCA,Multi-omics,Holdout 80/30,C-index,HFBSurv,Statistical/ML/neural,Comparator,0.7554,NA,NA,Yes,"Optuna tuning, 75 trials on validation split",Produced by authors,Table 2
+CP52,CP52-1,TCGA-BRCA,Multi-omics,Holdout 80/31,C-index,CAMR,Statistical/ML/neural,Comparator,0.8041,NA,NA,Yes,"Optuna tuning, 75 trials on validation split",Produced by authors,Table 2
+CP52,CP52-1,TCGA-BRCA,Multi-omics,Holdout 80/32,C-index,FGCNSurv,Statistical/ML/neural,Comparator,0.8091,NA,NA,Yes,"Optuna tuning, 75 trials on validation split",Produced by authors,Table 2
+CP52,CP52-1,TCGA-BRCA,Multi-omics,Holdout 80/33,C-index,PCLSurv,Statistical/ML/neural,Comparator,0.8219,NA,NA,Yes,"Optuna tuning, 20 trials on validation split",Produced by authors,Table 2
+CP52,CP52-1,TCGA-BRCA,Multi-omics,Holdout 80/34,C-index,LaCONIC,Statistical/ML/neural,Proposed,0.8282,NA,NA,Yes,Structured Optuna protocol on validation C-index; AdamW with warmup and cosine annealing; early stopping patience 50,Produced by authors,Table 2
+CP52,CP52-2,TCGA-CESC,Multi-omics,Holdout 80/35,C-index,Coxnet,Statistical/ML/neural,Comparator,0.7698,NA,NA,Yes,"Optuna tuning, 50 trials on validation split",Produced by authors,Table 2
+CP52,CP52-2,TCGA-CESC,Multi-omics,Holdout 80/36,C-index,CoxBoost,Statistical/ML/neural,Comparator,0.7415,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-2,TCGA-CESC,Multi-omics,Holdout 80/37,C-index,RSF,Statistical/ML/neural,Comparator,0.7245,NA,NA,Yes,"Optuna tuning, 150 trials on validation split",Produced by authors,Table 2
+CP52,CP52-2,TCGA-CESC,Multi-omics,Holdout 80/38,C-index,DeephHit,Statistical/ML/neural,Comparator,0.7132,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-2,TCGA-CESC,Multi-omics,Holdout 80/39,C-index,Transformer Survival,Statistical/ML/neural,Comparator,0.8566,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-2,TCGA-CESC,Multi-omics,Holdout 80/40,C-index,Trans-STG,Statistical/ML/neural,Comparator,0.8377,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-2,TCGA-CESC,Multi-omics,Holdout 80/41,C-index,SurvTRACE,Statistical/ML/neural,Comparator,0.8679,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-2,TCGA-CESC,Multi-omics,Holdout 80/42,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.7887,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-2,TCGA-CESC,Multi-omics,Holdout 80/43,C-index,Cox-nnet,Statistical/ML/neural,Comparator,0.6868,NA,NA,Yes,"Optuna tuning, 150 trials on validation split",Produced by authors,Table 2
+CP52,CP52-2,TCGA-CESC,Multi-omics,Holdout 80/44,C-index,DCAP,Statistical/ML/neural,Comparator,0.8038,NA,NA,Yes,"Optuna tuning, 100 trials on validation split",Produced by authors,Table 2
+CP52,CP52-2,TCGA-CESC,Multi-omics,Holdout 80/45,C-index,HFBSurv,Statistical/ML/neural,Comparator,0.8075,NA,NA,Yes,"Optuna tuning, 75 trials on validation split",Produced by authors,Table 2
+CP52,CP52-2,TCGA-CESC,Multi-omics,Holdout 80/46,C-index,CAMR,Statistical/ML/neural,Comparator,0.7642,NA,NA,Yes,"Optuna tuning, 75 trials on validation split",Produced by authors,Table 2
+CP52,CP52-2,TCGA-CESC,Multi-omics,Holdout 80/47,C-index,FGCNSurv,Statistical/ML/neural,Comparator,0.8264,NA,NA,Yes,"Optuna tuning, 75 trials on validation split",Produced by authors,Table 2
+CP52,CP52-2,TCGA-CESC,Multi-omics,Holdout 80/48,C-index,PCLSurv,Statistical/ML/neural,Comparator,0.7434,NA,NA,Yes,"Optuna tuning, 20 trials on validation split",Produced by authors,Table 2
+CP52,CP52-2,TCGA-CESC,Multi-omics,Holdout 80/49,C-index,LaCONIC,Statistical/ML/neural,Proposed,0.8943,NA,NA,Yes,Structured Optuna protocol on validation C-index; AdamW with warmup and cosine annealing; early stopping patience 50,Produced by authors,Table 2
+CP52,CP52-3,TCGA-HNSC,Multi-omics,Holdout 80/50,C-index,Coxnet,Statistical/ML/neural,Comparator,0.6117,NA,NA,Yes,"Optuna tuning, 50 trials on validation split",Produced by authors,Table 2
+CP52,CP52-3,TCGA-HNSC,Multi-omics,Holdout 80/51,C-index,CoxBoost,Statistical/ML/neural,Comparator,0.6146,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-3,TCGA-HNSC,Multi-omics,Holdout 80/52,C-index,RSF,Statistical/ML/neural,Comparator,0.5836,NA,NA,Yes,"Optuna tuning, 150 trials on validation split",Produced by authors,Table 2
+CP52,CP52-3,TCGA-HNSC,Multi-omics,Holdout 80/53,C-index,DeephHit,Statistical/ML/neural,Comparator,0.683,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-3,TCGA-HNSC,Multi-omics,Holdout 80/54,C-index,Transformer Survival,Statistical/ML/neural,Comparator,0.6787,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-3,TCGA-HNSC,Multi-omics,Holdout 80/55,C-index,Trans-STG,Statistical/ML/neural,Comparator,0.7061,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-3,TCGA-HNSC,Multi-omics,Holdout 80/56,C-index,SurvTRACE,Statistical/ML/neural,Comparator,0.6499,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-3,TCGA-HNSC,Multi-omics,Holdout 80/57,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.6477,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-3,TCGA-HNSC,Multi-omics,Holdout 80/58,C-index,Cox-nnet,Statistical/ML/neural,Comparator,0.482,NA,NA,Yes,"Optuna tuning, 150 trials on validation split",Produced by authors,Table 2
+CP52,CP52-3,TCGA-HNSC,Multi-omics,Holdout 80/59,C-index,DCAP,Statistical/ML/neural,Comparator,0.6398,NA,NA,Yes,"Optuna tuning, 100 trials on validation split",Produced by authors,Table 2
+CP52,CP52-3,TCGA-HNSC,Multi-omics,Holdout 80/60,C-index,HFBSurv,Statistical/ML/neural,Comparator,0.6477,NA,NA,Yes,"Optuna tuning, 75 trials on validation split",Produced by authors,Table 2
+CP52,CP52-3,TCGA-HNSC,Multi-omics,Holdout 80/61,C-index,CAMR,Statistical/ML/neural,Comparator,0.6001,NA,NA,Yes,"Optuna tuning, 75 trials on validation split",Produced by authors,Table 2
+CP52,CP52-3,TCGA-HNSC,Multi-omics,Holdout 80/62,C-index,FGCNSurv,Statistical/ML/neural,Comparator,0.6037,NA,NA,Yes,"Optuna tuning, 75 trials on validation split",Produced by authors,Table 2
+CP52,CP52-3,TCGA-HNSC,Multi-omics,Holdout 80/63,C-index,PCLSurv,Statistical/ML/neural,Comparator,0.6441,NA,NA,Yes,"Optuna tuning, 20 trials on validation split",Produced by authors,Table 2
+CP52,CP52-3,TCGA-HNSC,Multi-omics,Holdout 80/64,C-index,LaCONIC,Statistical/ML/neural,Proposed,0.7075,NA,NA,Yes,Structured Optuna protocol on validation C-index; AdamW with warmup and cosine annealing; early stopping patience 50,Produced by authors,Table 2
+CP52,CP52-4,TCGA-SARC,Multi-omics,Holdout 80/65,C-index,Coxnet,Statistical/ML/neural,Comparator,8116,NA,NA,Yes,"Optuna tuning, 50 trials on validation split",Produced by authors,Table 2
+CP52,CP52-4,TCGA-SARC,Multi-omics,Holdout 80/66,C-index,CoxBoost,Statistical/ML/neural,Comparator,0.7387,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-4,TCGA-SARC,Multi-omics,Holdout 80/67,C-index,RSF,Statistical/ML/neural,Comparator,0.7814,NA,NA,Yes,"Optuna tuning, 150 trials on validation split",Produced by authors,Table 2
+CP52,CP52-4,TCGA-SARC,Multi-omics,Holdout 80/68,C-index,DeephHit,Statistical/ML/neural,Comparator,0.7487,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-4,TCGA-SARC,Multi-omics,Holdout 80/69,C-index,Transformer Survival,Statistical/ML/neural,Comparator,0.8065,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-4,TCGA-SARC,Multi-omics,Holdout 80/70,C-index,Trans-STG,Statistical/ML/neural,Comparator,0.794,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-4,TCGA-SARC,Multi-omics,Holdout 80/71,C-index,SurvTRACE,Statistical/ML/neural,Comparator,0.8367,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-4,TCGA-SARC,Multi-omics,Holdout 80/72,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.4899,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-4,TCGA-SARC,Multi-omics,Holdout 80/73,C-index,Cox-nnet,Statistical/ML/neural,Comparator,0.7889,NA,NA,Yes,"Optuna tuning, 150 trials on validation split",Produced by authors,Table 2
+CP52,CP52-4,TCGA-SARC,Multi-omics,Holdout 80/74,C-index,DCAP,Statistical/ML/neural,Comparator,0.8593,NA,NA,Yes,"Optuna tuning, 100 trials on validation split",Produced by authors,Table 2
+CP52,CP52-4,TCGA-SARC,Multi-omics,Holdout 80/75,C-index,HFBSurv,Statistical/ML/neural,Comparator,0.8116,NA,NA,Yes,"Optuna tuning, 75 trials on validation split",Produced by authors,Table 2
+CP52,CP52-4,TCGA-SARC,Multi-omics,Holdout 80/76,C-index,CAMR,Statistical/ML/neural,Comparator,0.8178,NA,NA,Yes,"Optuna tuning, 75 trials on validation split",Produced by authors,Table 2
+CP52,CP52-4,TCGA-SARC,Multi-omics,Holdout 80/77,C-index,FGCNSurv,Statistical/ML/neural,Comparator,0.8166,NA,NA,Yes,"Optuna tuning, 75 trials on validation split",Produced by authors,Table 2
+CP52,CP52-4,TCGA-SARC,Multi-omics,Holdout 80/78,C-index,PCLSurv,Statistical/ML/neural,Comparator,0.8116,NA,NA,Yes,"Optuna tuning, 20 trials on validation split",Produced by authors,Table 2
+CP52,CP52-4,TCGA-SARC,Multi-omics,Holdout 80/79,C-index,LaCONIC,Statistical/ML/neural,Proposed,0.8844,NA,NA,Yes,Structured Optuna protocol on validation C-index; AdamW with warmup and cosine annealing; early stopping patience 50,Produced by authors,Table 2
+CP52,CP52-5,TCGA-UCEC,Multi-omics,Holdout 80/80,C-index,Coxnet,Statistical/ML/neural,Comparator,0.6914,NA,NA,Yes,"Optuna tuning, 50 trials on validation split",Produced by authors,Table 2
+CP52,CP52-5,TCGA-UCEC,Multi-omics,Holdout 80/81,C-index,CoxBoost,Statistical/ML/neural,Comparator,0.736,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-5,TCGA-UCEC,Multi-omics,Holdout 80/82,C-index,RSF,Statistical/ML/neural,Comparator,0.7343,NA,NA,Yes,"Optuna tuning, 150 trials on validation split",Produced by authors,Table 2
+CP52,CP52-5,TCGA-UCEC,Multi-omics,Holdout 80/83,C-index,DeephHit,Statistical/ML/neural,Comparator,0.7145,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-5,TCGA-UCEC,Multi-omics,Holdout 80/84,C-index,Transformer Survival,Statistical/ML/neural,Comparator,0.8399,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-5,TCGA-UCEC,Multi-omics,Holdout 80/85,C-index,Trans-STG,Statistical/ML/neural,Comparator,0.8449,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-5,TCGA-UCEC,Multi-omics,Holdout 80/86,C-index,SurvTRACE,Statistical/ML/neural,Comparator,0.8449,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-5,TCGA-UCEC,Multi-omics,Holdout 80/87,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.7079,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-5,TCGA-UCEC,Multi-omics,Holdout 80/88,C-index,Cox-nnet,Statistical/ML/neural,Comparator,0.6766,NA,NA,Yes,"Optuna tuning, 150 trials on validation split",Produced by authors,Table 2
+CP52,CP52-5,TCGA-UCEC,Multi-omics,Holdout 80/89,C-index,DCAP,Statistical/ML/neural,Comparator,0.7162,NA,NA,Yes,"Optuna tuning, 100 trials on validation split",Produced by authors,Table 2
+CP52,CP52-5,TCGA-UCEC,Multi-omics,Holdout 80/90,C-index,HFBSurv,Statistical/ML/neural,Comparator,0.6865,NA,NA,Yes,"Optuna tuning, 75 trials on validation split",Produced by authors,Table 2
+CP52,CP52-5,TCGA-UCEC,Multi-omics,Holdout 80/91,C-index,CAMR,Statistical/ML/neural,Comparator,0.7186,NA,NA,Yes,"Optuna tuning, 75 trials on validation split",Produced by authors,Table 2
+CP52,CP52-5,TCGA-UCEC,Multi-omics,Holdout 80/92,C-index,FGCNSurv,Statistical/ML/neural,Comparator,0.6898,NA,NA,Yes,"Optuna tuning, 75 trials on validation split",Produced by authors,Table 2
+CP52,CP52-5,TCGA-UCEC,Multi-omics,Holdout 80/93,C-index,PCLSurv,Statistical/ML/neural,Comparator,0.7393,NA,NA,Yes,"Optuna tuning, 20 trials on validation split",Produced by authors,Table 2
+CP52,CP52-5,TCGA-UCEC,Multi-omics,Holdout 80/94,C-index,LaCONIC,Statistical/ML/neural,Proposed,0.8218,NA,NA,Yes,Structured Optuna protocol on validation C-index; AdamW with warmup and cosine annealing; early stopping patience 50,Produced by authors,Table 2
+CP52,CP52-6,COAD_ESCA_READ_STAD,Multi-omics,Holdout 80/95,C-index,Coxnet,Statistical/ML/neural,Comparator,0.5242,NA,NA,Yes,"Optuna tuning, 50 trials on validation split",Produced by authors,Table 2
+CP52,CP52-6,COAD_ESCA_READ_STAD,Multi-omics,Holdout 80/96,C-index,CoxBoost,Statistical/ML/neural,Comparator,0.5991,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-6,COAD_ESCA_READ_STAD,Multi-omics,Holdout 80/97,C-index,RSF,Statistical/ML/neural,Comparator,0.6784,NA,NA,Yes,"Optuna tuning, 150 trials on validation split",Produced by authors,Table 2
+CP52,CP52-6,COAD_ESCA_READ_STAD,Multi-omics,Holdout 80/98,C-index,DeephHit,Statistical/ML/neural,Comparator,0.6921,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-6,COAD_ESCA_READ_STAD,Multi-omics,Holdout 80/99,C-index,Transformer Survival,Statistical/ML/neural,Comparator,0.6905,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-6,COAD_ESCA_READ_STAD,Multi-omics,Holdout 80/100,C-index,Trans-STG,Statistical/ML/neural,Comparator,0.7176,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-6,COAD_ESCA_READ_STAD,Multi-omics,Holdout 80/101,C-index,SurvTRACE,Statistical/ML/neural,Comparator,0.7158,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-6,COAD_ESCA_READ_STAD,Multi-omics,Holdout 80/102,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.5718,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-6,COAD_ESCA_READ_STAD,Multi-omics,Holdout 80/103,C-index,Cox-nnet,Statistical/ML/neural,Comparator,0.6604,NA,NA,Yes,"Optuna tuning, 150 trials on validation split",Produced by authors,Table 2
+CP52,CP52-6,COAD_ESCA_READ_STAD,Multi-omics,Holdout 80/104,C-index,DCAP,Statistical/ML/neural,Comparator,0.7222,NA,NA,Yes,"Optuna tuning, 100 trials on validation split",Produced by authors,Table 2
+CP52,CP52-6,COAD_ESCA_READ_STAD,Multi-omics,Holdout 80/105,C-index,HFBSurv,Statistical/ML/neural,Comparator,0.6692,NA,NA,Yes,"Optuna tuning, 75 trials on validation split",Produced by authors,Table 2
+CP52,CP52-6,COAD_ESCA_READ_STAD,Multi-omics,Holdout 80/106,C-index,CAMR,Statistical/ML/neural,Comparator,0.7011,NA,NA,Yes,"Optuna tuning, 75 trials on validation split",Produced by authors,Table 2
+CP52,CP52-6,COAD_ESCA_READ_STAD,Multi-omics,Holdout 80/107,C-index,FGCNSurv,Statistical/ML/neural,Comparator,0.6977,NA,NA,Yes,"Optuna tuning, 75 trials on validation split",Produced by authors,Table 2
+CP52,CP52-6,COAD_ESCA_READ_STAD,Multi-omics,Holdout 80/108,C-index,PCLSurv,Statistical/ML/neural,Comparator,0.7263,NA,NA,Yes,"Optuna tuning, 20 trials on validation split",Produced by authors,Table 2
+CP52,CP52-6,COAD_ESCA_READ_STAD,Multi-omics,Holdout 80/109,C-index,LaCONIC,Statistical/ML/neural,Proposed,0.7603,NA,NA,Yes,Structured Optuna protocol on validation C-index; AdamW with warmup and cosine annealing; early stopping patience 50,Produced by authors,Table 2
+CP52,CP52-7,GBM_LGG,Multi-omics,Holdout 80/110,C-index,Coxnet,Statistical/ML/neural,Comparator,0.6455,NA,NA,Yes,"Optuna tuning, 50 trials on validation split",Produced by authors,Table 2
+CP52,CP52-7,GBM_LGG,Multi-omics,Holdout 80/111,C-index,CoxBoost,Statistical/ML/neural,Comparator,0.8385,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-7,GBM_LGG,Multi-omics,Holdout 80/112,C-index,RSF,Statistical/ML/neural,Comparator,0.828,NA,NA,Yes,"Optuna tuning, 150 trials on validation split",Produced by authors,Table 2
+CP52,CP52-7,GBM_LGG,Multi-omics,Holdout 80/113,C-index,DeephHit,Statistical/ML/neural,Comparator,0.6876,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-7,GBM_LGG,Multi-omics,Holdout 80/114,C-index,Transformer Survival,Statistical/ML/neural,Comparator,0.7443,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-7,GBM_LGG,Multi-omics,Holdout 80/115,C-index,Trans-STG,Statistical/ML/neural,Comparator,0.8799,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-7,GBM_LGG,Multi-omics,Holdout 80/116,C-index,SurvTRACE,Statistical/ML/neural,Comparator,0.8606,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-7,GBM_LGG,Multi-omics,Holdout 80/117,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.6417,NA,NA,Yes,"Optuna tuning, 200 trials on validation split",Produced by authors,Table 2
+CP52,CP52-7,GBM_LGG,Multi-omics,Holdout 80/118,C-index,Cox-nnet,Statistical/ML/neural,Comparator,0.7587,NA,NA,Yes,"Optuna tuning, 150 trials on validation split",Produced by authors,Table 2
+CP52,CP52-7,GBM_LGG,Multi-omics,Holdout 80/119,C-index,DCAP,Statistical/ML/neural,Comparator,0.8203,NA,NA,Yes,"Optuna tuning, 100 trials on validation split",Produced by authors,Table 2
+CP52,CP52-7,GBM_LGG,Multi-omics,Holdout 80/120,C-index,HFBSurv,Statistical/ML/neural,Comparator,0.8326,NA,NA,Yes,"Optuna tuning, 75 trials on validation split",Produced by authors,Table 2
+CP52,CP52-7,GBM_LGG,Multi-omics,Holdout 80/121,C-index,CAMR,Statistical/ML/neural,Comparator,0.842,NA,NA,Yes,"Optuna tuning, 75 trials on validation split",Produced by authors,Table 2
+CP52,CP52-7,GBM_LGG,Multi-omics,Holdout 80/122,C-index,FGCNSurv,Statistical/ML/neural,Comparator,0.8655,NA,NA,Yes,"Optuna tuning, 75 trials on validation split",Produced by authors,Table 2
+CP52,CP52-7,GBM_LGG,Multi-omics,Holdout 80/123,C-index,PCLSurv,Statistical/ML/neural,Comparator,0.8683,NA,NA,Yes,"Optuna tuning, 20 trials on validation split",Produced by authors,Table 2
+CP52,CP52-7,GBM_LGG,Multi-omics,Holdout 80/124,C-index,LaCONIC,Statistical/ML/neural,Proposed,0.8893,NA,NA,Yes,Structured Optuna protocol on validation C-index; AdamW with warmup and cosine annealing; early stopping patience 50,Produced by authors,Table 2
+CP56,CP56-1,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,C-index,MMDR,WSI/multimodal,Proposed,0.838,NA,NA,Not stated,,Produced by authors,Table 2
+CP56,CP56-1,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,C-index,PathomicFusion,WSI/multimodal,Comparator,0.821,NA,NA,Not stated,,Produced by authors,Table 2
+CP56,CP56-1,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,C-index,GPDBN,WSI/multimodal,Comparator,0.818,NA,NA,Not stated,,Produced by authors,Table 2
+CP56,CP56-1,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.805,NA,NA,Not stated,,Produced by authors,Table 2
+CP56,CP56-1,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,C-index,MDNNMD,Statistical/ML/neural,Comparator,0.804,NA,NA,Not stated,,Produced by authors,Table 2
+CP56,CP56-1,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,C-index,RSF,Statistical/ML/neural,Comparator,0.79,NA,NA,Not stated,,Produced by authors,Table 2
+CP56,CP56-1,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,C-index,Lasso-Cox,Statistical/ML/neural,Comparator,0.785,NA,NA,Not stated,,Produced by authors,Table 2
+CP56,CP56-1,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,C-index,En-Cox,Statistical/ML/neural,Comparator,0.779,NA,NA,Not stated,,Produced by authors,Table 2
+CP56,CP56-2,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,"AUC (time-dependent, integrated)",MMDR,WSI/multimodal,Proposed,0.872,NA,NA,Not stated,,Produced by authors,Table 2
+CP56,CP56-2,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,"AUC (time-dependent, integrated)",PathomicFusion,WSI/multimodal,Comparator,0.832,NA,NA,Not stated,,Produced by authors,Table 2
+CP56,CP56-2,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,"AUC (time-dependent, integrated)",GPDBN,WSI/multimodal,Comparator,0.828,NA,NA,Not stated,,Produced by authors,Table 2
+CP56,CP56-2,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,"AUC (time-dependent, integrated)",DeepSurv,Statistical/ML/neural,Comparator,0.816,NA,NA,Not stated,,Produced by authors,Table 2
+CP56,CP56-2,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,"AUC (time-dependent, integrated)",MDNNMD,Statistical/ML/neural,Comparator,0.812,NA,NA,Not stated,,Produced by authors,Table 2
+CP56,CP56-2,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,"AUC (time-dependent, integrated)",RSF,Statistical/ML/neural,Comparator,0.81,NA,NA,Not stated,,Produced by authors,Table 2
+CP56,CP56-2,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,"AUC (time-dependent, integrated)",Lasso-Cox,Statistical/ML/neural,Comparator,0.799,NA,NA,Not stated,,Produced by authors,Table 2
+CP56,CP56-2,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,"AUC (time-dependent, integrated)",En-Cox,Statistical/ML/neural,Comparator,0.795,NA,NA,Not stated,,Produced by authors,Table 2
+CP57,CP57-1,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (1-year),CoxPH,Statistical/ML/neural,Comparator,0.6081,NA,NA,Not stated,,Produced by authors,Table 2
+CP57,CP57-1,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (1-year),RSF,Statistical/ML/neural,Comparator,0.7257,NA,NA,Not stated,,Produced by authors,Table 2
+CP57,CP57-1,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (1-year),XGBoost,Statistical/ML/neural,Comparator,0.7329,NA,NA,Not stated,,Produced by authors,Table 2
+CP57,CP57-1,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (1-year),DeepHit,Statistical/ML/neural,Comparator,0.7642,NA,NA,Not stated,,Produced by authors,Table 2
+CP57,CP57-1,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (1-year),SSMTL,Statistical/ML/neural,Comparator,0.7439,NA,NA,Not stated,,Produced by authors,Table 2
+CP57,CP57-1,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (1-year),DS-SURV,Statistical/ML/neural,Proposed,0.7821,NA,NA,Not stated,,Produced by authors,Table 2
+CP57,CP57-2,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (3-year),CoxPH,Statistical/ML/neural,Comparator,0.5912,NA,NA,Not stated,,Produced by authors,Table 2
+CP57,CP57-2,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (3-year),RSF,Statistical/ML/neural,Comparator,0.721,NA,NA,Not stated,,Produced by authors,Table 2
+CP57,CP57-2,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (3-year),XGBoost,Statistical/ML/neural,Comparator,0.7218,NA,NA,Not stated,,Produced by authors,Table 2
+CP57,CP57-2,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (3-year),DeepHit,Statistical/ML/neural,Comparator,0.6712,NA,NA,Not stated,,Produced by authors,Table 2
+CP57,CP57-2,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (3-year),SSMTL,Statistical/ML/neural,Comparator,0.7549,NA,NA,Not stated,,Produced by authors,Table 2
+CP57,CP57-2,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (3-year),DS-SURV,Statistical/ML/neural,Proposed,0.7622,NA,NA,Not stated,,Produced by authors,Table 2
+CP57,CP57-3,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (5-year),CoxPH,Statistical/ML/neural,Comparator,0.5889,NA,NA,Not stated,,Produced by authors,Table 2
+CP57,CP57-3,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (5-year),RSF,Statistical/ML/neural,Comparator,0.7059,NA,NA,Not stated,,Produced by authors,Table 2
+CP57,CP57-3,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (5-year),XGBoost,Statistical/ML/neural,Comparator,0.7383,NA,NA,Not stated,,Produced by authors,Table 2
+CP57,CP57-3,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (5-year),DeepHit,Statistical/ML/neural,Comparator,0.6078,NA,NA,Not stated,,Produced by authors,Table 2
+CP57,CP57-3,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (5-year),SSMTL,Statistical/ML/neural,Comparator,0.7058,NA,NA,Not stated,,Produced by authors,Table 2
+CP57,CP57-3,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (5-year),DS-SURV,Statistical/ML/neural,Proposed,0.7512,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-1,KIRC,WSI,5-fold CV,C-index,DeepConvSurv,WSI/multimodal,Comparator,0.623,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-1,KIRC,WSI,5-fold CV,C-index,WSISA,WSI/multimodal,Comparator,0.654,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-1,KIRC,WSI,5-fold CV,C-index,DeepGraphSurv,WSI/multimodal,Comparator,0.607,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-1,KIRC,WSI,5-fold CV,C-index,DMdl+GB,Statistical/ML/neural,Comparator,0.667,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-1,KIRC,WSI,5-fold CV,C-index,DMdl+RSF,Statistical/ML/neural,Comparator,0.649,NA,NA,Yes,Adaptive tree count,Produced by authors,Table 2
+CP62,CP62-1,KIRC,WSI,5-fold CV,C-index,DMdl+SurvSVM,Statistical/ML/neural,Comparator,0.667,NA,NA,Yes,Grid search for penalty weight (weight = 0.002),Produced by authors,Table 2
+CP62,CP62-1,KIRC,WSI,5-fold CV,C-index,DMdl,WSI/multimodal,Proposed,0.706,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-2,KIRC,WSI,5-fold CV,AUC (5-year),DeepConvSurv,WSI/multimodal,Comparator,0.65,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-2,KIRC,WSI,5-fold CV,AUC (5-year),WSISA,WSI/multimodal,Comparator,0.656,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-2,KIRC,WSI,5-fold CV,AUC (5-year),DeepGraphSurv,WSI/multimodal,Comparator,0.654,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-2,KIRC,WSI,5-fold CV,AUC (5-year),DMdl+GB,Statistical/ML/neural,Comparator,0.724,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-2,KIRC,WSI,5-fold CV,AUC (5-year),DMdl+RSF,Statistical/ML/neural,Comparator,0.675,NA,NA,Yes,Adaptive tree count,Produced by authors,Table 2
+CP62,CP62-2,KIRC,WSI,5-fold CV,AUC (5-year),DMdl+SurvSVM,Statistical/ML/neural,Comparator,0.703,NA,NA,Yes,Grid search for penalty weight (weight = 0.002),Produced by authors,Table 2
+CP62,CP62-2,KIRC,WSI,5-fold CV,AUC (5-year),DMdl,WSI/multimodal,Proposed,0.747,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-3,LIHC,WSI,5-fold CV,C-index,DeepConvSurv,WSI/multimodal,Comparator,0.65,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-3,LIHC,WSI,5-fold CV,C-index,WSISA,WSI/multimodal,Comparator,0.661,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-3,LIHC,WSI,5-fold CV,C-index,DeepGraphSurv,WSI/multimodal,Comparator,0.632,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-3,LIHC,WSI,5-fold CV,C-index,DMdl+GB,Statistical/ML/neural,Comparator,0.688,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-3,LIHC,WSI,5-fold CV,C-index,DMdl+RSF,Statistical/ML/neural,Comparator,0.632,NA,NA,Yes,Adaptive tree count,Produced by authors,Table 2
+CP62,CP62-3,LIHC,WSI,5-fold CV,C-index,DMdl+SurvSVM,Statistical/ML/neural,Comparator,0.674,NA,NA,Yes,Grid search for penalty weight (weight = 0.002),Produced by authors,Table 2
+CP62,CP62-3,LIHC,WSI,5-fold CV,C-index,DMdl,WSI/multimodal,Proposed,0.689,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-4,LIHC,WSI,5-fold CV,AUC (5-year),DeepConvSurv,WSI/multimodal,Comparator,0.686,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-4,LIHC,WSI,5-fold CV,AUC (5-year),WSISA,WSI/multimodal,Comparator,0.7,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-4,LIHC,WSI,5-fold CV,AUC (5-year),DeepGraphSurv,WSI/multimodal,Comparator,0.619,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-4,LIHC,WSI,5-fold CV,AUC (5-year),DMdl+GB,Statistical/ML/neural,Comparator,0.664,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-4,LIHC,WSI,5-fold CV,AUC (5-year),DMdl+RSF,Statistical/ML/neural,Comparator,0.562,NA,NA,Yes,Adaptive tree count,Produced by authors,Table 2
+CP62,CP62-4,LIHC,WSI,5-fold CV,AUC (5-year),DMdl+SurvSVM,Statistical/ML/neural,Comparator,0.656,NA,NA,Yes,Grid search for penalty weight (weight = 0.002),Produced by authors,Table 2
+CP62,CP62-4,LIHC,WSI,5-fold CV,AUC (5-year),DMdl,WSI/multimodal,Proposed,0.704,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-5,LUAD,WSI,5-fold CV,C-index,DeepConvSurv,WSI/multimodal,Comparator,0.641,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-5,LUAD,WSI,5-fold CV,C-index,WSISA,WSI/multimodal,Comparator,0.649,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-5,LUAD,WSI,5-fold CV,C-index,DeepGraphSurv,WSI/multimodal,Comparator,0.609,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-5,LUAD,WSI,5-fold CV,C-index,DMdl+GB,Statistical/ML/neural,Comparator,0.622,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-5,LUAD,WSI,5-fold CV,C-index,DMdl+RSF,Statistical/ML/neural,Comparator,0.633,NA,NA,Yes,Adaptive tree count,Produced by authors,Table 2
+CP62,CP62-5,LUAD,WSI,5-fold CV,C-index,DMdl+SurvSVM,Statistical/ML/neural,Comparator,0.646,NA,NA,Yes,Grid search for penalty weight (weight = 0.002),Produced by authors,Table 2
+CP62,CP62-5,LUAD,WSI,5-fold CV,C-index,DMdl,WSI/multimodal,Proposed,0.671,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-6,LUAD,WSI,5-fold CV,AUC (5-year),DeepConvSurv,WSI/multimodal,Comparator,0.639,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-6,LUAD,WSI,5-fold CV,AUC (5-year),WSISA,WSI/multimodal,Comparator,0.672,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-6,LUAD,WSI,5-fold CV,AUC (5-year),DeepGraphSurv,WSI/multimodal,Comparator,0.658,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-6,LUAD,WSI,5-fold CV,AUC (5-year),DMdl+GB,Statistical/ML/neural,Comparator,0.581,NA,NA,Not stated,,Produced by authors,Table 2
+CP62,CP62-6,LUAD,WSI,5-fold CV,AUC (5-year),DMdl+RSF,Statistical/ML/neural,Comparator,0.528,NA,NA,Yes,Adaptive tree count,Produced by authors,Table 2
+CP62,CP62-6,LUAD,WSI,5-fold CV,AUC (5-year),DMdl+SurvSVM,Statistical/ML/neural,Comparator,0.662,NA,NA,Yes,Grid search for penalty weight (weight = 0.002),Produced by authors,Table 2
+CP62,CP62-6,LUAD,WSI,5-fold CV,AUC (5-year),DMdl,WSI/multimodal,Proposed,0.726,NA,NA,Not stated,,Produced by authors,Table 2
+CP63,CP63-1,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,C-index,En-Cox,Statistical/ML/neural,Comparator,0.779,NA,NA,Not stated,,Produced by authors,Table 2
+CP63,CP63-1,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,C-index,Lasso-Cox,Statistical/ML/neural,Comparator,0.785,NA,NA,Not stated,,Produced by authors,Table 2
+CP63,CP63-1,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,C-index,GCCA,Statistical/ML/neural,Comparator,0.793,NA,NA,Not stated,,Produced by authors,Table 2
+CP63,CP63-1,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,C-index,MLW-gcForest,Statistical/ML/neural,Comparator,0.798,NA,NA,Not stated,,Produced by authors,Table 2
+CP63,CP63-1,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.805,NA,NA,Not stated,,Produced by authors,Table 2
+CP63,CP63-1,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,C-index,GPDBN,WSI/multimodal,Comparator,0.818,NA,NA,Not stated,,Produced by authors,Table 2
+CP63,CP63-1,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,C-index,PathomicFusion,WSI/multimodal,Comparator,0.821,NA,NA,Not stated,,Produced by authors,Table 2
+CP63,CP63-1,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,C-index,BCAM,WSI/multimodal,Proposed,0.843,NA,NA,Not stated,,Produced by authors,Table 2
+CP66,CP66-1,TCGA-BLCA,WSI,External test,C-index,ABMIL,WSI/multimodal,Comparator,0.545,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-1,TCGA-BLCA,WSI,External test,C-index,TransMIL,WSI/multimodal,Comparator,0.5384,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-2,TCGA-BLCA,Omics,External test,C-index,MLP,Statistical/ML/neural,Comparator,0.6145,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-2,TCGA-BLCA,Omics,External test,C-index,SNN,Statistical/ML/neural,Comparator,0.5274,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-3,TCGA-BLCA,Multimodal,External test,C-index,MCAT,WSI/multimodal,Comparator,0.4625,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-3,TCGA-BLCA,Multimodal,External test,C-index,MOTCat,WSI/multimodal,Comparator,0.4592,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-3,TCGA-BLCA,Multimodal,External test,C-index,SURVPATH,WSI/multimodal,Comparator,0.5255,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-3,TCGA-BLCA,Multimodal,External test,C-index,Dropout,WSI/multimodal,Comparator,0.5205,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-3,TCGA-BLCA,Multimodal,External test,C-index,IN,WSI/multimodal,Comparator,0.514,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-3,TCGA-BLCA,Multimodal,External test,C-index,DeepCoral,WSI/multimodal,Comparator,0.5339,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-3,TCGA-BLCA,Multimodal,External test,C-index,WT,WSI/multimodal,Comparator,0.5327,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-3,TCGA-BLCA,Multimodal,External test,C-index,MixStyle,WSI/multimodal,Comparator,0.5107,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-3,TCGA-BLCA,Multimodal,External test,C-index,BNE,WSI/multimodal,Comparator,0.5296,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-3,TCGA-BLCA,Multimodal,External test,C-index,DFQ,WSI/multimodal,Comparator,0.5457,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-3,TCGA-BLCA,Multimodal,External test,C-index,SDIR-CADE,WSI/multimodal,Proposed,0.5648,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-4,TCGA-BRCA,WSI,External test,C-index,ABMIL,WSI/multimodal,Comparator,0.5169,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-4,TCGA-BRCA,WSI,External test,C-index,TransMIL,WSI/multimodal,Comparator,0.5345,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-5,TCGA-BRCA,Omics,External test,C-index,MLP,Statistical/ML/neural,Comparator,0.5453,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-5,TCGA-BRCA,Omics,External test,C-index,SNN,Statistical/ML/neural,Comparator,0.5219,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-6,TCGA-BRCA,Multimodal,External test,C-index,MCAT,WSI/multimodal,Comparator,0.5375,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-6,TCGA-BRCA,Multimodal,External test,C-index,MOTCat,WSI/multimodal,Comparator,0.4869,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-6,TCGA-BRCA,Multimodal,External test,C-index,SURVPATH,WSI/multimodal,Comparator,0.5089,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-6,TCGA-BRCA,Multimodal,External test,C-index,Dropout,WSI/multimodal,Comparator,0.5289,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-6,TCGA-BRCA,Multimodal,External test,C-index,IN,WSI/multimodal,Comparator,0.5041,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-6,TCGA-BRCA,Multimodal,External test,C-index,DeepCoral,WSI/multimodal,Comparator,0.5335,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-6,TCGA-BRCA,Multimodal,External test,C-index,WT,WSI/multimodal,Comparator,0.5533,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-6,TCGA-BRCA,Multimodal,External test,C-index,MixStyle,WSI/multimodal,Comparator,0.5147,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-6,TCGA-BRCA,Multimodal,External test,C-index,BNE,WSI/multimodal,Comparator,0.545,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-6,TCGA-BRCA,Multimodal,External test,C-index,DFQ,WSI/multimodal,Comparator,0.5162,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-6,TCGA-BRCA,Multimodal,External test,C-index,SDIR-CADE,WSI/multimodal,Proposed,0.5576,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-7,TCGA-HNSC,WSI,External test,C-index,ABMIL,WSI/multimodal,Comparator,0.6137,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-7,TCGA-HNSC,WSI,External test,C-index,TransMIL,WSI/multimodal,Comparator,0.5646,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-8,TCGA-HNSC,Omics,External test,C-index,MLP,Statistical/ML/neural,Comparator,0.555,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-8,TCGA-HNSC,Omics,External test,C-index,SNN,Statistical/ML/neural,Comparator,0.5411,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-9,TCGA-HNSC,Multimodal,External test,C-index,MCAT,WSI/multimodal,Comparator,0.4662,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-9,TCGA-HNSC,Multimodal,External test,C-index,MOTCat,WSI/multimodal,Comparator,0.4693,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-9,TCGA-HNSC,Multimodal,External test,C-index,SURVPATH,WSI/multimodal,Comparator,0.5385,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-9,TCGA-HNSC,Multimodal,External test,C-index,Dropout,WSI/multimodal,Comparator,0.5209,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-9,TCGA-HNSC,Multimodal,External test,C-index,IN,WSI/multimodal,Comparator,0.5366,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-9,TCGA-HNSC,Multimodal,External test,C-index,DeepCoral,WSI/multimodal,Comparator,0.5374,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-9,TCGA-HNSC,Multimodal,External test,C-index,WT,WSI/multimodal,Comparator,0.5169,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-9,TCGA-HNSC,Multimodal,External test,C-index,MixStyle,WSI/multimodal,Comparator,0.5303,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-9,TCGA-HNSC,Multimodal,External test,C-index,BNE,WSI/multimodal,Comparator,0.5257,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-9,TCGA-HNSC,Multimodal,External test,C-index,DFQ,WSI/multimodal,Comparator,0.5586,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-9,TCGA-HNSC,Multimodal,External test,C-index,SDIR-CADE,WSI/multimodal,Proposed,0.5762,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-10,TCGA-STAD,WSI,External test,C-index,ABMIL,WSI/multimodal,Comparator,0.4707,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-10,TCGA-STAD,WSI,External test,C-index,TransMIL,WSI/multimodal,Comparator,0.5104,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-11,TCGA-STAD,Omics,External test,C-index,MLP,Statistical/ML/neural,Comparator,0.4809,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-11,TCGA-STAD,Omics,External test,C-index,SNN,Statistical/ML/neural,Comparator,0.4795,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-12,TCGA-STAD,Multimodal,External test,C-index,MCAT,WSI/multimodal,Comparator,0.5145,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-12,TCGA-STAD,Multimodal,External test,C-index,MOTCat,WSI/multimodal,Comparator,0.5309,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-12,TCGA-STAD,Multimodal,External test,C-index,SURVPATH,WSI/multimodal,Comparator,0.497,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-12,TCGA-STAD,Multimodal,External test,C-index,Dropout,WSI/multimodal,Comparator,0.4848,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-12,TCGA-STAD,Multimodal,External test,C-index,IN,WSI/multimodal,Comparator,0.5344,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-12,TCGA-STAD,Multimodal,External test,C-index,DeepCoral,WSI/multimodal,Comparator,0.529,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-12,TCGA-STAD,Multimodal,External test,C-index,WT,WSI/multimodal,Comparator,0.5374,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-12,TCGA-STAD,Multimodal,External test,C-index,MixStyle,WSI/multimodal,Comparator,0.5644,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-12,TCGA-STAD,Multimodal,External test,C-index,BNE,WSI/multimodal,Comparator,0.5297,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-12,TCGA-STAD,Multimodal,External test,C-index,DFQ,WSI/multimodal,Comparator,0.5272,NA,NA,Not stated,,Produced by authors,Table 1
+CP66,CP66-12,TCGA-STAD,Multimodal,External test,C-index,SDIR-CADE,WSI/multimodal,Proposed,0.5514,NA,NA,Not stated,,Produced by authors,Table 1
+CP67,CP67-1,TCGA-BLCA,Genomic Pathways,5-fold CV,C-index,MLP,Statistical/ML/neural,Comparator,0.605,IBS,0.284,Not stated,,Produced by authors,Table 1
+CP67,CP67-1,TCGA-BLCA,Genomic Pathways,5-fold CV,C-index,SNN,Statistical/ML/neural,Comparator,0.582,IBS,0.292,Not stated,,Produced by authors,Table 1
+CP67,CP67-1,TCGA-BLCA,Genomic Pathways,5-fold CV,C-index,SNNTrans,Statistical/ML/neural,Comparator,0.579,IBS,0.289,Not stated,,Produced by authors,Table 1
+CP67,CP67-2,TCGA-BLCA,Pathological Images,5-fold CV,C-index,CoxPH,Statistical/ML/neural,Comparator,0.558,IBS,0.302,Not stated,,Produced by authors,Table 1
+CP67,CP67-2,TCGA-BLCA,Pathological Images,5-fold CV,C-index,RSF,Statistical/ML/neural,Comparator,0.572,IBS,0.295,Not stated,,Produced by authors,Table 1
+CP67,CP67-2,TCGA-BLCA,Pathological Images,5-fold CV,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.59,IBS,0.288,Not stated,,Produced by authors,Table 1
+CP67,CP67-3,TCGA-BLCA,Clinical,5-fold CV,C-index,MLP,Statistical/ML/neural,Comparator,0.598,IBS,0.283,Not stated,,Produced by authors,Table 1
+CP67,CP67-3,TCGA-BLCA,Clinical,5-fold CV,C-index,CoxPH,Statistical/ML/neural,Comparator,0.576,IBS,0.29,Not stated,,Produced by authors,Table 1
+CP67,CP67-3,TCGA-BLCA,Clinical,5-fold CV,C-index,RSF,Statistical/ML/neural,Comparator,0.589,IBS,0.286,Not stated,,Produced by authors,Table 1
+CP67,CP67-4,TCGA-BLCA,Genomic + Pathological,5-fold CV,C-index,MCAT,WSI/multimodal,Comparator,0.619,IBS,0.28,Not stated,,Produced by authors,Table 1
+CP67,CP67-4,TCGA-BLCA,Genomic + Pathological,5-fold CV,C-index,SURVPATH,WSI/multimodal,Comparator,0.63,IBS,0.277,Not stated,,Produced by authors,Table 1
+CP67,CP67-4,TCGA-BLCA,Genomic + Pathological,5-fold CV,C-index,PORPOISE,WSI/multimodal,Comparator,0.619,IBS,0.281,Not stated,,Produced by authors,Table 1
+CP67,CP67-4,TCGA-BLCA,Genomic + Pathological,5-fold CV,C-index,CMTA,WSI/multimodal,Comparator,0.672,IBS,0.27,Not stated,,Produced by authors,Table 1
+CP67,CP67-4,TCGA-BLCA,Genomic + Pathological,5-fold CV,C-index,LD-CVAE,WSI/multimodal,Comparator,0.662,IBS,0.273,Not stated,,Produced by authors,Table 1
+CP67,CP67-5,TCGA-BLCA,Genomic + Pathological + Clinical,5-fold CV,C-index,MADSurv,WSI/multimodal,Proposed,0.683,IBS,0.268,Not stated,,Produced by authors,Table 1
+CP67,CP67-6,TCGA-BRCA,Genomic Pathways,5-fold CV,C-index,MLP,Statistical/ML/neural,Comparator,0.597,IBS,0.271,Not stated,,Produced by authors,Table 1
+CP67,CP67-6,TCGA-BRCA,Genomic Pathways,5-fold CV,C-index,SNN,Statistical/ML/neural,Comparator,0.531,IBS,0.285,Not stated,,Produced by authors,Table 1
+CP67,CP67-6,TCGA-BRCA,Genomic Pathways,5-fold CV,C-index,SNNTrans,Statistical/ML/neural,Comparator,0.604,IBS,0.297,Not stated,,Produced by authors,Table 1
+CP67,CP67-7,TCGA-BRCA,Pathological Images,5-fold CV,C-index,CoxPH,Statistical/ML/neural,Comparator,0.563,IBS,0.291,Not stated,,Produced by authors,Table 1
+CP67,CP67-7,TCGA-BRCA,Pathological Images,5-fold CV,C-index,RSF,Statistical/ML/neural,Comparator,0.577,IBS,0.285,Not stated,,Produced by authors,Table 1
+CP67,CP67-7,TCGA-BRCA,Pathological Images,5-fold CV,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.584,IBS,0.282,Not stated,,Produced by authors,Table 1
+CP67,CP67-8,TCGA-BRCA,Clinical,5-fold CV,C-index,MLP,Statistical/ML/neural,Comparator,0.602,IBS,0.27,Not stated,,Produced by authors,Table 1
+CP67,CP67-8,TCGA-BRCA,Clinical,5-fold CV,C-index,CoxPH,Statistical/ML/neural,Comparator,0.581,IBS,0.279,Not stated,,Produced by authors,Table 1
+CP67,CP67-8,TCGA-BRCA,Clinical,5-fold CV,C-index,RSF,Statistical/ML/neural,Comparator,0.593,IBS,0.275,Not stated,,Produced by authors,Table 1
+CP67,CP67-9,TCGA-BRCA,Genomic + Pathological,5-fold CV,C-index,MCAT,WSI/multimodal,Comparator,0.611,IBS,0.269,Not stated,,Produced by authors,Table 1
+CP67,CP67-9,TCGA-BRCA,Genomic + Pathological,5-fold CV,C-index,SURVPATH,WSI/multimodal,Comparator,0.648,IBS,0.263,Not stated,,Produced by authors,Table 1
+CP67,CP67-9,TCGA-BRCA,Genomic + Pathological,5-fold CV,C-index,PORPOISE,WSI/multimodal,Comparator,0.599,IBS,0.272,Not stated,,Produced by authors,Table 1
+CP67,CP67-9,TCGA-BRCA,Genomic + Pathological,5-fold CV,C-index,CMTA,WSI/multimodal,Comparator,0.639,IBS,0.26,Not stated,,Produced by authors,Table 1
+CP67,CP67-9,TCGA-BRCA,Genomic + Pathological,5-fold CV,C-index,LD-CVAE,WSI/multimodal,Comparator,0.67,IBS,0.258,Not stated,,Produced by authors,Table 1
+CP67,CP67-10,TCGA-BRCA,Genomic + Pathological + Clinical,5-fold CV,C-index,MADSurv,WSI/multimodal,Proposed,0.652,IBS,0.257,Not stated,,Produced by authors,Table 1
+CP67,CP67-11,TCGA-HNSC,Genomic Pathways,5-fold CV,C-index,MLP,Statistical/ML/neural,Comparator,0.565,IBS,0.298,Not stated,,Produced by authors,Table 1
+CP67,CP67-11,TCGA-HNSC,Genomic Pathways,5-fold CV,C-index,SNN,Statistical/ML/neural,Comparator,0.55,IBS,0.301,Not stated,,Produced by authors,Table 1
+CP67,CP67-11,TCGA-HNSC,Genomic Pathways,5-fold CV,C-index,SNNTrans,Statistical/ML/neural,Comparator,0.591,IBS,0.295,Not stated,,Produced by authors,Table 1
+CP67,CP67-12,TCGA-HNSC,Pathological Images,5-fold CV,C-index,CoxPH,Statistical/ML/neural,Comparator,0.542,IBS,0.314,Not stated,,Produced by authors,Table 1
+CP67,CP67-12,TCGA-HNSC,Pathological Images,5-fold CV,C-index,RSF,Statistical/ML/neural,Comparator,0.555,IBS,0.305,Not stated,,Produced by authors,Table 1
+CP67,CP67-12,TCGA-HNSC,Pathological Images,5-fold CV,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.57,IBS,0.299,Not stated,,Produced by authors,Table 1
+CP67,CP67-13,TCGA-HNSC,Clinical,5-fold CV,C-index,MLP,Statistical/ML/neural,Comparator,0.562,IBS,0.3,Not stated,,Produced by authors,Table 1
+CP67,CP67-13,TCGA-HNSC,Clinical,5-fold CV,C-index,CoxPH,Statistical/ML/neural,Comparator,0.545,IBS,0.31,Not stated,,Produced by authors,Table 1
+CP67,CP67-13,TCGA-HNSC,Clinical,5-fold CV,C-index,RSF,Statistical/ML/neural,Comparator,0.556,IBS,0.303,Not stated,,Produced by authors,Table 1
+CP67,CP67-14,TCGA-HNSC,Genomic + Pathological,5-fold CV,C-index,MCAT,WSI/multimodal,Comparator,0.584,IBS,0.292,Not stated,,Produced by authors,Table 1
+CP67,CP67-14,TCGA-HNSC,Genomic + Pathological,5-fold CV,C-index,SURVPATH,WSI/multimodal,Comparator,0.609,IBS,0.287,Not stated,,Produced by authors,Table 1
+CP67,CP67-14,TCGA-HNSC,Genomic + Pathological,5-fold CV,C-index,PORPOISE,WSI/multimodal,Comparator,0.562,IBS,0.302,Not stated,,Produced by authors,Table 1
+CP67,CP67-14,TCGA-HNSC,Genomic + Pathological,5-fold CV,C-index,CMTA,WSI/multimodal,Comparator,0.618,IBS,0.286,Not stated,,Produced by authors,Table 1
+CP67,CP67-14,TCGA-HNSC,Genomic + Pathological,5-fold CV,C-index,LD-CVAE,WSI/multimodal,Comparator,0.601,IBS,0.288,Not stated,,Produced by authors,Table 1
+CP67,CP67-15,TCGA-HNSC,Genomic + Pathological + Clinical,5-fold CV,C-index,MADSurv,WSI/multimodal,Proposed,0.615,IBS,0.289,Not stated,,Produced by authors,Table 1
+CP67,CP67-16,TCGA-LUAD,Genomic Pathways,5-fold CV,C-index,MLP,Statistical/ML/neural,Comparator,0.582,IBS,0.29,Not stated,,Produced by authors,Table 1
+CP67,CP67-16,TCGA-LUAD,Genomic Pathways,5-fold CV,C-index,SNN,Statistical/ML/neural,Comparator,0.571,IBS,0.293,Not stated,,Produced by authors,Table 1
+CP67,CP67-16,TCGA-LUAD,Genomic Pathways,5-fold CV,C-index,SNNTrans,Statistical/ML/neural,Comparator,0.575,IBS,0.289,Not stated,,Produced by authors,Table 1
+CP67,CP67-17,TCGA-LUAD,Pathological Images,5-fold CV,C-index,CoxPH,Statistical/ML/neural,Comparator,0.55,IBS,0.3,Not stated,,Produced by authors,Table 1
+CP67,CP67-17,TCGA-LUAD,Pathological Images,5-fold CV,C-index,RSF,Statistical/ML/neural,Comparator,0.565,IBS,0.294,Not stated,,Produced by authors,Table 1
+CP67,CP67-17,TCGA-LUAD,Pathological Images,5-fold CV,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.578,IBS,0.289,Not stated,,Produced by authors,Table 1
+CP67,CP67-18,TCGA-LUAD,Clinical,5-fold CV,C-index,MLP,Statistical/ML/neural,Comparator,0.58,IBS,0.288,Not stated,,Produced by authors,Table 1
+CP67,CP67-18,TCGA-LUAD,Clinical,5-fold CV,C-index,CoxPH,Statistical/ML/neural,Comparator,0.565,IBS,0.293,Not stated,,Produced by authors,Table 1
+CP67,CP67-18,TCGA-LUAD,Clinical,5-fold CV,C-index,RSF,Statistical/ML/neural,Comparator,0.573,IBS,0.29,Not stated,,Produced by authors,Table 1
+CP67,CP67-19,TCGA-LUAD,Genomic + Pathological,5-fold CV,C-index,MCAT,WSI/multimodal,Comparator,0.625,IBS,0.282,Not stated,,Produced by authors,Table 1
+CP67,CP67-19,TCGA-LUAD,Genomic + Pathological,5-fold CV,C-index,SURVPATH,WSI/multimodal,Comparator,0.618,IBS,0.281,Not stated,,Produced by authors,Table 1
+CP67,CP67-19,TCGA-LUAD,Genomic + Pathological,5-fold CV,C-index,PORPOISE,WSI/multimodal,Comparator,0.59,IBS,0.291,Not stated,,Produced by authors,Table 1
+CP67,CP67-19,TCGA-LUAD,Genomic + Pathological,5-fold CV,C-index,CMTA,WSI/multimodal,Comparator,0.674,IBS,0.277,Not stated,,Produced by authors,Table 1
+CP67,CP67-19,TCGA-LUAD,Genomic + Pathological,5-fold CV,C-index,LD-CVAE,WSI/multimodal,Comparator,0.659,IBS,0.279,Not stated,,Produced by authors,Table 1
+CP67,CP67-20,TCGA-LUAD,Genomic + Pathological + Clinical,5-fold CV,C-index,MADSurv,WSI/multimodal,Proposed,0.666,IBS,0.271,Not stated,,Produced by authors,Table 1
+CP67,CP67-21,TCGA-UCEC,Genomic Pathways,5-fold CV,C-index,MLP,Statistical/ML/neural,Comparator,0.599,IBS,0.265,Not stated,,Produced by authors,Table 1
+CP67,CP67-21,TCGA-UCEC,Genomic Pathways,5-fold CV,C-index,SNN,Statistical/ML/neural,Comparator,0.588,IBS,0.272,Not stated,,Produced by authors,Table 1
+CP67,CP67-21,TCGA-UCEC,Genomic Pathways,5-fold CV,C-index,SNNTrans,Statistical/ML/neural,Comparator,0.605,IBS,0.262,Not stated,,Produced by authors,Table 1
+CP67,CP67-22,TCGA-UCEC,Pathological Images,5-fold CV,C-index,CoxPH,Statistical/ML/neural,Comparator,0.576,IBS,0.281,Not stated,,Produced by authors,Table 1
+CP67,CP67-22,TCGA-UCEC,Pathological Images,5-fold CV,C-index,RSF,Statistical/ML/neural,Comparator,0.583,IBS,0.274,Not stated,,Produced by authors,Table 1
+CP67,CP67-22,TCGA-UCEC,Pathological Images,5-fold CV,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.595,IBS,0.27,Not stated,,Produced by authors,Table 1
+CP67,CP67-23,TCGA-UCEC,Clinical,5-fold CV,C-index,MLP,Statistical/ML/neural,Comparator,0.607,IBS,0.264,Not stated,,Produced by authors,Table 1
+CP67,CP67-23,TCGA-UCEC,Clinical,5-fold CV,C-index,CoxPH,Statistical/ML/neural,Comparator,0.584,IBS,0.273,Not stated,,Produced by authors,Table 1
+CP67,CP67-23,TCGA-UCEC,Clinical,5-fold CV,C-index,RSF,Statistical/ML/neural,Comparator,0.592,IBS,0.268,Not stated,,Produced by authors,Table 1
+CP67,CP67-24,TCGA-UCEC,Genomic + Pathological,5-fold CV,C-index,MCAT,WSI/multimodal,Comparator,0.62,IBS,0.26,Not stated,,Produced by authors,Table 1
+CP67,CP67-24,TCGA-UCEC,Genomic + Pathological,5-fold CV,C-index,SURVPATH,WSI/multimodal,Comparator,0.699,IBS,0.258,Not stated,,Produced by authors,Table 1
+CP67,CP67-24,TCGA-UCEC,Genomic + Pathological,5-fold CV,C-index,PORPOISE,WSI/multimodal,Comparator,0.628,IBS,0.259,Not stated,,Produced by authors,Table 1
+CP67,CP67-24,TCGA-UCEC,Genomic + Pathological,5-fold CV,C-index,CMTA,WSI/multimodal,Comparator,0.695,IBS,0.261,Not stated,,Produced by authors,Table 1
+CP67,CP67-24,TCGA-UCEC,Genomic + Pathological,5-fold CV,C-index,LD-CVAE,WSI/multimodal,Comparator,0.684,IBS,0.253,Not stated,,Produced by authors,Table 1
+CP67,CP67-25,TCGA-UCEC,Genomic + Pathological + Clinical,5-fold CV,C-index,MADSurv,WSI/multimodal,Proposed,0.71,IBS,0.253,Not stated,,Produced by authors,Table 1
+CP76,CP76-1,BraTS / TCGA,MRI,Holdout,C-index,RSF,Statistical/ML/neural,Comparator,0.6501,NA,NA,Not stated,,Produced by authors,Table 5
+CP76,CP76-1,BraTS / TCGA,MRI,Holdout,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.7105,NA,NA,Not stated,,Produced by authors,Table 5
+CP76,CP76-1,BraTS / TCGA,MRI,Holdout,C-index,Cox-nnet,Statistical/ML/neural,Comparator,0.7453,NA,NA,Not stated,,Produced by authors,Table 5
+CP76,CP76-1,BraTS / TCGA,MRI,Holdout,C-index,DeepRisk,WSI/multimodal,Comparator,0.7559,NA,NA,Not stated,,Produced by authors,Table 5
+CP76,CP76-1,BraTS / TCGA,MRI,Holdout,C-index,DeepMTS,WSI/multimodal,Comparator,0.7727,NA,NA,Not stated,,Produced by authors,Table 5
+CP76,CP76-1,BraTS / TCGA,MRI,Holdout,C-index,SGS-Net,WSI/multimodal,Proposed,0.8107,NA,NA,Not stated,,Produced by authors,Table 5
+CP85,CP85-1,SEER Bladder Cancer(Training Set),Clinical,Holdout 70/30,C-index,CoxPH,Statistical/ML/neural,Comparator,0.716,IBS,0.174,Not stated,,Produced by authors,Table 4
+CP85,CP85-1,SEER Bladder Cancer(Training Set),Clinical,Holdout 70/31,C-index,RSF,Statistical/ML/neural,Comparator,0.718,IBS,0.175,Yes,"GridSearchCV, 5-fold CV on training set",Produced by authors,Table 4
+CP85,CP85-1,SEER Bladder Cancer(Training Set),Clinical,Holdout 70/32,C-index,GLMboost,Statistical/ML/neural,Comparator,0.715,IBS,0.178,Yes,"RandomizedSearchCV (50 iter), 5-fold CV",Produced by authors,Table 4
+CP85,CP85-1,SEER Bladder Cancer(Training Set),Clinical,Holdout 70/33,C-index,Boosting trees,Statistical/ML/neural,Comparator,0.729,IBS,0.161,Yes,"GridSearchCV, 5-fold CV on training set",Produced by authors,Table 4
+CP85,CP85-1,SEER Bladder Cancer(Training Set),Clinical,Holdout 70/34,C-index,Decision trees,Statistical/ML/neural,Comparator,0.713,IBS,0.171,Yes,"GridSearchCV, 5-fold CV on training set",Produced by authors,Table 4
+CP85,CP85-1,SEER Bladder Cancer(Training Set),Clinical,Holdout 70/35,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.723,IBS,0.168,Yes,"5-fold CV on training set, early stopping",Produced by authors,Table 4
+CP85,CP85-1,SEER Bladder Cancer(Training Set),Clinical,Holdout 70/36,C-index,N-MTLR,Statistical/ML/neural,Comparator,0.721,IBS,0.169,Yes,"5-fold CV on training set, early stopping",Produced by authors,Table 4
+CP85,CP85-2,SEER Bladder Cancer (Validation Set),Clinical,Holdout 70/37,C-index,CoxPH,Statistical/ML/neural,Comparator,0.715,IBS,0.173,Not stated,,Produced by authors,Table 4
+CP85,CP85-2,SEER Bladder Cancer (Validation Set),Clinical,Holdout 70/38,C-index,RSF,Statistical/ML/neural,Comparator,0.714,IBS,0.176,Yes,"GridSearchCV, 5-fold CV on training set",Produced by authors,Table 4
+CP85,CP85-2,SEER Bladder Cancer (Validation Set),Clinical,Holdout 70/39,C-index,GLMboost,Statistical/ML/neural,Comparator,0.713,IBS,0.178,Yes,"RandomizedSearchCV (50 iter), 5-fold CV",Produced by authors,Table 4
+CP85,CP85-2,SEER Bladder Cancer (Validation Set),Clinical,Holdout 70/40,C-index,Boosting trees,Statistical/ML/neural,Comparator,0.723,IBS,0.169,Yes,"GridSearchCV, 5-fold CV on training set",Produced by authors,Table 4
+CP85,CP85-2,SEER Bladder Cancer (Validation Set),Clinical,Holdout 70/41,C-index,Decision trees,Statistical/ML/neural,Comparator,0.709,IBS,0.176,Yes,"GridSearchCV, 5-fold CV on training set",Produced by authors,Table 4
+CP85,CP85-2,SEER Bladder Cancer (Validation Set),Clinical,Holdout 70/42,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.719,IBS,0.17,Yes,"5-fold CV on training set, early stopping",Produced by authors,Table 4
+CP85,CP85-2,SEER Bladder Cancer (Validation Set),Clinical,Holdout 70/43,C-index,N-MTLR,Statistical/ML/neural,Comparator,0.72,IBS,0.168,Yes,"5-fold CV on training set, early stopping",Produced by authors,Table 4
+CP85,CP85-3,First People’s Hospital of Kashi (External Validation set),Clinical,Holdout 70/44,C-index,CoxPH,Statistical/ML/neural,Comparator,0.711,IBS,0.181,Not stated,,Produced by authors,Table 4
+CP85,CP85-3,First People’s Hospital of Kashi (External Validation set),Clinical,Holdout 70/45,C-index,RSF,Statistical/ML/neural,Comparator,0.71,IBS,0.18,Yes,"GridSearchCV, 5-fold CV on training set",Produced by authors,Table 4
+CP85,CP85-3,First People’s Hospital of Kashi (External Validation set),Clinical,Holdout 70/46,C-index,GLMboost,Statistical/ML/neural,Comparator,0.709,IBS,0.182,Yes,"RandomizedSearchCV (50 iter), 5-fold CV",Produced by authors,Table 4
+CP85,CP85-3,First People’s Hospital of Kashi (External Validation set),Clinical,Holdout 70/47,C-index,Boosting trees,Statistical/ML/neural,Comparator,0.718,IBS,0.168,Yes,"GridSearchCV, 5-fold CV on training set",Produced by authors,Table 4
+CP85,CP85-3,First People’s Hospital of Kashi (External Validation set),Clinical,Holdout 70/48,C-index,Decision trees,Statistical/ML/neural,Comparator,0.708,IBS,0.176,Yes,"GridSearchCV, 5-fold CV on training set",Produced by authors,Table 4
+CP85,CP85-3,First People’s Hospital of Kashi (External Validation set),Clinical,Holdout 70/49,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.714,IBS,0.18,Yes,"5-fold CV on training set, early stopping",Produced by authors,Table 4
+CP85,CP85-3,First People’s Hospital of Kashi (External Validation set),Clinical,Holdout 70/50,C-index,N-MTLR,Statistical/ML/neural,Comparator,0.711,IBS,0.172,Yes,"5-fold CV on training set, early stopping",Produced by authors,Table 4
+CP85,CP85-4,SEER Bladder Cancer(Training Set),Clinical,Holdout 70/51,"AUC (time-dependent, integrated)",CoxPH,Statistical/ML/neural,Comparator,0.76,IBS,0.174,Not stated,,Produced by authors,Table 4
+CP85,CP85-4,SEER Bladder Cancer(Training Set),Clinical,Holdout 70/52,"AUC (time-dependent, integrated)",RSF,Statistical/ML/neural,Comparator,0.78,IBS,0.175,Yes,"GridSearchCV, 5-fold CV on training set",Produced by authors,Table 4
+CP85,CP85-4,SEER Bladder Cancer(Training Set),Clinical,Holdout 70/53,"AUC (time-dependent, integrated)",GLMboost,Statistical/ML/neural,Comparator,0.778,IBS,0.178,Yes,"RandomizedSearchCV (50 iter), 5-fold CV",Produced by authors,Table 4
+CP85,CP85-4,SEER Bladder Cancer(Training Set),Clinical,Holdout 70/54,"AUC (time-dependent, integrated)",Boosting trees,Statistical/ML/neural,Comparator,0.792,IBS,0.161,Yes,"GridSearchCV, 5-fold CV on training set",Produced by authors,Table 4
+CP85,CP85-4,SEER Bladder Cancer(Training Set),Clinical,Holdout 70/55,"AUC (time-dependent, integrated)",Decision trees,Statistical/ML/neural,Comparator,0.774,IBS,0.171,Yes,"GridSearchCV, 5-fold CV on training set",Produced by authors,Table 4
+CP85,CP85-4,SEER Bladder Cancer(Training Set),Clinical,Holdout 70/56,"AUC (time-dependent, integrated)",DeepSurv,Statistical/ML/neural,Comparator,0.788,IBS,0.168,Yes,"5-fold CV on training set, early stopping",Produced by authors,Table 4
+CP85,CP85-4,SEER Bladder Cancer(Training Set),Clinical,Holdout 70/57,"AUC (time-dependent, integrated)",N-MTLR,Statistical/ML/neural,Comparator,0.786,IBS,0.169,Yes,"5-fold CV on training set, early stopping",Produced by authors,Table 4
+CP85,CP85-5,SEER Bladder Cancer (Validation Set),Clinical,Holdout 70/58,"AUC (time-dependent, integrated)",CoxPH,Statistical/ML/neural,Comparator,0.77,IBS,0.173,Not stated,,Produced by authors,Table 4
+CP85,CP85-5,SEER Bladder Cancer (Validation Set),Clinical,Holdout 70/59,"AUC (time-dependent, integrated)",RSF,Statistical/ML/neural,Comparator,0.765,IBS,0.176,Yes,"GridSearchCV, 5-fold CV on training set",Produced by authors,Table 4
+CP85,CP85-5,SEER Bladder Cancer (Validation Set),Clinical,Holdout 70/60,"AUC (time-dependent, integrated)",GLMboost,Statistical/ML/neural,Comparator,0.769,IBS,0.178,Yes,"RandomizedSearchCV (50 iter), 5-fold CV",Produced by authors,Table 4
+CP85,CP85-5,SEER Bladder Cancer (Validation Set),Clinical,Holdout 70/61,"AUC (time-dependent, integrated)",Boosting trees,Statistical/ML/neural,Comparator,0.779,IBS,0.169,Yes,"GridSearchCV, 5-fold CV on training set",Produced by authors,Table 4
+CP85,CP85-5,SEER Bladder Cancer (Validation Set),Clinical,Holdout 70/62,"AUC (time-dependent, integrated)",Decision trees,Statistical/ML/neural,Comparator,0.765,IBS,0.176,Yes,"GridSearchCV, 5-fold CV on training set",Produced by authors,Table 4
+CP85,CP85-5,SEER Bladder Cancer (Validation Set),Clinical,Holdout 70/63,"AUC (time-dependent, integrated)",DeepSurv,Statistical/ML/neural,Comparator,0.771,IBS,0.17,Yes,"5-fold CV on training set, early stopping",Produced by authors,Table 4
+CP85,CP85-5,SEER Bladder Cancer (Validation Set),Clinical,Holdout 70/64,"AUC (time-dependent, integrated)",N-MTLR,Statistical/ML/neural,Comparator,0.773,IBS,0.168,Yes,"5-fold CV on training set, early stopping",Produced by authors,Table 4
+CP85,CP85-6,First People’s Hospital of Kashi (External Validation set),Clinical,Holdout 70/65,"AUC (time-dependent, integrated)",CoxPH,Statistical/ML/neural,Comparator,0.766,IBS,0.181,Not stated,,Produced by authors,Table 4
+CP85,CP85-6,First People’s Hospital of Kashi (External Validation set),Clinical,Holdout 70/66,"AUC (time-dependent, integrated)",RSF,Statistical/ML/neural,Comparator,0.765,IBS,0.18,Yes,"GridSearchCV, 5-fold CV on training set",Produced by authors,Table 4
+CP85,CP85-6,First People’s Hospital of Kashi (External Validation set),Clinical,Holdout 70/67,"AUC (time-dependent, integrated)",GLMboost,Statistical/ML/neural,Comparator,0.763,IBS,0.182,Yes,"RandomizedSearchCV (50 iter), 5-fold CV",Produced by authors,Table 4
+CP85,CP85-6,First People’s Hospital of Kashi (External Validation set),Clinical,Holdout 70/68,"AUC (time-dependent, integrated)",Boosting trees,Statistical/ML/neural,Comparator,0.774,IBS,0.168,Yes,"GridSearchCV, 5-fold CV on training set",Produced by authors,Table 4
+CP85,CP85-6,First People’s Hospital of Kashi (External Validation set),Clinical,Holdout 70/69,"AUC (time-dependent, integrated)",Decision trees,Statistical/ML/neural,Comparator,0.767,IBS,0.176,Yes,"GridSearchCV, 5-fold CV on training set",Produced by authors,Table 4
+CP85,CP85-6,First People’s Hospital of Kashi (External Validation set),Clinical,Holdout 70/70,"AUC (time-dependent, integrated)",DeepSurv,Statistical/ML/neural,Comparator,0.767,IBS,0.18,Yes,"5-fold CV on training set, early stopping",Produced by authors,Table 4
+CP85,CP85-6,First People’s Hospital of Kashi (External Validation set),Clinical,Holdout 70/71,"AUC (time-dependent, integrated)",N-MTLR,Statistical/ML/neural,Comparator,0.76,IBS,0.172,Yes,"5-fold CV on training set, early stopping",Produced by authors,Table 4
+CP87,CP87-1,METABRIC,Clinical,Holdout 70/15/15,C-index,CoxPH,Statistical/ML/neural,Comparator,0.741,IBS,0.189,Not stated,,Produced by authors,Table 2
+CP87,CP87-1,METABRIC,Clinical,Holdout 70/15/16,C-index,RSF,Statistical/ML/neural,Comparator,0.803,IBS,0.164,Not stated,,Produced by authors,Table 2
+CP87,CP87-1,METABRIC,Clinical,Holdout 70/15/17,C-index,GBM,Statistical/ML/neural,Comparator,0.817,IBS,0.158,Not stated,,Produced by authors,Table 2
+CP87,CP87-1,METABRIC,Clinical,Holdout 70/15/18,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.846,IBS,0.149,Not stated,,Produced by authors,Table 2
+CP87,CP87-1,METABRIC,Clinical,Holdout 70/15/19,C-index,DeepHit,Statistical/ML/neural,Comparator,0.854,IBS,0.145,Not stated,,Produced by authors,Table 2
+CP87,CP87-1,METABRIC,Clinical,Holdout 70/15/20,C-index,GCN-Survival,Statistical/ML/neural,Comparator,0.873,IBS,0.132,Not stated,,Produced by authors,Table 2
+CP87,CP87-1,METABRIC,Clinical,Holdout 70/15/21,C-index,Proposed Framework,Statistical/ML/neural,Proposed,0.927,IBS,0.081,Yes,"Bayesian hyperparameter optimization, 5-fold CV",Produced by authors,Table 2
+CP87,CP87-2,METABRIC,Clinical,Holdout 70/15/22,AUC (not defined),CoxPH,Statistical/ML/neural,Comparator,0.782,IBS,0.189,Not stated,,Produced by authors,Table 2
+CP87,CP87-2,METABRIC,Clinical,Holdout 70/15/23,AUC (not defined),RSF,Statistical/ML/neural,Comparator,0.836,IBS,0.164,Not stated,,Produced by authors,Table 2
+CP87,CP87-2,METABRIC,Clinical,Holdout 70/15/24,AUC (not defined),GBM,Statistical/ML/neural,Comparator,0.851,IBS,0.158,Not stated,,Produced by authors,Table 2
+CP87,CP87-2,METABRIC,Clinical,Holdout 70/15/25,AUC (not defined),DeepSurv,Statistical/ML/neural,Comparator,0.873,IBS,0.149,Not stated,,Produced by authors,Table 2
+CP87,CP87-2,METABRIC,Clinical,Holdout 70/15/26,AUC (not defined),DeepHit,Statistical/ML/neural,Comparator,0.881,IBS,0.145,Not stated,,Produced by authors,Table 2
+CP87,CP87-2,METABRIC,Clinical,Holdout 70/15/27,AUC (not defined),GCN-Survival,Statistical/ML/neural,Comparator,0.901,IBS,0.132,Not stated,,Produced by authors,Table 2
+CP87,CP87-2,METABRIC,Clinical,Holdout 70/15/28,AUC (not defined),Proposed Framework,Statistical/ML/neural,Proposed,0.944,IBS,0.081,Not stated,"Bayesian hyperparameter optimization, 5-fold CV",Produced by authors,Table 2
+CP89,CP89-1,SEER,Clinical,Holdout 70/30,"AUC (OS, 5-year)",RSF,Statistical/ML/neural,Comparator,0.746,NA,NA,Yes,1000 Bootstrap; tuning hyperparameters not detailed,Produced by authors,Table 4
+CP89,CP89-1,SEER,Clinical,Holdout 70/30,"AUC (OS, 5-year)",SVM,Statistical/ML/neural,Comparator,0.507,NA,NA,Not stated,,Produced by authors,Table 4
+CP89,CP89-1,SEER,Clinical,Holdout 70/30,"AUC (OS, 5-year)",XGB-AFT,Statistical/ML/neural,Comparator,0.738,NA,NA,Not stated,,Produced by authors,Table 4
+CP89,CP89-2,SEER,Clinical,Holdout 70/30,"AUC (OS, 10-year)",RSF,Statistical/ML/neural,Comparator,0.742,NA,NA,Yes,1000 Bootstrap; tuning hyperparameters not detailed,Produced by authors,Table 4
+CP89,CP89-2,SEER,Clinical,Holdout 70/30,"AUC (OS, 10-year)",SVM,Statistical/ML/neural,Comparator,0.507,NA,NA,Not stated,,Produced by authors,Table 4
+CP89,CP89-2,SEER,Clinical,Holdout 70/30,"AUC (OS, 10-year)",XGB-AFT,Statistical/ML/neural,Comparator,0.696,NA,NA,Not stated,,Produced by authors,Table 4
+CP100,CP100-1,TCGA-HNSC,Clinical,Holdout 70/30,C-index,DeepOmicsSurv,Statistical/ML/neural,Proposed,0.8912,NA,NA,Yes,Grid search on 20% validation split,Produced by authors,Table 5
+CP100,CP100-1,TCGA-HNSC,Clinical,Holdout 70/30,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.8006,NA,NA,Not stated,,Produced by authors,Table 5
+CP100,CP100-1,TCGA-HNSC,Clinical,Holdout 70/30,C-index,CNN,Statistical/ML/neural,Comparator,0.5258,NA,NA,Not stated,,Produced by authors,Table 5
+CP100,CP100-1,TCGA-HNSC,Clinical,Holdout 70/30,C-index,RNN,Statistical/ML/neural,Comparator,0.5747,NA,NA,Not stated,,Produced by authors,Table 5
+CP100,CP100-1,TCGA-HNSC,Clinical,Holdout 70/30,C-index,DeepHit,Statistical/ML/neural,Comparator,0.7898,NA,NA,Not stated,,Produced by authors,Table 5
+CP100,CP100-1,TCGA-HNSC,Clinical,Holdout 70/30,C-index,CoxPH,Statistical/ML/neural,Comparator,0.8871,NA,NA,Not stated,,Produced by authors,Table 5
+CP120,CP120-1,National Cancer Institute of Colombia,Clinical,Nested CV,Harrell C-index,Penalized Cox,Statistical/ML/neural,Comparator,0.745,IBS,0.171,Not stated,,Produced by authors,Table 2
+CP120,CP120-1,National Cancer Institute of Colombia,Clinical,Nested CV,Harrell C-index,RSF,Statistical/ML/neural,Comparator,0.76,IBS,0.16,Yes,3 inner folds nested CV,Produced by authors,Table 2
+CP120,CP120-1,National Cancer Institute of Colombia,Clinical,Nested CV,Harrell C-index,DeepSurv,Statistical/ML/neural,Comparator,0.705,IBS,0.192,Yes,3 inner folds nested CV,Produced by authors,Table 2
+CP120,CP120-1,National Cancer Institute of Colombia,Clinical,Nested CV,Harrell C-index,DeepHit,Statistical/ML/neural,Comparator,0.522,IBS,0.314,Yes,3 inner folds nested CV,Produced by authors,Table 2
+CP120,CP120-2,National Cancer Institute of Colombia,Clinical,Nested CV,Uno C-index,Penalized Cox,Statistical/ML/neural,Comparator,0.737,IBS,0.171,Not stated,,Produced by authors,Table 2
+CP120,CP120-2,National Cancer Institute of Colombia,Clinical,Nested CV,Uno C-index,RSF,Statistical/ML/neural,Comparator,0.752,IBS,0.16,Yes,3 inner folds nested CV,Produced by authors,Table 2
+CP120,CP120-2,National Cancer Institute of Colombia,Clinical,Nested CV,Uno C-index,DeepSurv,Statistical/ML/neural,Comparator,0.7,IBS,0.192,Yes,3 inner folds nested CV,Produced by authors,Table 2
+CP120,CP120-2,National Cancer Institute of Colombia,Clinical,Nested CV,Uno C-index,DeepHit,Statistical/ML/neural,Comparator,0.562,IBS,0.314,Yes,3 inner folds nested CV,Produced by authors,Table 2
+CP120,CP120-3,National Cancer Institute of Colombia,Clinical,Nested CV,"AUC (time-dependent, integrated)",Penalized Cox,Statistical/ML/neural,Comparator,0.814,IBS,0.171,Not stated,,Produced by authors,Table 2
+CP120,CP120-3,National Cancer Institute of Colombia,Clinical,Nested CV,"AUC (time-dependent, integrated)",RSF,Statistical/ML/neural,Comparator,0.851,IBS,0.16,Yes,3 inner folds nested CV,Produced by authors,Table 2
+CP120,CP120-3,National Cancer Institute of Colombia,Clinical,Nested CV,"AUC (time-dependent, integrated)",DeepSurv,Statistical/ML/neural,Comparator,0.79,IBS,0.192,Yes,3 inner folds nested CV,Produced by authors,Table 2
+CP120,CP120-3,National Cancer Institute of Colombia,Clinical,Nested CV,"AUC (time-dependent, integrated)",DeepHit,Statistical/ML/neural,Comparator,0.561,IBS,0.314,Yes,3 inner folds nested CV,Produced by authors,Table 2
+CP126,CP126-1,SEER (Trainning),Clinical,External test,C-index,CoxPH,Statistical/ML/neural,Comparator,0.718,NA,NA,Not stated,,Produced by authors,Table 3
+CP126,CP126-1,SEER (Trainning),Clinical,External test,C-index,RSF,Statistical/ML/neural,Comparator,0.785,NA,NA,Yes,"Grid search, 10-fold CV on training cohort",Produced by authors,Table 3
+CP126,CP126-1,SEER (Trainning),Clinical,External test,C-index,XGBoost,Statistical/ML/neural,Comparator,0.757,NA,NA,Yes,"Grid search, 10-fold CV on training cohort",Produced by authors,Table 3
+CP126,CP126-2,Chinese PLA General Hospital (Validation),Clinical,External test,C-index,CoxPH,Statistical/ML/neural,Comparator,0.752,NA,NA,Not stated,,Produced by authors,Table 3
+CP126,CP126-2,Chinese PLA General Hospital (Validation),Clinical,External test,C-index,RSF,Statistical/ML/neural,Comparator,0.801,NA,NA,Yes,"Grid search, 10-fold CV on training cohort",Produced by authors,Table 3
+CP126,CP126-2,Chinese PLA General Hospital (Validation),Clinical,External test,C-index,XGBoost,Statistical/ML/neural,Comparator,0.741,NA,NA,Yes,"Grid search, 10-fold CV on training cohort",Produced by authors,Table 3
+CP126,CP126-3,SEER (Trainning),Clinical,External test,AUC (1-year),CoxPH,Statistical/ML/neural,Comparator,0.745,BS,0.134,Not stated,,Produced by authors,Table 3
+CP126,CP126-3,SEER (Trainning),Clinical,External test,AUC (1-year),RSF,Statistical/ML/neural,Comparator,0.78,BS,0.125,Yes,"Grid search, 10-fold CV on training cohort",Produced by authors,Table 3
+CP126,CP126-3,SEER (Trainning),Clinical,External test,AUC (1-year),XGBoost,Statistical/ML/neural,Comparator,0.766,BS,0.129,Yes,"Grid search, 10-fold CV on training cohort",Produced by authors,Table 3
+CP126,CP126-4,Chinese PLA General Hospital (Validation),Clinical,External test,AUC (1-year),CoxPH,Statistical/ML/neural,Comparator,0.775,BS,0.032,Not stated,,Produced by authors,Table 3
+CP126,CP126-4,Chinese PLA General Hospital (Validation),Clinical,External test,AUC (1-year),RSF,Statistical/ML/neural,Comparator,0.922,BS,0.029,Yes,"Grid search, 10-fold CV on training cohort",Produced by authors,Table 3
+CP126,CP126-4,Chinese PLA General Hospital (Validation),Clinical,External test,AUC (1-year),XGBoost,Statistical/ML/neural,Comparator,0.718,BS,0.031,Yes,"Grid search, 10-fold CV on training cohort",Produced by authors,Table 3
+CP126,CP126-5,SEER (Trainning),Clinical,External test,AUC (3-year),CoxPH,Statistical/ML/neural,Comparator,0.73,BS,0.2,Not stated,,Produced by authors,Table 3
+CP126,CP126-5,SEER (Trainning),Clinical,External test,AUC (3-year),RSF,Statistical/ML/neural,Comparator,0.815,BS,0.174,Yes,"Grid search, 10-fold CV on training cohort",Produced by authors,Table 3
+CP126,CP126-5,SEER (Trainning),Clinical,External test,AUC (3-year),XGBoost,Statistical/ML/neural,Comparator,0.775,BS,0.189,Yes,"Grid search, 10-fold CV on training cohort",Produced by authors,Table 3
+CP126,CP126-6,Chinese PLA General Hospital (Validation),Clinical,External test,AUC (3-year),CoxPH,Statistical/ML/neural,Comparator,0.788,BS,0.115,Not stated,,Produced by authors,Table 3
+CP126,CP126-6,Chinese PLA General Hospital (Validation),Clinical,External test,AUC (3-year),RSF,Statistical/ML/neural,Comparator,0.799,BS,0.116,Yes,"Grid search, 10-fold CV on training cohort",Produced by authors,Table 3
+CP126,CP126-6,Chinese PLA General Hospital (Validation),Clinical,External test,AUC (3-year),XGBoost,Statistical/ML/neural,Comparator,0.76,BS,0.112,Yes,"Grid search, 10-fold CV on training cohort",Produced by authors,Table 3
+CP126,CP126-7,SEER (Trainning),Clinical,External test,AUC (5-year),CoxPH,Statistical/ML/neural,Comparator,0.746,BS,0.205,Not stated,,Produced by authors,Table 3
+CP126,CP126-7,SEER (Trainning),Clinical,External test,AUC (5-year),RSF,Statistical/ML/neural,Comparator,0.845,BS,0.179,Yes,"Grid search, 10-fold CV on training cohort",Produced by authors,Table 3
+CP126,CP126-7,SEER (Trainning),Clinical,External test,AUC (5-year),XGBoost,Statistical/ML/neural,Comparator,0.787,BS,0.194,Yes,"Grid search, 10-fold CV on training cohort",Produced by authors,Table 3
+CP126,CP126-8,Chinese PLA General Hospital (Validation),Clinical,External test,AUC (5-year),CoxPH,Statistical/ML/neural,Comparator,0.812,BS,0.138,Not stated,,Produced by authors,Table 3
+CP126,CP126-8,Chinese PLA General Hospital (Validation),Clinical,External test,AUC (5-year),RSF,Statistical/ML/neural,Comparator,0.829,BS,0.134,Yes,"Grid search, 10-fold CV on training cohort",Produced by authors,Table 3
+CP126,CP126-8,Chinese PLA General Hospital (Validation),Clinical,External test,AUC (5-year),XGBoost,Statistical/ML/neural,Comparator,0.814,BS,0.139,Yes,"Grid search, 10-fold CV on training cohort",Produced by authors,Table 3
+CP148,CP148-1,Shanghai Outdo Biotech Biobank,Clinical (TNM Variables),Internal,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.6957,IBS,0.1763,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-1,Shanghai Outdo Biotech Biobank,Clinical (TNM Variables),Internal,C-index,CoxCC,Statistical/ML/neural,Comparator,0.6664,IBS,0.1857,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-1,Shanghai Outdo Biotech Biobank,Clinical (TNM Variables),Internal,C-index,CoxTime,Statistical/ML/neural,Comparator,0.6686,IBS,0.3392,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-1,Shanghai Outdo Biotech Biobank,Clinical (TNM Variables),Internal,C-index,LogisticHazard,Statistical/ML/neural,Comparator,0.6729,IBS,0.3764,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-1,Shanghai Outdo Biotech Biobank,Clinical (TNM Variables),Internal,C-index,PCHazard,Statistical/ML/neural,Comparator,0.6287,IBS,0.1874,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-1,Shanghai Outdo Biotech Biobank,Clinical (TNM Variables),Internal,C-index,N-MTLR,Statistical/ML/neural,Comparator,0.4975,IBS,0.3835,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-1,Shanghai Outdo Biotech Biobank,Clinical (TNM Variables),Internal,C-index,DeepHit,Statistical/ML/neural,Comparator,0.4756,IBS,0.3797,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-1,Shanghai Outdo Biotech Biobank,Clinical (TNM Variables),Internal,C-index,PMF,Statistical/ML/neural,Comparator,0.5164,IBS,0.3834,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-1,Shanghai Outdo Biotech Biobank,Clinical (TNM Variables),Internal,C-index,CoxPH,Statistical/ML/neural,Comparator,0.6687,NA,NA,Not stated,,Produced by authors,Table 2
+CP148,CP148-2,Shanghai Outdo Biotech Biobank,Clinical (TNM Variables),External,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.6593,IBS,0.1734,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-2,Shanghai Outdo Biotech Biobank,Clinical (TNM Variables),External,C-index,CoxCC,Statistical/ML/neural,Comparator,0.6755,IBS,0.1768,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-2,Shanghai Outdo Biotech Biobank,Clinical (TNM Variables),External,C-index,CoxTime,Statistical/ML/neural,Comparator,0.6683,IBS,0.2373,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-2,Shanghai Outdo Biotech Biobank,Clinical (TNM Variables),External,C-index,LogisticHazard,Statistical/ML/neural,Comparator,0.6739,IBS,0.178,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-2,Shanghai Outdo Biotech Biobank,Clinical (TNM Variables),External,C-index,PCHazard,Statistical/ML/neural,Comparator,0.6016,IBS,0.1754,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-2,Shanghai Outdo Biotech Biobank,Clinical (TNM Variables),External,C-index,N-MTLR,Statistical/ML/neural,Comparator,0.6012,IBS,0.1832,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-2,Shanghai Outdo Biotech Biobank,Clinical (TNM Variables),External,C-index,DeepHit,Statistical/ML/neural,Comparator,0.6778,IBS,0.1859,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-2,Shanghai Outdo Biotech Biobank,Clinical (TNM Variables),External,C-index,PMF,Statistical/ML/neural,Comparator,0.6606,IBS,0.1752,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-2,Shanghai Outdo Biotech Biobank,Clinical (TNM Variables),External,C-index,CoxPH,Statistical/ML/neural,Comparator,0.6707,NA,NA,Not stated,,Produced by authors,Table 2
+CP148,CP148-3,Shanghai Outdo Biotech Biobank,Clinical (LASSO Variables),Internal,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.8224,IBS,0.1174,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-3,Shanghai Outdo Biotech Biobank,Clinical (LASSO Variables),Internal,C-index,CoxCC,Statistical/ML/neural,Comparator,0.708,IBS,0.1749,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-3,Shanghai Outdo Biotech Biobank,Clinical (LASSO Variables),Internal,C-index,CoxTime,Statistical/ML/neural,Comparator,0.7313,IBS,0.3375,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-3,Shanghai Outdo Biotech Biobank,Clinical (LASSO Variables),Internal,C-index,LogisticHazard,Statistical/ML/neural,Comparator,0.7209,IBS,0.3695,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-3,Shanghai Outdo Biotech Biobank,Clinical (LASSO Variables),Internal,C-index,PCHazard,Statistical/ML/neural,Comparator,0.666,IBS,0.1611,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-3,Shanghai Outdo Biotech Biobank,Clinical (LASSO Variables),Internal,C-index,N-MTLR,Statistical/ML/neural,Comparator,0.5164,IBS,0.3819,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-3,Shanghai Outdo Biotech Biobank,Clinical (LASSO Variables),Internal,C-index,DeepHit,Statistical/ML/neural,Comparator,0.6311,IBS,0.3628,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-3,Shanghai Outdo Biotech Biobank,Clinical (LASSO Variables),Internal,C-index,PMF,Statistical/ML/neural,Comparator,0.5425,IBS,0.3834,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-3,Shanghai Outdo Biotech Biobank,Clinical (LASSO Variables),Internal,C-index,CoxPH,Statistical/ML/neural,Comparator,0.7347,NA,NA,Not stated,,Produced by authors,Table 2
+CP148,CP148-4,Shanghai Outdo Biotech Biobank,Clinical (LASSO Variables),External,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.7491,IBS,0.1554,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-4,Shanghai Outdo Biotech Biobank,Clinical (LASSO Variables),External,C-index,CoxCC,Statistical/ML/neural,Comparator,0.6814,IBS,0.1738,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-4,Shanghai Outdo Biotech Biobank,Clinical (LASSO Variables),External,C-index,CoxTime,Statistical/ML/neural,Comparator,0.6952,IBS,0.2655,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-4,Shanghai Outdo Biotech Biobank,Clinical (LASSO Variables),External,C-index,LogisticHazard,Statistical/ML/neural,Comparator,0.6803,IBS,0.1675,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-4,Shanghai Outdo Biotech Biobank,Clinical (LASSO Variables),External,C-index,PCHazard,Statistical/ML/neural,Comparator,0.5913,IBS,0.168,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-4,Shanghai Outdo Biotech Biobank,Clinical (LASSO Variables),External,C-index,N-MTLR,Statistical/ML/neural,Comparator,0.6947,IBS,0.1599,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-4,Shanghai Outdo Biotech Biobank,Clinical (LASSO Variables),External,C-index,DeepHit,Statistical/ML/neural,Comparator,0.685,IBS,0.1803,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-4,Shanghai Outdo Biotech Biobank,Clinical (LASSO Variables),External,C-index,PMF,Statistical/ML/neural,Comparator,0.6803,IBS,0.1653,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-4,Shanghai Outdo Biotech Biobank,Clinical (LASSO Variables),External,C-index,CoxPH,Statistical/ML/neural,Comparator,0.6637,NA,NA,Not stated,,Produced by authors,Table 2
+CP148,CP148-5,Shanghai Outdo Biotech Biobank,Clinical (All Variables),Internal,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.83,IBS,0.1118,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-5,Shanghai Outdo Biotech Biobank,Clinical (All Variables),Internal,C-index,CoxCC,Statistical/ML/neural,Comparator,0.7537,IBS,0.1566,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-5,Shanghai Outdo Biotech Biobank,Clinical (All Variables),Internal,C-index,CoxTime,Statistical/ML/neural,Comparator,0.7412,IBS,0.3379,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-5,Shanghai Outdo Biotech Biobank,Clinical (All Variables),Internal,C-index,LogisticHazard,Statistical/ML/neural,Comparator,0.7301,IBS,0.3675,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-5,Shanghai Outdo Biotech Biobank,Clinical (All Variables),Internal,C-index,PCHazard,Statistical/ML/neural,Comparator,0.6662,IBS,0.1685,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-5,Shanghai Outdo Biotech Biobank,Clinical (All Variables),Internal,C-index,N-MTLR,Statistical/ML/neural,Comparator,0.5179,IBS,0.3695,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-5,Shanghai Outdo Biotech Biobank,Clinical (All Variables),Internal,C-index,DeepHit,Statistical/ML/neural,Comparator,0.6851,IBS,0.3701,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-5,Shanghai Outdo Biotech Biobank,Clinical (All Variables),Internal,C-index,PMF,Statistical/ML/neural,Comparator,0.6219,IBS,0.3776,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-5,Shanghai Outdo Biotech Biobank,Clinical (All Variables),Internal,C-index,CoxPH,Statistical/ML/neural,Comparator,0.7343,NA,NA,Not stated,,Produced by authors,Table 2
+CP148,CP148-6,Shanghai Outdo Biotech Biobank,Clinical (All Variables),External,C-index,DeepSurv,Statistical/ML/neural,Comparator,0.7681,IBS,0.1517,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-6,Shanghai Outdo Biotech Biobank,Clinical (All Variables),External,C-index,CoxCC,Statistical/ML/neural,Comparator,0.6947,IBS,0.1629,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-6,Shanghai Outdo Biotech Biobank,Clinical (All Variables),External,C-index,CoxTime,Statistical/ML/neural,Comparator,0.7147,IBS,0.2667,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-6,Shanghai Outdo Biotech Biobank,Clinical (All Variables),External,C-index,LogisticHazard,Statistical/ML/neural,Comparator,0.6993,IBS,0.1656,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-6,Shanghai Outdo Biotech Biobank,Clinical (All Variables),External,C-index,PCHazard,Statistical/ML/neural,Comparator,0.6529,IBS,0.1615,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-6,Shanghai Outdo Biotech Biobank,Clinical (All Variables),External,C-index,N-MTLR,Statistical/ML/neural,Comparator,0.7299,IBS,0.1712,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-6,Shanghai Outdo Biotech Biobank,Clinical (All Variables),External,C-index,DeepHit,Statistical/ML/neural,Comparator,0.7281,IBS,0.1866,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-6,Shanghai Outdo Biotech Biobank,Clinical (All Variables),External,C-index,PMF,Statistical/ML/neural,Comparator,0.6803,IBS,0.1753,Yes,"Early stopping callback function, dropout layers",Produced by authors,Table 2
+CP148,CP148-6,Shanghai Outdo Biotech Biobank,Clinical (All Variables),External,C-index,CoxPH,Statistical/ML/neural,Comparator,0.6643,NA,NA,Not stated,,Produced by authors,Table 2
