@@ -38,4 +38,4 @@ Changes to screening decisions are recorded through the repository history to pr
 |---|---|
 | `screening.csv` | One row per record screened (159 records): source, duplicate link, bibliographic details, title and abstract decisions of reviewer 1 and reviewer 2, the agreed title and abstract decision, the full-text decision, and the exclusion criterion and reason |
 
-Exclusion criteria are coded `Ex1` to `Ex7`, corresponding to E1 to E7 in Section 5.2 of the protocol. Counts for the study selection flow are in `supplementary/prisma_flow.md`.
+Exclusion criteria are coded E1 to E7 as defined in Section 5.2 of the protocol. Counts for the study selection flow are in `supplementary/prisma_flow.md`.
