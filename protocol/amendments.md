@@ -78,10 +78,10 @@ This log is kept under Section 19 of the protocol. Each entry states what change
 
 ## A8. Zenodo deposit instead of registry registration
 
-- **Date:** September 2026 (first repository release dated 21 September 2026).
+- **Date:** October 2026 (Zenodo DOI added to the repository on 19 October 2026).
 - **Section:** 20.
 - **Planned:** Register the protocol on OSF Registries if that remained the selected route.
-- **Done:** The protocol and research materials were deposited on Zenodo (https://doi.org/10.5281/zenodo.23470253).
+- **Done:** The protocol and research materials were deposited on Zenodo (https://doi.org/10.5281/zenodo.25447266).
 - **Effect:** The deposit is a public, timestamped record but not a registration in a systematic review registry. The review is described as having a publicly deposited protocol, not as prospectively registered.
 
 ## A9. Handling of AUC variants in the comparative analysis

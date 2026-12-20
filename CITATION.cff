@@ -16,7 +16,7 @@ authors:
 
 repository-code: "https://github.com/tay805/cancer-survival-prediction-literature-review"
 
-doi: "10.5281/zenodo.23470253"
+doi: "10.5281/zenodo.25447266"
 
 abstract: >
   This repository contains the research materials associated with a
@@ -37,6 +37,6 @@ keywords:
 
 license: CC-BY-4.0
 
-version: "1.0.0"
+version: "1.2.0"
 
-date-released: "2026-09-21"
+date-released: "2026-12-20"
