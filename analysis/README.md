@@ -32,3 +32,9 @@ Generated tables and figures are traceable to the corresponding datasets and ana
 ## Software Environment
 
 The programming languages, libraries, software packages, and relevant versions used for computational analysis are documented as part of the project.
+
+## Scripts
+
+| File | Purpose |
+|---|---|
+| `code_extraction.py` | Derives `data/extraction/extraction_coded.csv` from `data/extraction/extraction_form.csv` by fixed keyword rules. Usage: `python analysis/code_extraction.py data/extraction/extraction_form.csv data/extraction/extraction_coded.csv` |
