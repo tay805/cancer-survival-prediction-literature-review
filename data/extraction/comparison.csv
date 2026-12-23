@@ -69,42 +69,6 @@ CP21,CP21-1,SEER NPC cohort (Training Set),Clinical,Holdout 70/30,C-index,CoxPH,
 CP21,CP21-1,SEER NPC cohort,Clinical,Holdout 70/30,C-index,RSF,Statistical/ML/neural,Comparator,0.729,NA,NA,Not stated,,Produced by authors,Abstract
 CP21,CP21-1,SEER NPC cohort,Clinical,Holdout 70/30,C-index,SurvivalSVM,Statistical/ML/neural,Comparator,0.785,NA,NA,Not stated,,Produced by authors,Abstract
 CP21,CP21-2,SEER NPC cohort (Test Set),Clinical,Holdout 70/30,C-index,CoxPH,Statistical/ML/neural,Comparator,0.721,NA,NA,Not stated,,Produced by authors,Abstract
-CP22,CP22-1,Soochow Pancreatic Cohort (Training set),Radiomics (CT),Holdout 70/30,AUC (1-year),RSF,Statistical/ML/neural,Comparator,0.831,NA,NA,Yes,"tune.nodesize() on OOB error; ntree=345, nsplit=11",Produced by authors,Table 2
-CP22,CP22-2,Soochow Pancreatic Cohort (Training set),3D CT ROI,Holdout 70/30,AUC (1-year),3D-DenseNet Model,Statistical/ML/neural,Comparator,0.821,NA,NA,Yes,"Monitored test accuracy across 100 epochs, Adam lr=1e-4",Produced by authors,Table 2
-CP22,CP22-3,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (1-year),Logistic Regression,Statistical/ML/neural,Comparator,0.916,NA,NA,Yes,Decision-level integration of tuned models,Produced by authors,Table 2
-CP22,CP22-3,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (1-year),Random Forest,Statistical/ML/neural,Comparator,0.965,NA,NA,Not stated,,Produced by authors,Table 2
-CP22,CP22-3,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (1-year),SVM,Statistical/ML/neural,Comparator,0.922,NA,NA,Not stated,,Produced by authors,Table 2
-CP22,CP22-3,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (1-year),Decision Tree,Statistical/ML/neural,Comparator,0.901,NA,NA,Not stated,,Produced by authors,Table 2
-CP22,CP22-4,Soochow Pancreatic Cohort (Training set),Radiomics (CT),Holdout 70/30,AUC (2-year),RSF,Statistical/ML/neural,Comparator,0.855,NA,NA,Yes,"tune.nodesize() on OOB error; ntree=345, nsplit=11",Produced by authors,Table 2
-CP22,CP22-5,Soochow Pancreatic Cohort (Training set),3D CT ROI,Holdout 70/30,AUC (2-year),3D-DenseNet Model,Statistical/ML/neural,Comparator,0.837,NA,NA,Yes,"Monitored test accuracy across 100 epochs, Adam lr=1e-4",Produced by authors,Table 2
-CP22,CP22-6,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (2-year),Logistic Regression,Statistical/ML/neural,Comparator,0.941,NA,NA,Yes,Decision-level integration of tuned models,Produced by authors,Table 2
-CP22,CP22-6,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (2-year),Random Forest,Statistical/ML/neural,Comparator,0.973,NA,NA,Not stated,,Produced by authors,Table 2
-CP22,CP22-6,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (2-year),SVM,Statistical/ML/neural,Comparator,0.949,NA,NA,Not stated,,Produced by authors,Table 2
-CP22,CP22-6,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (2-year),Decision Tree,Statistical/ML/neural,Comparator,0.888,NA,NA,Not stated,,Produced by authors,Table 2
-CP22,CP22-7,Soochow Pancreatic Cohort (Training set),Radiomics (CT),Holdout 70/30,AUC (3-year),RSF,Statistical/ML/neural,Comparator,0.862,NA,NA,Yes,"tune.nodesize() on OOB error; ntree=345, nsplit=11",Produced by authors,Table 2
-CP22,CP22-8,Soochow Pancreatic Cohort (Training set),3D CT ROI,Holdout 70/30,AUC (3-year),3D-DenseNet Model,Statistical/ML/neural,Comparator,0.789,NA,NA,Yes,"Monitored test accuracy across 100 epochs, Adam lr=1e-4",Produced by authors,Table 2
-CP22,CP22-9,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (3-year),Logistic Regression,Statistical/ML/neural,Comparator,0.941,NA,NA,Yes,Decision-level integration of tuned models,Produced by authors,Table 2
-CP22,CP22-9,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (3-year),Random Forest,Statistical/ML/neural,Comparator,0.979,NA,NA,Not stated,,Produced by authors,Table 2
-CP22,CP22-9,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (3-year),SVM,Statistical/ML/neural,Comparator,0.953,NA,NA,Not stated,,Produced by authors,Table 2
-CP22,CP22-9,Soochow Pancreatic Cohort (Training set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (3-year),Decision Tree,Statistical/ML/neural,Comparator,0.92,NA,NA,Not stated,,Produced by authors,Table 2
-CP22,CP22-10,Soochow Pancreatic Cohort (Test set),Radiomics (CT),Holdout 70/30,AUC (1-year),RSF,Statistical/ML/neural,Comparator,0.782,NA,NA,Yes,"tune.nodesize() on OOB error; ntree=345, nsplit=11",Produced by authors,Table 2
-CP22,CP22-11,Soochow Pancreatic Cohort (Test set),3D CT ROI,Holdout 70/30,AUC (1-year),3D-DenseNet Model,Statistical/ML/neural,Comparator,0.808,NA,NA,Yes,"Monitored test accuracy across 100 epochs, Adam lr=1e-4",Produced by authors,Table 2
-CP22,CP22-12,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (1-year),Logistic Regression,Statistical/ML/neural,Comparator,0.874,NA,NA,Yes,Decision-level integration of tuned models,Produced by authors,Table 2
-CP22,CP22-12,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (1-year),Random Forest,Statistical/ML/neural,Comparator,0.843,NA,NA,Not stated,,Produced by authors,Table 2
-CP22,CP22-12,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (1-year),SVM,Statistical/ML/neural,Comparator,0.852,NA,NA,Not stated,,Produced by authors,Table 2
-CP22,CP22-12,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (1-year),Decision Tree,Statistical/ML/neural,Comparator,0.763,NA,NA,Not stated,,Produced by authors,Table 2
-CP22,CP22-13,Soochow Pancreatic Cohort (Test set),Radiomics (CT),Holdout 70/30,AUC (2-year),RSF,Statistical/ML/neural,Comparator,0.854,NA,NA,Yes,"tune.nodesize() on OOB error; ntree=345, nsplit=11",Produced by authors,Table 2
-CP22,CP22-14,Soochow Pancreatic Cohort (Test set),3D CT ROI,Holdout 70/30,AUC (2-year),3D-DenseNet Model,Statistical/ML/neural,Comparator,0.785,NA,NA,Yes,"Monitored test accuracy across 100 epochs, Adam lr=1e-4",Produced by authors,Table 2
-CP22,CP22-15,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (2-year),Logistic Regression,Statistical/ML/neural,Comparator,0.919,NA,NA,Yes,Decision-level integration of tuned models,Produced by authors,Table 2
-CP22,CP22-15,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (2-year),Random Forest,Statistical/ML/neural,Comparator,0.925,NA,NA,Not stated,,Produced by authors,Table 2
-CP22,CP22-15,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (2-year),SVM,Statistical/ML/neural,Comparator,0.927,NA,NA,Not stated,,Produced by authors,Table 2
-CP22,CP22-15,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (2-year),Decision Tree,Statistical/ML/neural,Comparator,0.791,NA,NA,Not stated,,Produced by authors,Table 2
-CP22,CP22-16,Soochow Pancreatic Cohort (Test set),Radiomics (CT),Holdout 70/30,AUC (3-year),RSF,Statistical/ML/neural,Comparator,0.909,NA,NA,Yes,"tune.nodesize() on OOB error; ntree=345, nsplit=11",Produced by authors,Table 2
-CP22,CP22-17,Soochow Pancreatic Cohort (Test set),3D CT ROI,Holdout 70/30,AUC (3-year),3D-DenseNet Model,Statistical/ML/neural,Comparator,0.749,NA,NA,Yes,"Monitored test accuracy across 100 epochs, Adam lr=1e-4",Produced by authors,Table 2
-CP22,CP22-18,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (3-year),Logistic Regression,Statistical/ML/neural,Comparator,0.944,NA,NA,Yes,Decision-level integration of tuned models,Produced by authors,Table 2
-CP22,CP22-18,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (3-year),Random Forest,Statistical/ML/neural,Comparator,0.938,NA,NA,Not stated,,Produced by authors,Table 2
-CP22,CP22-18,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (3-year),SVM,Statistical/ML/neural,Comparator,0.932,NA,NA,Not stated,,Produced by authors,Table 2
-CP22,CP22-18,Soochow Pancreatic Cohort (Test set),Combined (Clinical+Rad+3D DL),Holdout 70/30,AUC (3-year),Decision Tree,Statistical/ML/neural,Comparator,0.912,NA,NA,Not stated,,Produced by authors,Table 2
 CP23,CP23-1,SEER Stage-III NSCLC,Clinical,5-fold CV,C-index,Deep Learning,Statistical/ML/neural,Comparator,0.834,NA,NA,Yes,"Random search over layers, nodes; dropout [0.2-0.5], lr [1e-5, 0.1]]",Produced by authors,Table 2
 CP23,CP23-1,SEER Stage-III NSCLC,Clinical,5-fold CV,C-index,RSF,Statistical/ML/neural,Comparator,0.678,NA,NA,Yes,"Random search: trees, min split, min leaf",Produced by authors,Table 2
 CP23,CP23-1,SEER Stage-III NSCLC,Clinical,5-fold CV,C-index,CoxPH,Statistical/ML/neural,Comparator,0.64,NA,NA,Yes,"Random search: penalizer in [0.001, 1], lr in [0.001, 1]",Produced by authors,Table 2
@@ -425,24 +389,6 @@ CP56,CP56-2,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,"AUC (time-d
 CP56,CP56-2,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,"AUC (time-dependent, integrated)",RSF,Statistical/ML/neural,Comparator,0.81,NA,NA,Not stated,,Produced by authors,Table 2
 CP56,CP56-2,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,"AUC (time-dependent, integrated)",Lasso-Cox,Statistical/ML/neural,Comparator,0.799,NA,NA,Not stated,,Produced by authors,Table 2
 CP56,CP56-2,TCGA-LGG,WSI + transcriptomics + CNA,Repeated 5-fold CV,"AUC (time-dependent, integrated)",En-Cox,Statistical/ML/neural,Comparator,0.795,NA,NA,Not stated,,Produced by authors,Table 2
-CP57,CP57-1,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (1-year),CoxPH,Statistical/ML/neural,Comparator,0.6081,NA,NA,Not stated,,Produced by authors,Table 2
-CP57,CP57-1,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (1-year),RSF,Statistical/ML/neural,Comparator,0.7257,NA,NA,Not stated,,Produced by authors,Table 2
-CP57,CP57-1,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (1-year),XGBoost,Statistical/ML/neural,Comparator,0.7329,NA,NA,Not stated,,Produced by authors,Table 2
-CP57,CP57-1,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (1-year),DeepHit,Statistical/ML/neural,Comparator,0.7642,NA,NA,Not stated,,Produced by authors,Table 2
-CP57,CP57-1,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (1-year),SSMTL,Statistical/ML/neural,Comparator,0.7439,NA,NA,Not stated,,Produced by authors,Table 2
-CP57,CP57-1,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (1-year),DS-SURV,Statistical/ML/neural,Proposed,0.7821,NA,NA,Not stated,,Produced by authors,Table 2
-CP57,CP57-2,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (3-year),CoxPH,Statistical/ML/neural,Comparator,0.5912,NA,NA,Not stated,,Produced by authors,Table 2
-CP57,CP57-2,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (3-year),RSF,Statistical/ML/neural,Comparator,0.721,NA,NA,Not stated,,Produced by authors,Table 2
-CP57,CP57-2,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (3-year),XGBoost,Statistical/ML/neural,Comparator,0.7218,NA,NA,Not stated,,Produced by authors,Table 2
-CP57,CP57-2,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (3-year),DeepHit,Statistical/ML/neural,Comparator,0.6712,NA,NA,Not stated,,Produced by authors,Table 2
-CP57,CP57-2,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (3-year),SSMTL,Statistical/ML/neural,Comparator,0.7549,NA,NA,Not stated,,Produced by authors,Table 2
-CP57,CP57-2,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (3-year),DS-SURV,Statistical/ML/neural,Proposed,0.7622,NA,NA,Not stated,,Produced by authors,Table 2
-CP57,CP57-3,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (5-year),CoxPH,Statistical/ML/neural,Comparator,0.5889,NA,NA,Not stated,,Produced by authors,Table 2
-CP57,CP57-3,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (5-year),RSF,Statistical/ML/neural,Comparator,0.7059,NA,NA,Not stated,,Produced by authors,Table 2
-CP57,CP57-3,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (5-year),XGBoost,Statistical/ML/neural,Comparator,0.7383,NA,NA,Not stated,,Produced by authors,Table 2
-CP57,CP57-3,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (5-year),DeepHit,Statistical/ML/neural,Comparator,0.6078,NA,NA,Not stated,,Produced by authors,Table 2
-CP57,CP57-3,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (5-year),SSMTL,Statistical/ML/neural,Comparator,0.7058,NA,NA,Not stated,,Produced by authors,Table 2
-CP57,CP57-3,SEER gastric cancer,Clinical,Repeated 5-fold CV,AUC (5-year),DS-SURV,Statistical/ML/neural,Proposed,0.7512,NA,NA,Not stated,,Produced by authors,Table 2
 CP62,CP62-1,KIRC,WSI,5-fold CV,C-index,DeepConvSurv,WSI/multimodal,Comparator,0.623,NA,NA,Not stated,,Produced by authors,Table 2
 CP62,CP62-1,KIRC,WSI,5-fold CV,C-index,WSISA,WSI/multimodal,Comparator,0.654,NA,NA,Not stated,,Produced by authors,Table 2
 CP62,CP62-1,KIRC,WSI,5-fold CV,C-index,DeepGraphSurv,WSI/multimodal,Comparator,0.607,NA,NA,Not stated,,Produced by authors,Table 2

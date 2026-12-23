@@ -4,8 +4,8 @@
 
 | Protocol item | Details |
 |---|---|
-| **Protocol version** | 1.2 |
-| **Protocol date** | 20 December 2026 |
+| **Protocol version** | 1.3 |
+| **Protocol date** | 23 December 2026 |
 | **Review type** | Systematic literature review (SLR), including a comparative analysis of baseline survival models (Component A) and a separately reported re-analysis of a published comparative dataset (Component B) |
 | **Publication window** | January 2023–September 2026, inclusive |
 | **Registration** | Zenodo: https://doi.org/10.5281/zenodo.25447266 |
@@ -269,7 +269,7 @@ Each included study is coded in the extraction form (column *Eligible for compar
 
 | Code | Reason the study is not eligible for the comparative analysis | Condition not met |
 |---|---|---|
-| **R1** | Fewer than two comparator models are evaluated. | 1 |
+| **R1** | Fewer than two comparator survival models are evaluated. | 1 |
 | **R2** | The models are evaluated on different data or different splits. | 2, 3 |
 | **R3** | No metric is shared by the models being compared. | 4 |
 | **R4** | Numeric values are available only in figures, or are not reported. | 4 |
@@ -350,15 +350,15 @@ The protocol and the accompanying research materials are deposited on Zenodo: ht
 
 ## 21. Review status
 
-Status at protocol version 1.2 (20 December 2026):
+Status at protocol version 1.3 (23 December 2026):
 
 | Stage | Status | Record |
 |---|---|---|
 | Database searching | Completed 26-30 September 2026; six sources; 13,476 records returned | `search/search_log.csv`, `search/search_strategy.md` |
-| Record selection and screening | Completed; 159 records screened, 106 reports assessed in full text, 64 studies included | `data/screening/screening.csv`, `supplementary/prisma_flow.md` |
-| Data extraction | Completed for 64 included studies | `data/extraction/extraction_form.csv` |
-| Comparative analysis data (Component A) | Completed; 27 studies, 156 comparison instances, 793 model results | `data/extraction/comparison.csv` |
-| Quality appraisal | Completed for the 27 comparative-analysis studies by one assessor | `data/extraction/quality_appraisal.csv` |
+| Record selection and screening | Completed; 159 records screened, 106 reports assessed in full text, 62 studies included | `data/screening/screening.csv`, `supplementary/prisma_flow.md` |
+| Data extraction | Completed for 62 included studies | `data/extraction/extraction_form.csv` |
+| Comparative analysis data (Component A) | Completed; 25 studies, 135 comparison instances, 739 model results | `data/extraction/comparison.csv` |
+| Quality appraisal | Completed for the 25 comparative-analysis studies by one assessor | `data/extraction/quality_appraisal.csv` |
 | Component B role labelling | Completed; 38 studies, 66 instances, 215 model results | `data/extraction/component_b.csv` |
 | Synthesis and manuscript | In progress | |
 

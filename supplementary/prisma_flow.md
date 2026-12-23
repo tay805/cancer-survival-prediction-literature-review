@@ -35,7 +35,7 @@ Duplicates were identified during title and abstract screening rather than befor
 | Reports sought for retrieval | 106 |
 | Reports not retrieved | 0 |
 | Reports assessed for eligibility (full text) | 106 |
-| Reports excluded at full-text assessment | 42 |
+| Reports excluded at full-text assessment | 44 |
 
 Records excluded at title and abstract screening, by criterion:
 
@@ -52,11 +52,13 @@ Reports excluded at full-text assessment, by criterion:
 
 | ID | Criterion | Reports |
 |---|---|---:|
-| E5 | Survival classification or ordinary regression only | 42 |
+| E5 | Survival classification or ordinary regression only | 44 |
 
 ## Included
 
 | | Studies |
 |---|---:|
-| Studies included in the review | 64 |
-| Studies eligible for the comparative analysis (Component A) | 27 |
+| Studies included in the review | 62 |
+| Studies eligible for the comparative analysis (Component A) | 25 |
+
+Two studies first recorded as included were excluded under criterion E5 on re-check during data coding (`protocol/amendments.md`, entry A12), and are counted here among the reports excluded at full-text assessment.

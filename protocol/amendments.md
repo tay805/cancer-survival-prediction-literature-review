@@ -1,6 +1,6 @@
 # Protocol Amendments, Clarifications, and Deviations
 
-This log is kept under Section 19 of the protocol. Each entry states what changed or differed from the protocol, when, and whether the decision was made before or after the relevant results were known. Entries A2 to A7 describe what was done during the review and were written into this log on 20 December 2026.
+This log is kept under Section 19 of the protocol. Each entry states what changed or differed from the protocol, when, and whether the decision was made before or after the relevant results were known. Entries A2 to A7 describe what was done during the review and were written into this log on 20 December 2026. Entries A12 and A13 were added on 23 December 2026.
 
 | Entry | Protocol section | Type | Summary |
 |---|---|---|---|
@@ -15,6 +15,8 @@ This log is kept under Section 19 of the protocol. Each entry states what change
 | A9 | 15 | Amendment | Rule for handling AUC variants in the comparative analysis |
 | A10 | 15 | Amendment | Component B added to the protocol |
 | A11 | 15.2 | Clarification | Reason codes R1 to R4 defined |
+| A12 | 5.2, 11 | Correction | Two included studies excluded under E5 on re-check |
+| A13 | 15.2 | Correction | One study moved out of the comparative analysis |
 
 ## A1. Operational rule for exclusion criterion E5
 
@@ -22,7 +24,7 @@ This log is kept under Section 19 of the protocol. Each entry states what change
 - **Section:** 4.2 and the E5 row of the table in 5.2.
 - **Previous text:** Section 4.2 gave a general interpretation of the criterion and asked the review team to confirm the rule before screening began.
 - **Revised text:** Section 4.2 now states the operational rule: a study is excluded when survival is reduced to a binary or categorical status or risk group and evaluated with classification measures, without modelling survival time or censoring. A study that fits a time-to-event model accounting for censoring is not excluded when it also reports fixed-horizon discrimination.
-- **Reason:** E5 accounts for 82 of the 95 exclusions made during screening (40 of 53 at title and abstract screening and all 42 at full-text assessment), so the rule needs to be stated precisely enough to be applied by others.
+- **Reason:** E5 accounts for 84 of the 97 exclusions made during screening (40 of 53 at title and abstract screening and all 44 at full-text assessment; these counts include the correction in entry A12), so the rule needs to be stated precisely enough to be applied by others.
 - **Timing:** The review team agreed the rule before screening began. Only the wording of the protocol was changed after screening; the rule applied to the records was not changed.
 
 ## A2. Open-access limit on two searches
@@ -73,7 +75,7 @@ This log is kept under Section 19 of the protocol. Each entry states what change
 
 - **Section:** 13.
 - **Planned:** Where feasible, one reviewer assesses all studies and a second reviewer assesses a sample, with all comparative-analysis studies assessed by two reviewers; report the procedure actually used.
-- **Done:** Quality appraisal was carried out for the 27 studies in the comparative analysis by one expert assessor. No study was assessed by a second reviewer.
+- **Done:** Quality appraisal was carried out for the studies in the comparative analysis (25 after entries A12 and A13) by one expert assessor. No study was assessed by a second reviewer.
 - **Effect:** Agreement between assessors cannot be reported. This is stated as a limitation.
 
 ## A8. Zenodo deposit instead of registry registration
@@ -108,3 +110,23 @@ This log is kept under Section 19 of the protocol. Each entry states what change
 - **Section:** 15.2.
 - **Change:** The reason codes used in the extraction form for studies not eligible for the comparative analysis are now defined in the protocol: R1, fewer than two comparator models; R2, different data or splits; R3, no shared metric; R4, values only in figures or not reported.
 - **Timing:** The codes were in use during data extraction; only their definitions were added to the protocol.
+
+## A12. Two included studies excluded on re-check
+
+- **Date:** 23 December 2026.
+- **Section:** 5.2 and 11.
+- **What happened:** While the extraction data were being coded for analysis, two included studies (CP57 and CP154) were found to treat survival as a classification task without modelling survival time or censoring. CP57 reformulates survival as binary classification of survival status at 1, 3 and 5 years. CP154 converts survival time into a three-class classification of survival period and assigns censored patients to the longest class.
+- **Action:** Both studies meet exclusion criterion E5 as stated in Section 4.2 and were moved from included to excluded at full-text assessment. Their extraction, comparison and quality appraisal records were removed from the analysis data. The reason is recorded for each study in `data/screening/screening.csv`.
+- **Rule:** The E5 rule was not changed.
+- **Timing:** After data extraction and before synthesis; no comparative results had been computed.
+- **Counts after the correction:** 62 studies included; 44 reports excluded at full-text assessment.
+
+## A13. One study moved out of the comparative analysis
+
+- **Date:** 23 December 2026.
+- **Section:** 15.2.
+- **What happened:** CP22 fits one survival model (a random survival forest) and compares it with binary classifiers that predict survival status at 1, 2 and 3 years. It therefore does not evaluate two or more comparator survival models.
+- **Action:** CP22 remains an included study. Its eligibility for the comparative analysis was changed from `Yes` to `No: R1`, and its comparison and quality appraisal records were removed from the comparative-analysis data. The definition of R1 in Section 15.2 was reworded to say "comparator survival models".
+- **Timing:** After data extraction and before synthesis; no comparative results had been computed.
+- **Counts after entries A12 and A13:** 25 studies, 135 comparison instances and 739 model results in the comparative analysis.
+

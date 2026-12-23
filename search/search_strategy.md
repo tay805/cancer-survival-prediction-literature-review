@@ -59,3 +59,5 @@ Duplicates were identified during title and abstract screening. Five records wer
 ## Reproducibility
 
 The queries, dates, filters, and result counts are recorded so that each search can be re-run. Two limits on reproducibility apply. Result counts change as the sources are updated. The selection of records from relevance-ranked results depends on each platform's ranking at the time of searching and cannot be reproduced exactly.
+
+An Excel copy of each CSV file in this directory is provided with the same name and the same content (`.xlsx`). The CSV files are the reference version.

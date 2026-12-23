@@ -3,7 +3,6 @@ CP7,Low,Low,Low,High,High,Low,EXP,"Reporting only the C-index, AUC while complet
 CP15,Low,Low,Low,Low,Low,Low,EXP,
 CP18,Low,Low,Low,Low,Low,Low,EXP,
 CP21,High,Low,Low,High,High,Low,EXP,Reporting only the C-index while completely ignoring calibration
-CP22,Low,Low,Low,High,High,Low,EXP,Reporting only the  AUC while completely ignoring calibration
 CP23,Low,Low,Low,High,High,Low,EXP,Reporting only the C-index while completely ignoring calibration
 CP34,Low,Low,Low,Low,Low,Low,EXP,
 CP37,Low,Low,Low,Low,Low,Low,EXP,
@@ -13,7 +12,6 @@ CP47,Low,Low,Low,High,High,Low,EXP,Reporting only the C-index while completely i
 CP50,Low,Low,Low,High,High,Low,EXP,Reporting only the C-index while completely ignoring calibration
 CP52,Low,Low,Low,High,High,Low,EXP,Reporting only the C-index while completely ignoring calibration
 CP56,Low,Low,Low,High,High,Low,EXP,"Reporting only the C-index, AUC while completely ignoring calibration"
-CP57,Low,Low,Low,High,High,Low,EXP,Reporting only the AUC while completely ignoring calibration
 CP62,Low,Low,Low,High,High,Low,EXP,calibration was not assessed
 CP63,Low,Low,Low,High,High,Low,EXP,calibration was not assessed
 CP66,Low,Low,Low,High,High,Low,EXP,calibration was not assessed

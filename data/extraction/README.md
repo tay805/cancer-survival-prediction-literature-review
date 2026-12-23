@@ -55,11 +55,13 @@ This structure maintains traceability from the original literature record throug
 
 | File | Content |
 |---|---|
-| `extraction_form.csv` | One row per included study (64 studies), with the extraction variables in Section 12.2 of the protocol. `NR` means not reported. The last column codes eligibility for the comparative analysis as `Yes` or `No` with a reason code R1 to R4 (protocol Section 15.2) |
-| `comparison.csv` | Comparative analysis data, Component A: one row per model result (793 results, 156 comparison instances, 27 studies), with cohort, feature set, validation protocol, metric variant, model, role, values, tuning information, and location of the value in the publication |
-| `extraction_coded.csv` | Coded analysis variables derived from `extraction_form.csv` (64 studies, 67 columns). See "Coded variables" below |
-| `quality_appraisal.csv` | Risk of bias and applicability judgements for the 27 comparative-analysis studies |
+| `extraction_form.csv` | One row per included study (62 studies), with the extraction variables in Section 12.2 of the protocol. `NR` means not reported. The last column codes eligibility for the comparative analysis as `Yes` or `No` with a reason code R1 to R4 (protocol Section 15.2) |
+| `comparison.csv` | Comparative analysis data, Component A: one row per model result (739 results, 135 comparison instances, 25 studies), with cohort, feature set, validation protocol, metric variant, model, role, values, tuning information, and location of the value in the publication |
+| `extraction_coded.csv` | Coded analysis variables derived from `extraction_form.csv` (62 studies, 67 columns). See "Coded variables" below |
+| `quality_appraisal.csv` | Risk of bias and applicability judgements for the 25 comparative-analysis studies |
 | `component_b.csv` | Component B: the comparative dataset of O'Donnell et al. (2025) with each model result labelled as proposed or comparator (215 results, 66 instances, 38 studies). See protocol Section 15.5 |
+
+Each CSV file has an Excel copy with the same name and the same content (`.xlsx`). The CSV files are the reference version.
 
 ## Coded variables
 
