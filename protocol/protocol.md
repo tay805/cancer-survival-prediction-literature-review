@@ -4,11 +4,11 @@
 
 | Protocol item | Details |
 |---|---|
-| **Protocol version** | 1.3 |
-| **Protocol date** | 23 December 2026 |
+| **Protocol version** | 1.4 |
+| **Protocol date** | 29 December 2026 |
 | **Review type** | Systematic literature review (SLR), including a comparative analysis of baseline survival models (Component A) and a separately reported re-analysis of a published comparative dataset (Component B) |
 | **Publication window** | January 2023–September 2026, inclusive |
-| **Registration** | Zenodo: https://doi.org/10.5281/zenodo.25577675 |
+| **Registration** | Zenodo: https://doi.org/10.5281/zenodo.25754131 |
 | **Status** | Searching, screening, data extraction, and quality appraisal completed; synthesis in progress. See Section 21 and `protocol/amendments.md` |
 
 ## 1. Background and rationale
@@ -346,11 +346,11 @@ Amendments, clarifications, and deviations from this protocol are recorded in `p
 
 ## 20. Protocol registration
 
-The protocol and the accompanying research materials are deposited on Zenodo: https://doi.org/10.5281/zenodo.25577675. The deposit provides a public, timestamped, and versioned record. It is not a registration in a systematic review registry such as PROSPERO or OSF Registries, and the review should not be described as prospectively registered. See `protocol/amendments.md`, entry A8.
+The protocol and the accompanying research materials are deposited on Zenodo: https://doi.org/10.5281/zenodo.25754131. The deposit provides a public, timestamped, and versioned record. It is not a registration in a systematic review registry such as PROSPERO or OSF Registries, and the review should not be described as prospectively registered. See `protocol/amendments.md`, entry A8.
 
 ## 21. Review status
 
-Status at protocol version 1.3 (23 December 2026):
+Status at protocol version 1.4 (29 December 2026):
 
 | Stage | Status | Record |
 |---|---|---|
