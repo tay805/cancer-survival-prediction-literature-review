@@ -355,8 +355,8 @@ Status at protocol version 1.3 (23 December 2026):
 | Stage | Status | Record |
 |---|---|---|
 | Database searching | Completed 26-30 September 2026; six sources; 13,476 records returned | `search/search_log.csv`, `search/search_strategy.md` |
-| Record selection and screening | Completed; 159 records screened, 106 reports assessed in full text, 62 studies included | `data/screening/screening.csv`, `supplementary/prisma_flow.md` |
-| Data extraction | Completed for 62 included studies | `data/extraction/extraction_form.csv` |
+| Record selection and screening | Completed; 159 records screened, 106 reports assessed in full text, 61 studies included | `data/screening/screening.csv`, `supplementary/prisma_flow.md` |
+| Data extraction | Completed for 61 included studies | `data/extraction/extraction_form.csv` |
 | Comparative analysis data (Component A) | Completed; 25 studies, 135 comparison instances, 739 model results | `data/extraction/comparison.csv` |
 | Quality appraisal | Completed for the 25 comparative-analysis studies by one assessor | `data/extraction/quality_appraisal.csv` |
 | Component B role labelling | Completed; 38 studies, 66 instances, 215 model results | `data/extraction/component_b.csv` |

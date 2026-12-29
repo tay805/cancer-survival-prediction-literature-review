@@ -55,9 +55,9 @@ This structure maintains traceability from the original literature record throug
 
 | File | Content |
 |---|---|
-| `extraction_form.csv` | One row per included study (62 studies), with the extraction variables in Section 12.2 of the protocol. `NR` means not reported. The last column codes eligibility for the comparative analysis as `Yes` or `No` with a reason code R1 to R4 (protocol Section 15.2) |
+| `extraction_form.csv` | One row per included study (61 studies), with the extraction variables in Section 12.2 of the protocol. `NR` means not reported. The last column codes eligibility for the comparative analysis as `Yes` or `No` with a reason code R1 to R4 (protocol Section 15.2) |
 | `comparison.csv` | Comparative analysis data, Component A: one row per model result (739 results, 135 comparison instances, 25 studies), with cohort, feature set, validation protocol, metric variant, model, role, values, tuning information, and location of the value in the publication |
-| `extraction_coded.csv` | Coded analysis variables derived from `extraction_form.csv` (62 studies, 67 columns). See "Coded variables" below |
+| `extraction_coded.csv` | Coded analysis variables derived from `extraction_form.csv` (61 studies, 83 columns). See "Coded variables" below |
 | `quality_appraisal.csv` | Risk of bias and applicability judgements for the 25 comparative-analysis studies |
 | `component_b.csv` | Component B: the comparative dataset of O'Donnell et al. (2025) with each model result labelled as proposed or comparator (215 results, 66 instances, 38 studies). See protocol Section 15.5 |
 
@@ -78,6 +78,7 @@ Many extraction fields are free text. `extraction_coded.csv` holds categorical v
 | External validation | External validation | Yes, Partial, No, Unclear, or Not reported, from the start of the field |
 | Metrics | Metrics reported | One flag per metric family; the C-index variant is recorded where the study names it |
 | Calibration | Calibration reported | Yes, No, or Not reported as extracted, with separate flags for calibration curves and for Brier score or IBS |
+| Limitations stated by authors | Limitation | Whether the study states limitations (entries marked "No explicit limitations statement" are counted as none), the number stated, and one flag per theme; a study is counted under a theme when any stated limitation matches its keywords. The themes and their keywords are listed in the script |
 | Code and data availability | Code availability, Data availability | Public, on request or restricted, no, or not reported |
 | Fusion | Fusion strategy | None, the fusion level or levels named, or unclear |
 | Censoring handling | Censoring handling | One flag per approach named |

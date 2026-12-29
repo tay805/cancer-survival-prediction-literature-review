@@ -17,6 +17,10 @@ This log is kept under Section 19 of the protocol. Each entry states what change
 | A11 | 15.2 | Clarification | Reason codes R1 to R4 defined |
 | A12 | 5.2, 11 | Correction | Two included studies excluded under E5 on re-check |
 | A13 | 15.2 | Correction | One study moved out of the comparative analysis |
+| A14 | 15.3 | Clarification | Rule for counting the direction of a comparison at study level |
+| A15 | 11.2 | Deviation | Reviewer roles; full-text decisions of each reviewer not recorded separately |
+| A16 | 7 and 21 | Correction | One duplicate report (CP153) removed from the included studies |
+| A17 | 12 and 15.1 | Addition | Limitations stated by authors extracted and coded |
 
 ## A1. Operational rule for exclusion criterion E5
 
@@ -130,3 +134,34 @@ This log is kept under Section 19 of the protocol. Each entry states what change
 - **Timing:** After data extraction and before synthesis; no comparative results had been computed.
 - **Counts after entries A12 and A13:** 25 studies, 135 comparison instances and 739 model results in the comparative analysis.
 
+## A14. Counting the direction of a comparison at study level
+
+- **Date:** 24 December 2026.
+- **Section:** 15.3.
+- **Previous text:** Section 15.3 says that comparisons from the same study are potentially dependent, but does not say how several comparison instances from one study are combined.
+- **Rule adopted:** For each pair of models, each study is counted once. A study favours the model that has the higher value of the metric in more than half of that study's instances containing both models. A study in which neither model is higher in more than half of the instances is counted as split. Counts of instances are reported beside the counts of studies and are described as not independent.
+- **Reason:** The number of instances per study ranges from 1 to 25, so a count of instances alone would be dominated by a few studies.
+- **Timing:** Decided after the comparison data were extracted and when the results were first tabulated.
+
+## A15. Reviewer roles; full-text decisions of each reviewer not recorded separately
+
+- **Section:** 11.2.
+- **Planned:** Where two reviewers are available, both screen records independently at each stage.
+- **Done:** Two reviewers examined the titles in the search results together when selecting records for screening. Two reviewers then screened all 159 titles and abstracts independently, and a third reviewer resolved disagreements. Two reviewers assessed each of the 106 full texts independently and resolved disagreements by discussion; only the final decision was recorded for each report. Data were extracted by one reviewer and checked by a second.
+- **Effect:** Agreement between reviewers can be reported for title and abstract screening only, because the two reviewers' full-text decisions were not recorded separately. Two inclusion errors were found and corrected later, during data coding (entry A12).
+- **Date recorded:** 24 December 2026.
+
+## A16. One duplicate report removed from the included studies
+
+- **Section:** 7 (duplicates) and 21 (status).
+- **What was found:** CP111 and CP153 are the same article (DOI 10.1038/s41698-025-01263-3), retrieved once from Springer Nature Link and once from PubMed. Both records had passed screening and had been extracted separately.
+- **Done:** CP153 was excluded at full text under E7 and recorded as a duplicate of CP111. The extraction row of CP111 is the one retained. The review therefore includes 61 studies (previously 62), and 45 reports were excluded at full text (44 under E5 and 1 under E7). All descriptive results were recomputed. The comparative analysis was not affected, because neither record was part of it.
+- **How it was found:** the duplicate was noticed on 29 December 2026, when the limitations column was added to the extraction form and the two records carried identical text. A check of the DOIs and titles of all included studies found no other duplicate.
+- **Date recorded:** 29 December 2026.
+
+## A17. Limitations stated by authors extracted and coded
+
+- **Section:** 12 (data extraction) and 15.1 (synthesis for RQ4).
+- **Planned:** RQ4 was to be answered from the limitations that authors report and from the gaps identified by the review.
+- **Done:** A field "Limitation" was added to the extraction form after the first draft of the results, and was completed by one reviewer for all included studies. The entries were grouped into 14 themes by keyword rules in the coding script. Six studies contained no limitations statement; for these nothing was coded.
+- **Date recorded:** 29 December 2026.

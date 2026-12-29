@@ -10,6 +10,35 @@ SITES = [('Lung', r'lung|NSCLC'), ('Breast', r'breast'), ('Brain', r'brain|gliom
          ('Esophageal', r'esophag|oesophag'), ('Pancreatic', r'pancrea'), ('Cervical', r'cervical'),
          ('Ovarian', r'ovarian'), ('Bladder', r'bladder'), ('Kidney', r'kidney|renal')]
 
+# Themes of the limitations that authors state about their own study (column "Limitation").
+# A study is counted under a theme when any of its stated limitations matches the pattern.
+LIMITATION_THEMES = [
+    ('No external, multicentre or prospective validation', r'external validation|externally|prospective|multi-?cent|independent (non-public |institutional )?(cohort|validation)|cross-cohort|internal (validation|split)|no .*validation|needs? .*validation|single-cohort validation|large-scale validation'),
+    ('Missing predictors', r'omission|omit|absence of|lack(s|ing)? (of )?(genetic|genomic|molecular|treatment|comorbid|clinical|real|detailed)|missing (chemo|treatment|comorbid|detailed|variables)|exclu(sion|des) of (genetic|other|post)|no (patient-level|surgeon)|biomarker|not (include|available)|incomplete .*treatment|lacks? .*(data|variables|covariates)|missing .*(marker|dosage|comorbid)'),
+    ('Retrospective design or selection bias', r'retrospective|selection bias|observational'),
+    ('Limited generalisability or population diversity', r'generali[sz]|divers|ethnic|ancestry|race|population|geograph|u\.s\.|china|chinese|asian|european|western|demographic'),
+    ('Small sample size', r'small (sample|number|validation|cohort|,)|limited sample|sample size|underpowered|moderate sample|limited dataset scale|few(er)? (events|cases)|low .*event'),
+    ('Limited data types', r'modalit|single-scale|ct-only|only .* data types|multimodal|multi-omics|imaging|wsi input|paired'),
+    ('Single centre or single data source', r'single[- ]cent|single[- ]institution|single (retrospective )?(database|dataset|cohort)|one cent|only\b.*\b(tcga|seer)|(tcga|seer)[^;]*only|same database'),
+    ('Follow-up, endpoint or censoring', r'follow-up|endpoint|non-cancer death|competing|censor|immature|time-varying|longitudinal|proportional hazards|ph assumption'),
+    ('Computational cost', r'computation|training (time|cost)|resource'),
+    ('Missing data or data quality', r'missing(ness| data)|high missing|batch effect|data quality|miscod|misclass|heterogene|inconsistent|incomplete|noise|scanner|protocol'),
+    ('Calibration or evaluation metrics', r'calibrat|confidence interval|time-dependent auc|tauc|c-index'),
+    ('Interpretability', r'black[- ]box|interpretab|explainab|opacity|opaque|attribution'),
+    ('Scope limited to one cancer type or setting', r'single cancer type|evaluated only on|restricted to (a single|nsclc)|only on\b|other cancer types|proof-of-concept|single-language')]
+
+def code_limitations(text):
+    """Return the coded limitation variables for one study."""
+    o = {}
+    stated = not re.search(r'no explicit limitation', text, re.I)   # entries so marked hold the extractor's notes, not the authors'
+    o['Limitations stated by authors'] = yn(stated)
+    items = [s.strip() for s in text.split(';') if s.strip()] if stated else []
+    o['Limitations stated (n)'] = str(len(items)) if stated else 'NA'
+    for name, pat in LIMITATION_THEMES:
+        o['Limitation: ' + name] = (yn(any(re.search(pat, s, re.I) for s in items)) if stated else 'NA')
+    o['Limitation: Specific to the model or method'] = (yn(any(not any(re.search(pat, s, re.I) for _, pat in LIMITATION_THEMES) for s in items)) if stated else 'NA')
+    return o
+
 def code(r):
     o = {'Study Id': r['Study Id'], 'Year': r['Year'].strip()}
     o['Publication type'] = r['Publication type'].strip().capitalize()
@@ -129,6 +158,7 @@ def code(r):
     o['Explainability: attention or saliency maps'] = yn(has(ex, r'attention|grad-cam|saliency|integrated gradients|heatmap|activation map'))
     o['Explainability: feature importance or coefficients'] = yn(has(ex, r'importance|coefficient|hazard ratio|nomogram|mean decrease'))
     o['Explainability: none reported'] = yn(is_nr(ex))
+    o.update(code_limitations(r.get('Limitation', '')))
     o['Eligible for comparative analysis'] = r['Eligible for comparative analysis'].strip()
     return o
 
